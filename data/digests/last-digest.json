@@ -1,40 +1,71 @@
 {
-  "id": "digest-20261128-1458",
-  "generated_at": "2026-11-28T14:58:55Z",
+  "id": "digest-20261128-2318",
+  "generated_at": "2026-11-28T23:18:55Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -3.4,
-    "feels_like_c": -7.7,
-    "description": "Пасмурно",
-    "wind_ms": 9.0
+    "temp_c": -4.2,
+    "feels_like_c": -8.5,
+    "description": "Переменная облачность",
+    "wind_ms": 8.3
   },
   "news": {
-    "vc.ru": {
-      "error": "The read operation timed out"
-    },
+    "vc.ru": [
+      {
+        "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
+        "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
+      },
+      {
+        "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
+        "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss"
+      },
+      {
+        "title": "«Яндекс» до конца 2026 года начнёт тестировать доставку с использованием человекоподобных роботов «в четырёх локациях» — «Ъ»",
+        "url": "https://vc.ru/services/3282152-dostavka-s-pomoshchyu-chelovekopodobnykh-robotov-ot-yandeksa?from=rss"
+      },
+      {
+        "title": "«СПБ Биржа» анонсировала торги криптовалютами с 1 декабря 2026 года",
+        "url": "https://vc.ru/crypto/3283547-spb-birzha-torgi-kriptovalyutami?from=rss"
+      },
+      {
+        "title": "В Беларуси ограничат доступ к Spotify из-за долгов компании по налогам",
+        "url": "https://vc.ru/services/3283752-v-belarusi-ogranichat-dostup-k-spotify?from=rss"
+      }
+    ],
     "habr": [
       {
-        "title": "Как делался аквариум в Pocket Cat Desktop: спрайты, слои и пиксельный шейдер воды",
-        "url": "https://habr.com/ru/articles/1113566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113566"
+        "title": "[Перевод] Несколько недель сознания: (3) Уильям Джеймс, Существует ли «сознание»? (1904 г.)",
+        "url": "https://habr.com/ru/articles/1112862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112862"
       },
       {
-        "title": "После хайпа ИИ-агенты оставят рутину коду",
-        "url": "https://habr.com/ru/articles/1113564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113564"
+        "title": "Пульсары и космические маяки — сходство или тождество",
+        "url": "https://habr.com/ru/articles/1113636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113636"
       },
       {
-        "title": "GreenVLA 2.0. От общего предобучения к задачам на разных роботах",
-        "url": "https://habr.com/ru/companies/sberbank/articles/1113512/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113512"
+        "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+        "url": "https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634"
       },
       {
-        "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
-        "url": "https://habr.com/ru/articles/1113562/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113562"
+        "title": "Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера",
+        "url": "https://habr.com/ru/articles/1113624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113624"
       },
       {
-        "title": "Neo FreeRunner — оживляем и изучаем схемотехнику единственного настоящего Open-Source и Open-Hardware смартфона на Linux",
-        "url": "https://habr.com/ru/companies/timeweb/articles/1113486/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113486"
+        "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+        "url": "https://habr.com/ru/articles/1113612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113612"
       }
     ],
     "tproger": [
+      {
+        "title": "Могли ли ИИ-лаборатории найти способ взломать RSA?",
+        "url": "https://tproger.ru/news/mogli-li-ii-laboratorii-najti-sposob-vzlomat-rsa"
+      },
+      {
+        "title": "Ядро Linux 7.3 собрали в WebAssembly и запустили прямо в браузере",
+        "url": "https://tproger.ru/news/yadro-linux-7-3-sobrali-v-webassembly-i-zapustili-pryamo-v-brauzer"
+      },
+      {
+        "title": "В GGUF-моделях на Hugging Face нашли Windows-троян и отравленные шаблоны",
+        "url": "https://tproger.ru/news/v-gguf-modelyah-na-hugging-face-nawli-windows-troyan-i-otravlennye"
+      },
       {
         "title": "Агенты в DeepMind сами распоряжаются частью вычислений для Gemini",
         "url": "https://tproger.ru/news/agenty-v-deepmind-sami-rasporyazhayutsya-chastyu-vychislenij-dlya-gemin"
@@ -42,20 +73,8 @@
       {
         "title": "Кнут приостановил приём ошибок в книгах: с LLM отчётов стало слишком много",
         "url": "https://tproger.ru/news/knut-priostanovil-priyom-owibok-v-knigah-s-llm-otchyotov-stalo-sli"
-      },
-      {
-        "title": "Сбер открыл FRIDA V2 для RAG-поиска по сканам и длинным документам",
-        "url": "https://tproger.ru/news/sber-otkryl-frida-v2-dlya-rag-poiska-po-skanam-i-dlinnym-dokument"
-      },
-      {
-        "title": "Liquid AI выпустила d1.3-ultra и разделила первое место с Bison 31B",
-        "url": "https://tproger.ru/news/liquid-ai-vypustila-d1-3-ultra-i-razdelila-pervoe-mesto-s-bison"
-      },
-      {
-        "title": "Яндекс описал, что ломалось при обучении открытой модели AliceAI с нуля",
-        "url": "https://tproger.ru/news/yandeks-opisal-chto-lomalos-pri-obuchenii-otkrytoj-modeli-aliceai"
       }
     ]
   },
-  "summary": "Сводка digest-20261128-1458: Самара -3.4°C, Пасмурно; новостей: 10 (vc.ru error, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261128-2318: Самара -4.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
