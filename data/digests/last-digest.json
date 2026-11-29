@@ -1,18 +1,26 @@
 {
-  "id": "digest-20261129-1459",
-  "generated_at": "2026-11-29T14:59:21Z",
+  "id": "digest-20261129-2339",
+  "generated_at": "2026-11-29T23:39:49Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.6,
-    "feels_like_c": -9.5,
-    "description": "Ясно",
-    "wind_ms": 5.1
+    "temp_c": -6.3,
+    "feels_like_c": -9.8,
+    "description": "Переменная облачность",
+    "wind_ms": 2.4
   },
   "news": {
     "vc.ru": [
       {
+        "title": "«Пришлось разозлить 500 тысяч человек, чтобы добиться проверки»: YouTube случайно отключил монетизацию парализованному пациенту Neuralink, который генерирует голос для видео",
+        "url": "https://vc.ru/social/3286447-youtube-vosstanovil-monetizatsiyu-dlya-patsienta-neuralink?from=rss"
+      },
+      {
         "title": "FT: российский инвестор Виталий Безродных вложился в криптокомпанию Tether в 2017-м, его долю оценивают в «миллиарды долларов»",
         "url": "https://vc.ru/crypto/3285766-vitaliy-bezrodnykh-investiroval-v-tether?from=rss"
+      },
+      {
+        "title": "День 1740: в России есть дефицит топлива, но «он пока не ощущается» — Новак",
+        "url": "https://vc.ru/transport/3286657-defitsit-topliva-v-rossii-mnenie-novaka-o-situatsii?from=rss"
       },
       {
         "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
@@ -21,39 +29,39 @@
       {
         "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
         "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss"
-      },
-      {
-        "title": "«СПБ Биржа» анонсировала торги криптовалютами с 1 декабря 2026 года",
-        "url": "https://vc.ru/crypto/3283547-spb-birzha-torgi-kriptovalyutami?from=rss"
-      },
-      {
-        "title": "«Яндекс» до конца 2026 года начнёт тестировать доставку с использованием человекоподобных роботов «в четырёх локациях» — «Ъ»",
-        "url": "https://vc.ru/services/3282152-dostavka-s-pomoshchyu-chelovekopodobnykh-robotov-ot-yandeksa?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Искать ли тимдидов вовне компании или взращивать внутри?",
-        "url": "https://habr.com/ru/articles/1113756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113756"
+        "title": "Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки",
+        "url": "https://habr.com/ru/articles/1113818/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113818"
       },
       {
-        "title": "Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest",
-        "url": "https://habr.com/ru/articles/1113752/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113752"
+        "title": "Проект выходного дня: ультимативно эффективный PNG‑компрессор",
+        "url": "https://habr.com/ru/articles/1113796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113796"
       },
       {
-        "title": "Бэкап и перенос панели Remnawave",
-        "url": "https://habr.com/ru/articles/1113754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113754"
+        "title": "Бесплатный онлайн‑просмотрщик Gerber‑файлов с хорошей 3D‑визуализацией",
+        "url": "https://habr.com/ru/articles/1113816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113816"
       },
       {
-        "title": "Когнитивный симбиот человека и AI",
-        "url": "https://habr.com/ru/articles/1113684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113684"
+        "title": "Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»",
+        "url": "https://habr.com/ru/articles/1113814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113814"
       },
       {
-        "title": "Claude встроил в себя четыре сервиса: что из ноябрьских обновлений правда закрывает рутину",
-        "url": "https://habr.com/ru/articles/1113708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113708"
+        "title": "От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?",
+        "url": "https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792"
       }
     ],
     "tproger": [
+      {
+        "title": "Глава DeepMind связал рывок Gemini с самосовершенствованием моделей",
+        "url": "https://tproger.ru/news/glava-deepmind-svyazal-ryvok-gemini-s-samosoverwenstvovaniem-mode"
+      },
+      {
+        "title": "В открытой базе нашли около 2 млрд записей с учётными данными",
+        "url": "https://tproger.ru/news/v-otkrytoj-baze-nawli-okolo-2-mlrd-zapisej-s-uchyotnymi-dannymi"
+      },
       {
         "title": "QEMU научили эмулировать RK3588: Armbian грузится без платы и правок",
         "url": "https://tproger.ru/news/qemu-nauchili-emulirovat-rk3588-armbian-gruzitsya-bez-platy-i-pr"
@@ -65,16 +73,8 @@
       {
         "title": "NFS2ROOT в ядре Linux даёт удалённый root через одно соединение",
         "url": "https://tproger.ru/news/nfs2root-v-yadre-linux-dayot-udalyonnyj-root-cherez-odno-soedinenie"
-      },
-      {
-        "title": "Вышел NixOS 26.11: Nix 2.35 с HTTP/3, GNOME 51 и PostgreSQL 18",
-        "url": "https://tproger.ru/news/vywel-nixos-26-11-nix-2-35-s-http-3-gnome-51-i-postgresql-18"
-      },
-      {
-        "title": "PostgreSQL 19: что нового и как обновиться с 17 или 18",
-        "url": "https://tproger.ru/articles/postgresql-19-chto-novogo-i-kak-obnovitsya-s-17-ili-18"
       }
     ]
   },
-  "summary": "Сводка digest-20261129-1459: Самара -5.6°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261129-2339: Самара -6.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

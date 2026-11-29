@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261025-2020",
-    "generated_at": "2026-10-25T20:20:29Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.7,
-      "feels_like_c": 0.1,
-      "description": "Ясно",
-      "wind_ms": 3.6
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "День 1705: Минцифры утвердило требования по защите дата-центров от беспилотников",
-          "url": "https://vc.ru/services/3215473-mincifry-utverdilo-trebovaniya-po-zashchite-data-tsentrov-ot-bespilotnikov?from=rss"
-        },
-        {
-          "title": "Audi вложит $4,2 млрд в строительство первого завода в США — на фоне пошлин Трампа",
-          "url": "https://vc.ru/transport/3214698-audi-stroit-zavod-v-ssha?from=rss"
-        },
-        {
-          "title": "День 1704: Трамп допустил введение пошлин в 200% для России и Украины",
-          "url": "https://vc.ru/money/3214007-tramp-ponosheniya-dlya-rossii-i-ukrainy?from=rss"
-        },
-        {
-          "title": "Под атаку БПЛА в Омске попал логистический центр Ozon",
-          "url": "https://vc.ru/marketplace/3214031-logisticheskiy-tsentr-ozon-v-omske-podvergsya-atake-bpla?from=rss"
-        },
-        {
-          "title": "Правительство начало обсуждать досрочное завершение в 2026 году программы льготной ипотеки для ИТ-специалистов — РБК",
-          "url": "https://vc.ru/money/3211674-obsuzhdenie-zaversheniya-programmy-lgotnoy-ipoteki-dlya-it-spetsialistov?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Вышел открытый анлокер, который снимает ограничение матричных вычислений на GPU видеокарт Nvidia серий RTX30xx и RTX40xx",
-          "url": "https://habr.com/ru/news/1099000/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099000"
-        },
-        {
-          "title": "Физики воспроизвели в лаборатории возможный механизм нагрева солнечной короны",
-          "url": "https://habr.com/ru/news/1099106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099106"
-        },
-        {
-          "title": "Valve объявила о переносе личного календаря из Steam Labs",
-          "url": "https://habr.com/ru/news/1099068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099068"
-        },
-        {
-          "title": "ФБР совместно с полицией Санта‑Аны расследует кражу 6451 коллекционных карточек из грузовика FedEx",
-          "url": "https://habr.com/ru/news/1099080/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099080"
-        },
-        {
-          "title": "Logitech представила мышку с двумя режимами",
-          "url": "https://habr.com/ru/news/1099064/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099064"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "ИИ для детей: рейтинг 5 курсов по искусственному интеллекту в 2026 году",
-          "url": "https://tproger.ru/articles/ii-dlya-detej-rejting-5-kursov-po-iskusstvennomu-intellektu-v-20-2"
-        },
-        {
-          "title": "Ловушка масштаба: почему команда растёт, а обновления выходят медленнее",
-          "url": "https://tproger.ru/articles/lovuwka-maswtaba-pochemu-komanda-rastyot-a-obnovleniya-vyhodyat-me"
-        },
-        {
-          "title": "6 инструментов разработчика для ежедневной работы в 2026 году",
-          "url": "https://tproger.ru/digest/6-instrumentov-razrabotchika-dlya-ezhednevnoj-raboty-v-2026-godu"
-        },
-        {
-          "title": "immers.cloud запускает публичные API для open-source нейросетей с оплатой за токены",
-          "url": "https://tproger.ru/news/immers-cloud-zapuskaet-publichnye-api-dlya-open-source-nejrosetej"
-        },
-        {
-          "title": "Изучение нейросетей для детей: рейтинг 5 школ и курсов в 2026 году",
-          "url": "https://tproger.ru/articles/izuchenie-nejrosetej-dlya-detej-rejting-5-wkol-i-kursov-v-2026-go"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261025-2020: Самара 2.7°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261026-0302",
     "generated_at": "2026-10-26T03:02:31Z",
     "weather": {
@@ -7600,5 +7520,85 @@
       ]
     },
     "summary": "Сводка digest-20261129-1459: Самара -5.6°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261129-2339",
+    "generated_at": "2026-11-29T23:39:49Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -6.3,
+      "feels_like_c": -9.8,
+      "description": "Переменная облачность",
+      "wind_ms": 2.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Пришлось разозлить 500 тысяч человек, чтобы добиться проверки»: YouTube случайно отключил монетизацию парализованному пациенту Neuralink, который генерирует голос для видео",
+          "url": "https://vc.ru/social/3286447-youtube-vosstanovil-monetizatsiyu-dlya-patsienta-neuralink?from=rss"
+        },
+        {
+          "title": "FT: российский инвестор Виталий Безродных вложился в криптокомпанию Tether в 2017-м, его долю оценивают в «миллиарды долларов»",
+          "url": "https://vc.ru/crypto/3285766-vitaliy-bezrodnykh-investiroval-v-tether?from=rss"
+        },
+        {
+          "title": "День 1740: в России есть дефицит топлива, но «он пока не ощущается» — Новак",
+          "url": "https://vc.ru/transport/3286657-defitsit-topliva-v-rossii-mnenie-novaka-o-situatsii?from=rss"
+        },
+        {
+          "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
+          "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
+        },
+        {
+          "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
+          "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки",
+          "url": "https://habr.com/ru/articles/1113818/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113818"
+        },
+        {
+          "title": "Проект выходного дня: ультимативно эффективный PNG‑компрессор",
+          "url": "https://habr.com/ru/articles/1113796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113796"
+        },
+        {
+          "title": "Бесплатный онлайн‑просмотрщик Gerber‑файлов с хорошей 3D‑визуализацией",
+          "url": "https://habr.com/ru/articles/1113816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113816"
+        },
+        {
+          "title": "Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»",
+          "url": "https://habr.com/ru/articles/1113814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113814"
+        },
+        {
+          "title": "От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?",
+          "url": "https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Глава DeepMind связал рывок Gemini с самосовершенствованием моделей",
+          "url": "https://tproger.ru/news/glava-deepmind-svyazal-ryvok-gemini-s-samosoverwenstvovaniem-mode"
+        },
+        {
+          "title": "В открытой базе нашли около 2 млрд записей с учётными данными",
+          "url": "https://tproger.ru/news/v-otkrytoj-baze-nawli-okolo-2-mlrd-zapisej-s-uchyotnymi-dannymi"
+        },
+        {
+          "title": "QEMU научили эмулировать RK3588: Armbian грузится без платы и правок",
+          "url": "https://tproger.ru/news/qemu-nauchili-emulirovat-rk3588-armbian-gruzitsya-bez-platy-i-pr"
+        },
+        {
+          "title": "Как U-MoLT учится на меньшем объёме текста и чем за это платит",
+          "url": "https://tproger.ru/news/kak-u-molt-uchitsya-na-menwem-obyome-teksta-i-chem-za-eto-platit"
+        },
+        {
+          "title": "NFS2ROOT в ядре Linux даёт удалённый root через одно соединение",
+          "url": "https://tproger.ru/news/nfs2root-v-yadre-linux-dayot-udalyonnyj-root-cherez-odno-soedinenie"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261129-2339: Самара -6.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
