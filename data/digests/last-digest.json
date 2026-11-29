@@ -1,15 +1,19 @@
 {
-  "id": "digest-20261129-0527",
-  "generated_at": "2026-11-29T05:27:38Z",
+  "id": "digest-20261129-1459",
+  "generated_at": "2026-11-29T14:59:21Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -6.4,
-    "feels_like_c": -10.9,
+    "temp_c": -5.6,
+    "feels_like_c": -9.5,
     "description": "Ясно",
-    "wind_ms": 8.1
+    "wind_ms": 5.1
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "FT: российский инвестор Виталий Безродных вложился в криптокомпанию Tether в 2017-м, его долю оценивают в «миллиарды долларов»",
+        "url": "https://vc.ru/crypto/3285766-vitaliy-bezrodnykh-investiroval-v-tether?from=rss"
+      },
       {
         "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
         "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
@@ -19,62 +23,58 @@
         "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss"
       },
       {
-        "title": "«Яндекс» до конца 2026 года начнёт тестировать доставку с использованием человекоподобных роботов «в четырёх локациях» — «Ъ»",
-        "url": "https://vc.ru/services/3282152-dostavka-s-pomoshchyu-chelovekopodobnykh-robotov-ot-yandeksa?from=rss"
-      },
-      {
         "title": "«СПБ Биржа» анонсировала торги криптовалютами с 1 декабря 2026 года",
         "url": "https://vc.ru/crypto/3283547-spb-birzha-torgi-kriptovalyutami?from=rss"
       },
       {
-        "title": "В Беларуси ограничат доступ к Spotify из-за долгов компании по налогам",
-        "url": "https://vc.ru/services/3283752-v-belarusi-ogranichat-dostup-k-spotify?from=rss"
+        "title": "«Яндекс» до конца 2026 года начнёт тестировать доставку с использованием человекоподобных роботов «в четырёх локациях» — «Ъ»",
+        "url": "https://vc.ru/services/3282152-dostavka-s-pomoshchyu-chelovekopodobnykh-robotov-ot-yandeksa?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Вышел digiKam 9.2.0",
-        "url": "https://habr.com/ru/articles/1113592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113592"
+        "title": "Искать ли тимдидов вовне компании или взращивать внутри?",
+        "url": "https://habr.com/ru/articles/1113756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113756"
       },
       {
-        "title": "Открытый проект App Store Compliance Playbook помогает решать проблемы при заливке приложений в App Store и Google Play",
-        "url": "https://habr.com/ru/articles/1113514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113514"
+        "title": "Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest",
+        "url": "https://habr.com/ru/articles/1113752/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113752"
       },
       {
-        "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
-        "url": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662"
+        "title": "Бэкап и перенос панели Remnawave",
+        "url": "https://habr.com/ru/articles/1113754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113754"
       },
       {
-        "title": "Мир глазами цыплёнка. Часть вторая, про поле зрения и восприятие пространства",
-        "url": "https://habr.com/ru/articles/1113660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113660"
+        "title": "Когнитивный симбиот человека и AI",
+        "url": "https://habr.com/ru/articles/1113684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113684"
       },
       {
-        "title": "Выпуск Wine 11.23",
-        "url": "https://habr.com/ru/articles/1113480/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113480"
+        "title": "Claude встроил в себя четыре сервиса: что из ноябрьских обновлений правда закрывает рутину",
+        "url": "https://habr.com/ru/articles/1113708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113708"
       }
     ],
     "tproger": [
       {
-        "title": "Шпаргалка по GDScript для Godot 4: синтаксис и приёмы с примерами",
-        "url": "https://tproger.ru/articles/wpargalka-po-gdscript-dlya-godot-4-sintaksis-i-priyomy-s-primeram"
+        "title": "QEMU научили эмулировать RK3588: Armbian грузится без платы и правок",
+        "url": "https://tproger.ru/news/qemu-nauchili-emulirovat-rk3588-armbian-gruzitsya-bez-platy-i-pr"
       },
       {
-        "title": "Inkling 2 Mini догнала Qwen3.8-27B в индексе Artificial Analysis",
-        "url": "https://tproger.ru/news/inkling-2-mini-dognala-qwen3-8-27b-v-indekse-artificial-analysis"
+        "title": "Как U-MoLT учится на меньшем объёме текста и чем за это платит",
+        "url": "https://tproger.ru/news/kak-u-molt-uchitsya-na-menwem-obyome-teksta-i-chem-za-eto-platit"
       },
       {
-        "title": "Как измерить и улучшить Core Web Vitals (LCP, INP, CLS) в 2026 году",
-        "url": "https://tproger.ru/articles/kak-izmerit-i-uluchwit-core-web-vitals-lcp-inp-cls-v-2026-g"
+        "title": "NFS2ROOT в ядре Linux даёт удалённый root через одно соединение",
+        "url": "https://tproger.ru/news/nfs2root-v-yadre-linux-dayot-udalyonnyj-root-cherez-odno-soedinenie"
       },
       {
-        "title": "Переменные окружения и файл .env: как хранить настройки и секреты",
-        "url": "https://tproger.ru/articles/peremennye-okruzheniya-i-fajl-env-kak-hranit-nastrojki-i-sekret"
+        "title": "Вышел NixOS 26.11: Nix 2.35 с HTTP/3, GNOME 51 и PostgreSQL 18",
+        "url": "https://tproger.ru/news/vywel-nixos-26-11-nix-2-35-s-http-3-gnome-51-i-postgresql-18"
       },
       {
-        "title": "Вопросы на собеседовании Linux для разработчика и DevOps в 2026 году",
-        "url": "https://tproger.ru/articles/voprosy-na-sobesedovanii-linux-dlya-razrabotchika-i-devops-v-2026"
+        "title": "PostgreSQL 19: что нового и как обновиться с 17 или 18",
+        "url": "https://tproger.ru/articles/postgresql-19-chto-novogo-i-kak-obnovitsya-s-17-ili-18"
       }
     ]
   },
-  "summary": "Сводка digest-20261129-0527: Самара -6.4°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261129-1459: Самара -5.6°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
