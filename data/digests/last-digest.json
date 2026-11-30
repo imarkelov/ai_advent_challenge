@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261129-2339",
-  "generated_at": "2026-11-29T23:39:49Z",
+  "id": "digest-20261130-0558",
+  "generated_at": "2026-11-30T05:58:42Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -6.3,
-    "feels_like_c": -9.8,
+    "temp_c": -5.5,
+    "feels_like_c": -9.1,
     "description": "Переменная облачность",
-    "wind_ms": 2.4
+    "wind_ms": 4.2
   },
   "news": {
     "vc.ru": [
@@ -23,34 +23,34 @@
         "url": "https://vc.ru/transport/3286657-defitsit-topliva-v-rossii-mnenie-novaka-o-situatsii?from=rss"
       },
       {
-        "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
-        "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
+        "title": "День 1741: российский рынок каршеринга за девять месяцев 2026 года сократился на 9,5%",
+        "url": "https://vc.ru/money/3287232-rossiyskiy-rynok-karsheringa-sokratilsya?from=rss"
       },
       {
-        "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
-        "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss"
+        "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
+        "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки",
-        "url": "https://habr.com/ru/articles/1113818/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113818"
+        "title": "Задача как функция: как мы перестали хранить задания и почему это чуть не сломало старые ответы",
+        "url": "https://habr.com/ru/articles/1113850/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113850"
       },
       {
-        "title": "Проект выходного дня: ультимативно эффективный PNG‑компрессор",
-        "url": "https://habr.com/ru/articles/1113796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113796"
+        "title": "Rspack, webpack и Vite: как устроен сборщик, что он дает проекту на webpack и когда практичнее выбрать Vite",
+        "url": "https://habr.com/ru/companies/codesrc_it/articles/1113378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113378"
       },
       {
-        "title": "Бесплатный онлайн‑просмотрщик Gerber‑файлов с хорошей 3D‑визуализацией",
-        "url": "https://habr.com/ru/articles/1113816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113816"
+        "title": "werf v3 и Nelm v2: патчинг ресурсов и валидация, TypeScript-чарты, трёхстадийный выкат, Nelm Operator v1 и другое",
+        "url": "https://habr.com/ru/companies/flant/articles/1112396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112396"
       },
       {
-        "title": "Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»",
-        "url": "https://habr.com/ru/articles/1113814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113814"
+        "title": "Сервисы роняли защитники, а не атакующие: кибернеделя 23-29 ноября",
+        "url": "https://habr.com/ru/articles/1113702/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113702"
       },
       {
-        "title": "От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?",
-        "url": "https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792"
+        "title": "Реализовал физическое разрушение блоков в Unity",
+        "url": "https://habr.com/ru/articles/1113846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113846"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261129-2339: Самара -6.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261130-0558: Самара -5.5°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
