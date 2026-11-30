@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261130-0558",
-  "generated_at": "2026-11-30T05:58:42Z",
+  "id": "digest-20261130-1852",
+  "generated_at": "2026-11-30T18:52:53Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.5,
-    "feels_like_c": -9.1,
+    "temp_c": -4.6,
+    "feels_like_c": -8.4,
     "description": "Переменная облачность",
-    "wind_ms": 4.2
+    "wind_ms": 5.4
   },
   "news": {
     "vc.ru": [
       {
-        "title": "«Пришлось разозлить 500 тысяч человек, чтобы добиться проверки»: YouTube случайно отключил монетизацию парализованному пациенту Neuralink, который генерирует голос для видео",
-        "url": "https://vc.ru/social/3286447-youtube-vosstanovil-monetizatsiyu-dlya-patsienta-neuralink?from=rss"
+        "title": "«АвтоВАЗ» назвал рекомендованные цены на кроссовер Lada Azimut — от 1,9 млн рублей",
+        "url": "https://vc.ru/transport/3283974-krossover-lada-azimut-tseny-komplektatsii?from=rss"
       },
       {
-        "title": "FT: российский инвестор Виталий Безродных вложился в криптокомпанию Tether в 2017-м, его долю оценивают в «миллиарды долларов»",
-        "url": "https://vc.ru/crypto/3285766-vitaliy-bezrodnykh-investiroval-v-tether?from=rss"
+        "title": "Американский Forbes представил «Зал позора» — список бывших участников рейтинга «30 до 30», которым предъявили уголовные обвинения",
+        "url": "https://vc.ru/legal/3288272-zal-pozora-forbes-obvinenija-uchastnikov-rejtinga-30-do-30?from=rss"
       },
       {
-        "title": "День 1740: в России есть дефицит топлива, но «он пока не ощущается» — Новак",
-        "url": "https://vc.ru/transport/3286657-defitsit-topliva-v-rossii-mnenie-novaka-o-situatsii?from=rss"
+        "title": "Минтранс утвердил новые правила для электросамокатов и других СИМ: курьерам запретят выезжать на тротуары, а пользователям — кататься вдвоём",
+        "url": "https://vc.ru/transport/3288850-mintrans-utverdil-pravila-dlya-elektrosamokatov-i-sim?from=rss"
       },
       {
-        "title": "День 1741: российский рынок каршеринга за девять месяцев 2026 года сократился на 9,5%",
-        "url": "https://vc.ru/money/3287232-rossiyskiy-rynok-karsheringa-sokratilsya?from=rss"
+        "title": "Минцифры предложило отсрочить для «Яндекса» и VK уплату налогов за 2027 год из-за атак на их ЦОДы — «Интерфакс»",
+        "url": "https://vc.ru/legal/3287845-mincifry-predlozhilo-otsrochku-nalogov-dlya-yandeksa-i-vk?from=rss"
       },
       {
-        "title": "Китаянка рассказала в соцсетях, как ей отменили собеседование из-за того, что она отказалась купить HR-менеджеру напиток",
-        "url": "https://vc.ru/hr/3282879-kitayanka-rasskazala-o-sobesedovanii-otmenennom-iz-za-otkaza-kupit-napitok?from=rss"
+        "title": "Правительство утвердило порядок и сроки компенсации от операторов жертвам мошенников",
+        "url": "https://vc.ru/money/3289334-kompensatsiya-zhertvam-moshennikov-ot-operatorov-svyazi?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Задача как функция: как мы перестали хранить задания и почему это чуть не сломало старые ответы",
-        "url": "https://habr.com/ru/articles/1113850/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113850"
+        "title": "Локальный инференс на 40 ГБ VRAM за ~30000 руб: четыре P102-100 тянут Qwen3.8-27B с контекстом 150k",
+        "url": "https://habr.com/ru/articles/1114202/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114202"
       },
       {
-        "title": "Rspack, webpack и Vite: как устроен сборщик, что он дает проекту на webpack и когда практичнее выбрать Vite",
-        "url": "https://habr.com/ru/companies/codesrc_it/articles/1113378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113378"
+        "title": "Я сократил инструкции для Claude Code в семь раз. Он стал на 40% дешевле и решает задачи так же",
+        "url": "https://habr.com/ru/articles/1114200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114200"
       },
       {
-        "title": "werf v3 и Nelm v2: патчинг ресурсов и валидация, TypeScript-чарты, трёхстадийный выкат, Nelm Operator v1 и другое",
-        "url": "https://habr.com/ru/companies/flant/articles/1112396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112396"
+        "title": "Вайбкодинг как дуалистичный молоток",
+        "url": "https://habr.com/ru/articles/1114198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114198"
       },
       {
-        "title": "Сервисы роняли защитники, а не атакующие: кибернеделя 23-29 ноября",
-        "url": "https://habr.com/ru/articles/1113702/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113702"
+        "title": "МФЦ начнут платить россиянам за зрелищные жалобы",
+        "url": "https://habr.com/ru/articles/1114194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114194"
       },
       {
-        "title": "Реализовал физическое разрушение блоков в Unity",
-        "url": "https://habr.com/ru/articles/1113846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113846"
+        "title": "32 ученика — 32 варианта ОГЭ. Зачем я сделал свой конструктор КИМ",
+        "url": "https://habr.com/ru/articles/1114190/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114190"
       }
     ],
     "tproger": [
       {
-        "title": "Глава DeepMind связал рывок Gemini с самосовершенствованием моделей",
-        "url": "https://tproger.ru/news/glava-deepmind-svyazal-ryvok-gemini-s-samosoverwenstvovaniem-mode"
+        "title": "Ai2 выпустила Olmicro: открытые модели до 2.7B с контекстом 64K",
+        "url": "https://tproger.ru/news/ai2-vypustila-olmicro-otkrytye-modeli-do-2-7b-s-kontekstom-64k"
       },
       {
-        "title": "В открытой базе нашли около 2 млрд записей с учётными данными",
-        "url": "https://tproger.ru/news/v-otkrytoj-baze-nawli-okolo-2-mlrd-zapisej-s-uchyotnymi-dannymi"
+        "title": "Одна модель в разных обвязках: разброс ИИ-агентов достиг 44 п. п.",
+        "url": "https://tproger.ru/news/odna-model-v-raznyh-obvyazkah-razbros-ii-agentov-dostig-44-p-p"
       },
       {
-        "title": "QEMU научили эмулировать RK3588: Armbian грузится без платы и правок",
-        "url": "https://tproger.ru/news/qemu-nauchili-emulirovat-rk3588-armbian-gruzitsya-bez-platy-i-pr"
+        "title": "Мэйнтейнер SquashFS чуть не бросил сопровождение после ИИ-ревью, но остался",
+        "url": "https://tproger.ru/news/mejntejner-squashfs-chut-ne-brosil-soprovozhdenie-posle-ii-revyu"
       },
       {
-        "title": "Как U-MoLT учится на меньшем объёме текста и чем за это платит",
-        "url": "https://tproger.ru/news/kak-u-molt-uchitsya-na-menwem-obyome-teksta-i-chem-za-eto-platit"
+        "title": "Mistral выложила Clipstral: поиск по фото и видео на одной H100",
+        "url": "https://tproger.ru/news/mistral-vylozhila-clipstral-poisk-po-foto-i-video-na-odnoj-h100"
       },
       {
-        "title": "NFS2ROOT в ядре Linux даёт удалённый root через одно соединение",
-        "url": "https://tproger.ru/news/nfs2root-v-yadre-linux-dayot-udalyonnyj-root-cherez-odno-soedinenie"
+        "title": "Амодеи предложил принципы регулирования фронтирного ИИ с «лимитом скорости»",
+        "url": "https://tproger.ru/news/amodei-predlozhil-principy-regulirovaniya-frontirnogo-ii-s-limito"
       }
     ]
   },
-  "summary": "Сводка digest-20261130-0558: Самара -5.5°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261130-1852: Самара -4.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
