@@ -1,80 +1,76 @@
 {
-  "id": "digest-20261130-1852",
-  "generated_at": "2026-11-30T18:52:53Z",
+  "id": "digest-20261201-1404",
+  "generated_at": "2026-12-01T14:04:50Z",
   "weather": {
-    "city": "Самара",
-    "temp_c": -4.6,
-    "feels_like_c": -8.4,
-    "description": "Переменная облачность",
-    "wind_ms": 5.4
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "news": {
     "vc.ru": [
       {
-        "title": "«АвтоВАЗ» назвал рекомендованные цены на кроссовер Lada Azimut — от 1,9 млн рублей",
-        "url": "https://vc.ru/transport/3283974-krossover-lada-azimut-tseny-komplektatsii?from=rss"
+        "title": "Правительство утвердило плату за доступ банков и операторов к базам данных МВД — 50 рублей за запрос",
+        "url": "https://vc.ru/legal/3290981-plata-za-dostup-k-dannym-mvd-dlya-bankov-i-operatorov-svyazi?from=rss"
       },
       {
-        "title": "Американский Forbes представил «Зал позора» — список бывших участников рейтинга «30 до 30», которым предъявили уголовные обвинения",
-        "url": "https://vc.ru/legal/3288272-zal-pozora-forbes-obvinenija-uchastnikov-rejtinga-30-do-30?from=rss"
+        "title": "РБК: бизнес так и не нашёл замену рекламе в Telegram и YouTube — с 1 января 2027 года за неё могут начать штрафовать",
+        "url": "https://vc.ru/marketing/3291117-reklama-v-telegram-i-youtube-biznes-ishchet-zamenu?from=rss"
       },
       {
-        "title": "Минтранс утвердил новые правила для электросамокатов и других СИМ: курьерам запретят выезжать на тротуары, а пользователям — кататься вдвоём",
-        "url": "https://vc.ru/transport/3288850-mintrans-utverdil-pravila-dlya-elektrosamokatov-i-sim?from=rss"
+        "title": "«ВКонтакте» и «VK Видео» представили обновлённый дизайн мобильных приложений — для соцсети также выпустили новую iOS-версию",
+        "url": "https://vc.ru/social/3288628-obnovlennyj-dizajn-prilozhenij-vkontakte-i-vk-video?from=rss"
       },
       {
-        "title": "Минцифры предложило отсрочить для «Яндекса» и VK уплату налогов за 2027 год из-за атак на их ЦОДы — «Интерфакс»",
-        "url": "https://vc.ru/legal/3287845-mincifry-predlozhilo-otsrochku-nalogov-dlya-yandeksa-i-vk?from=rss"
+        "title": "Китай с 29 декабря 2026 года ограничит экспорт отдельных видов роботов и связанных с ними технологий и компонентов",
+        "url": "https://vc.ru/tech/3290656-kitai-ogranichit-eksport-robotov-i-tehnologij?from=rss"
       },
       {
-        "title": "Правительство утвердило порядок и сроки компенсации от операторов жертвам мошенников",
-        "url": "https://vc.ru/money/3289334-kompensatsiya-zhertvam-moshennikov-ot-operatorov-svyazi?from=rss"
+        "title": "Мосбиржа и «СПБ Биржа» запустили торги криптовалютами",
+        "url": "https://vc.ru/crypto/3290045-mosbirzha-i-spb-birzha-nachali-torgi-kriptovalyutami?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Локальный инференс на 40 ГБ VRAM за ~30000 руб: четыре P102-100 тянут Qwen3.8-27B с контекстом 150k",
-        "url": "https://habr.com/ru/articles/1114202/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114202"
+        "title": "Шпионский софт UltraMob около полугода распространялся через App Store под видом приложения для диагностики связи",
+        "url": "https://habr.com/ru/articles/1114628/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114628"
       },
       {
-        "title": "Я сократил инструкции для Claude Code в семь раз. Он стал на 40% дешевле и решает задачи так же",
-        "url": "https://habr.com/ru/articles/1114200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114200"
+        "title": "Крипта на российских биржах: что важно знать до первого клика",
+        "url": "https://habr.com/ru/companies/finam_broker/articles/1114608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114608"
       },
       {
-        "title": "Вайбкодинг как дуалистичный молоток",
-        "url": "https://habr.com/ru/articles/1114198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114198"
+        "title": "Тариф подорожал после создания заказа. С какой суммой сверять платёж?",
+        "url": "https://habr.com/ru/articles/1114624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114624"
       },
       {
-        "title": "МФЦ начнут платить россиянам за зрелищные жалобы",
-        "url": "https://habr.com/ru/articles/1114194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114194"
+        "title": "Секреты под замком: сертификация ФСТЭК, исследование рынка и новые возможности StarVault",
+        "url": "https://habr.com/ru/companies/orion_soft/articles/1114622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114622"
       },
       {
-        "title": "32 ученика — 32 варианта ОГЭ. Зачем я сделал свой конструктор КИМ",
-        "url": "https://habr.com/ru/articles/1114190/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114190"
+        "title": "Как перенести и восстановить виртуальные машины с VMware Cloud Director Availability",
+        "url": "https://habr.com/ru/companies/cloud4y/articles/1114620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114620"
       }
     ],
     "tproger": [
       {
-        "title": "Ai2 выпустила Olmicro: открытые модели до 2.7B с контекстом 64K",
-        "url": "https://tproger.ru/news/ai2-vypustila-olmicro-otkrytye-modeli-do-2-7b-s-kontekstom-64k"
+        "title": "JetBrains выпустила приложение Air для управления ИИ-агентами с телефона",
+        "url": "https://tproger.ru/news/jetbrains-vypustila-prilozhenie-air-dlya-upravleniya-ii-agentami-s"
       },
       {
-        "title": "Одна модель в разных обвязках: разброс ИИ-агентов достиг 44 п. п.",
-        "url": "https://tproger.ru/news/odna-model-v-raznyh-obvyazkah-razbros-ii-agentov-dostig-44-p-p"
+        "title": "Selectel оспаривает в КС нормы, по которым хостерам выносят запреты на будущее",
+        "url": "https://tproger.ru/news/selectel-osparivaet-v-ks-normy-po-kotorym-hosteram-vynosyat-zapr"
       },
       {
-        "title": "Мэйнтейнер SquashFS чуть не бросил сопровождение после ИИ-ревью, но остался",
-        "url": "https://tproger.ru/news/mejntejner-squashfs-chut-ne-brosil-soprovozhdenie-posle-ii-revyu"
+        "title": "Ядра Linux 5.10 и 5.15 сняли с поддержки: в них остались тысячи CVE",
+        "url": "https://tproger.ru/news/yadra-linux-5-10-i-5-15-snyali-s-podderzhki-v-nih-ostalis-tysyachi"
       },
       {
-        "title": "Mistral выложила Clipstral: поиск по фото и видео на одной H100",
-        "url": "https://tproger.ru/news/mistral-vylozhila-clipstral-poisk-po-foto-i-video-na-odnoj-h100"
+        "title": "Raspberry Pi OS перешла на ежедневные сборки, а Armbian 26.11 получил LUKS",
+        "url": "https://tproger.ru/news/raspberry-pi-os-perewla-na-ezhednevnye-sborki-a-armbian-26-11-po"
       },
       {
-        "title": "Амодеи предложил принципы регулирования фронтирного ИИ с «лимитом скорости»",
-        "url": "https://tproger.ru/news/amodei-predlozhil-principy-regulirovaniya-frontirnogo-ii-s-limito"
+        "title": "Нейросети для создания мелодии: ТОП-10 ИИ-сервисов в 2026 году",
+        "url": "https://tproger.ru/articles/nejroseti-dlya-sozdaniya-melodii-top-10-ii-servisov-v-2026-godu"
       }
     ]
   },
-  "summary": "Сводка digest-20261130-1852: Самара -4.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261201-1404: погода недоступна (HTTP Error 503: Service Unavailable); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
