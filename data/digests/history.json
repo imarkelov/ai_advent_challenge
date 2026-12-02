@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261027-0334",
-    "generated_at": "2026-10-27T03:34:10Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -1.0,
-      "feels_like_c": -3.9,
-      "description": "Преимущественно ясно",
-      "wind_ms": 4.1
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Идея для бизнеса: брать деньги за возможность поесть и потанцевать на чужой свадьбе",
-          "url": "https://vc.ru/money/3216172-ideya-biznesa-prodazha-mest-na-svadbah?from=rss"
-        },
-        {
-          "title": "Минцифры предупредило о возможных ограничениях мобильного интернета в центре Москвы 27-29 октября 2026 года",
-          "url": "https://vc.ru/services/3217615-mintsifry-predupredilo-ob-ogranicheniyakh-mobilnogo-interneta-v-moskve?from=rss"
-        },
-        {
-          "title": "Microsoft запустила программу добровольных увольнений в обмен на компенсации",
-          "url": "https://vc.ru/hr/3217458-microsoft-zapusk-programmu-dobrovolnogo-uvolneniya?from=rss"
-        },
-        {
-          "title": "«Яндекс» рассказал, что суперкомпьютеры уцелели после атак на дата-центры компании",
-          "url": "https://vc.ru/services/3212724-superkompyutery-yandeksa-uceleli-posle-atak?from=rss"
-        },
-        {
-          "title": "Банки попросили сделать обязательной предустановку сертификатов Минцифры на смартфоны в России",
-          "url": "https://vc.ru/services/3215975-obyazatelnaya-predustanovka-sertifikatov-mintsifry-na-smartfony?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Бесплатные воркшопы по миграции с VMware на open source-платформу Cozystack в Европе и США в октябре-декабре",
-          "url": "https://habr.com/ru/companies/aenix/news/1099798/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099798"
-        },
-        {
-          "title": "OpenAI представила GPT-6.1 Terra: быстрее работает с интерфейсами, реже ошибается и дешевле в API",
-          "url": "https://habr.com/ru/companies/otus/news/1099780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099780"
-        },
-        {
-          "title": "OWASP выпустил GenAI Red Teaming Manual v1.0",
-          "url": "https://habr.com/ru/news/1099746/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099746"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6.1 Terra",
-          "url": "https://habr.com/ru/companies/bothub/news/1099756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099756"
-        },
-        {
-          "title": "Дизайнер представил ADHD One — ретротрубку для звонков через iPhone",
-          "url": "https://habr.com/ru/news/1099754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1099754"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Резюме больше, а нанимать сложнее. Где буксует найм в ИТ",
-          "url": "https://tproger.ru/articles/kandidaty-ne-nahodyat-rabotu-kompanii-sotrudnikov-chto-mewaet"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6.1 Terra по $1 за миллион входных токенов и открыла Decisions API",
-          "url": "https://tproger.ru/news/openai-vypustila-gpt-6-1-terra-po-1-za-million-vhodnyh-tokenov"
-        },
-        {
-          "title": "Что запускать локально в октябре 2026: 6 открытых моделей от OCR на 76 МБ до серверных MoE",
-          "url": "https://tproger.ru/articles/chto-zapuskat-lokalno-v-oktyabre-2026-6-otkrytyh-modelej-ot-ocr"
-        },
-        {
-          "title": "Почему токены флагманских LLM подешевели до 80%, а расходы на ИИ-агентов продолжают расти: экономика API в 2026 году",
-          "url": "https://tproger.ru/articles/pochemu-tokeny-flagmanskih-llm-podeweveli-do-80-a-rashody-na-ii"
-        },
-        {
-          "title": "Нейросети для создания песен-поздравлений: ТОП-10 сервисов в 2026 году",
-          "url": "https://tproger.ru/articles/nejroseti-dlya-sozdaniya-pesen-pozdravlenij-top-10-servisov-v-202"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261027-0334: Самара -1.0°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261027-1133",
     "generated_at": "2026-10-27T11:33:06Z",
     "weather": {
@@ -7596,5 +7516,81 @@
       ]
     },
     "summary": "Сводка digest-20261201-1404: погода недоступна (HTTP Error 503: Service Unavailable); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261202-1451",
+    "generated_at": "2026-12-02T14:51:39Z",
+    "weather": {
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Умер Уоррен Баффетт — основатель Berkshire Hathaway и один из самых успешных в мире инвесторов",
+          "url": "https://vc.ru/offline/3292384-uorren-baffett-osnovatel-berkshire-hathaway?from=rss"
+        },
+        {
+          "title": "Приложение «ВКонтакте» под названием «Вкусняшка: гуляем вместе» пропало из App Store",
+          "url": "https://vc.ru/social/3293289-prilozhenie-vkontakte-vkusnyashka-propalo-iz-app-store?from=rss"
+        },
+        {
+          "title": "Устройство «Маяк» для определения геолокации машины и оплата в «Пэй» с кредитного лимита: «Яндекс» провёл конференцию YaC 2026",
+          "url": "https://vc.ru/services/3293432-ustroystvo-mayak-ot-yandeks-dlya-geolokatsii-i-oplata-v-pay?from=rss"
+        },
+        {
+          "title": "Великобритания ввела санкции против разработчика российского аналога Starlink — «Бюро 1440»",
+          "url": "https://vc.ru/legal/3293091-velikobritaniya-vvela-sanktsii-protiv-byuro-1440?from=rss"
+        },
+        {
+          "title": "Дженсен Хуанг на закрытых слушаниях в Конгрессе США заявил, что не передавал Элис Хуанг конфиденциальную информацию и не считает её шпионкой",
+          "url": "https://vc.ru/legal/3292543-dzhensen-huang-na-slushaniyakh-v-kongresse-ssha-o-shpionazhe-i-chipakh-nvidia?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "JetBrains запустила программу добровольного ухода для сотрудников",
+          "url": "https://habr.com/ru/articles/1115174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115174"
+        },
+        {
+          "title": "Мини-задача: проверяем фильтр заявок",
+          "url": "https://habr.com/ru/companies/naumen/articles/1115168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115168"
+        },
+        {
+          "title": "Дуров представил ленту новостей в Telegram и ИИ-проект Dictator",
+          "url": "https://habr.com/ru/articles/1115162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115162"
+        },
+        {
+          "title": "Вакансий дизайна на минимуме, а найма ещё меньше: что осенний отчёт Lenny Rachitsky говорит дизайнеру вне США",
+          "url": "https://habr.com/ru/articles/1115160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115160"
+        },
+        {
+          "title": "Вышла модель для глубоких исследований — DR Tulu 2",
+          "url": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114986"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Как настроить EditorConfig для Python, YAML и табуляции в Makefile",
+          "url": "https://tproger.ru/articles/kak-nastroit-editorconfig-dlya-python-yaml-i-tabulyacii-v-makefi"
+        },
+        {
+          "title": "Как получить дерево категорий одним запросом WITH RECURSIVE в SQL",
+          "url": "https://tproger.ru/articles/kak-poluchit-derevo-kategorij-odnim-zaprosom-with-recursive-v-sq"
+        },
+        {
+          "title": "Как проверить кеширование HTTP через ETag и If-None-Match в curl",
+          "url": "https://tproger.ru/articles/kak-proverit-kewirovanie-http-cherez-etag-i-if-none-match-v-curl"
+        },
+        {
+          "title": "Пример Server-Sent Events: как передать прогресс задачи в браузер",
+          "url": "https://tproger.ru/articles/primer-server-sent-events-kak-peredat-progress-zadachi-v-brauze"
+        },
+        {
+          "title": "Как сделать модальное окно на HTML с элементом dialog",
+          "url": "https://tproger.ru/articles/kak-sdelat-modalnoe-okno-na-html-s-elementom-dialog"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261202-1451: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

@@ -1,76 +1,76 @@
 {
-  "id": "digest-20261201-1404",
-  "generated_at": "2026-12-01T14:04:50Z",
+  "id": "digest-20261202-1451",
+  "generated_at": "2026-12-02T14:51:39Z",
   "weather": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Правительство утвердило плату за доступ банков и операторов к базам данных МВД — 50 рублей за запрос",
-        "url": "https://vc.ru/legal/3290981-plata-za-dostup-k-dannym-mvd-dlya-bankov-i-operatorov-svyazi?from=rss"
+        "title": "Умер Уоррен Баффетт — основатель Berkshire Hathaway и один из самых успешных в мире инвесторов",
+        "url": "https://vc.ru/offline/3292384-uorren-baffett-osnovatel-berkshire-hathaway?from=rss"
       },
       {
-        "title": "РБК: бизнес так и не нашёл замену рекламе в Telegram и YouTube — с 1 января 2027 года за неё могут начать штрафовать",
-        "url": "https://vc.ru/marketing/3291117-reklama-v-telegram-i-youtube-biznes-ishchet-zamenu?from=rss"
+        "title": "Приложение «ВКонтакте» под названием «Вкусняшка: гуляем вместе» пропало из App Store",
+        "url": "https://vc.ru/social/3293289-prilozhenie-vkontakte-vkusnyashka-propalo-iz-app-store?from=rss"
       },
       {
-        "title": "«ВКонтакте» и «VK Видео» представили обновлённый дизайн мобильных приложений — для соцсети также выпустили новую iOS-версию",
-        "url": "https://vc.ru/social/3288628-obnovlennyj-dizajn-prilozhenij-vkontakte-i-vk-video?from=rss"
+        "title": "Устройство «Маяк» для определения геолокации машины и оплата в «Пэй» с кредитного лимита: «Яндекс» провёл конференцию YaC 2026",
+        "url": "https://vc.ru/services/3293432-ustroystvo-mayak-ot-yandeks-dlya-geolokatsii-i-oplata-v-pay?from=rss"
       },
       {
-        "title": "Китай с 29 декабря 2026 года ограничит экспорт отдельных видов роботов и связанных с ними технологий и компонентов",
-        "url": "https://vc.ru/tech/3290656-kitai-ogranichit-eksport-robotov-i-tehnologij?from=rss"
+        "title": "Великобритания ввела санкции против разработчика российского аналога Starlink — «Бюро 1440»",
+        "url": "https://vc.ru/legal/3293091-velikobritaniya-vvela-sanktsii-protiv-byuro-1440?from=rss"
       },
       {
-        "title": "Мосбиржа и «СПБ Биржа» запустили торги криптовалютами",
-        "url": "https://vc.ru/crypto/3290045-mosbirzha-i-spb-birzha-nachali-torgi-kriptovalyutami?from=rss"
+        "title": "Дженсен Хуанг на закрытых слушаниях в Конгрессе США заявил, что не передавал Элис Хуанг конфиденциальную информацию и не считает её шпионкой",
+        "url": "https://vc.ru/legal/3292543-dzhensen-huang-na-slushaniyakh-v-kongresse-ssha-o-shpionazhe-i-chipakh-nvidia?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Шпионский софт UltraMob около полугода распространялся через App Store под видом приложения для диагностики связи",
-        "url": "https://habr.com/ru/articles/1114628/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114628"
+        "title": "JetBrains запустила программу добровольного ухода для сотрудников",
+        "url": "https://habr.com/ru/articles/1115174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115174"
       },
       {
-        "title": "Крипта на российских биржах: что важно знать до первого клика",
-        "url": "https://habr.com/ru/companies/finam_broker/articles/1114608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114608"
+        "title": "Мини-задача: проверяем фильтр заявок",
+        "url": "https://habr.com/ru/companies/naumen/articles/1115168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115168"
       },
       {
-        "title": "Тариф подорожал после создания заказа. С какой суммой сверять платёж?",
-        "url": "https://habr.com/ru/articles/1114624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114624"
+        "title": "Дуров представил ленту новостей в Telegram и ИИ-проект Dictator",
+        "url": "https://habr.com/ru/articles/1115162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115162"
       },
       {
-        "title": "Секреты под замком: сертификация ФСТЭК, исследование рынка и новые возможности StarVault",
-        "url": "https://habr.com/ru/companies/orion_soft/articles/1114622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114622"
+        "title": "Вакансий дизайна на минимуме, а найма ещё меньше: что осенний отчёт Lenny Rachitsky говорит дизайнеру вне США",
+        "url": "https://habr.com/ru/articles/1115160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115160"
       },
       {
-        "title": "Как перенести и восстановить виртуальные машины с VMware Cloud Director Availability",
-        "url": "https://habr.com/ru/companies/cloud4y/articles/1114620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114620"
+        "title": "Вышла модель для глубоких исследований — DR Tulu 2",
+        "url": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114986"
       }
     ],
     "tproger": [
       {
-        "title": "JetBrains выпустила приложение Air для управления ИИ-агентами с телефона",
-        "url": "https://tproger.ru/news/jetbrains-vypustila-prilozhenie-air-dlya-upravleniya-ii-agentami-s"
+        "title": "Как настроить EditorConfig для Python, YAML и табуляции в Makefile",
+        "url": "https://tproger.ru/articles/kak-nastroit-editorconfig-dlya-python-yaml-i-tabulyacii-v-makefi"
       },
       {
-        "title": "Selectel оспаривает в КС нормы, по которым хостерам выносят запреты на будущее",
-        "url": "https://tproger.ru/news/selectel-osparivaet-v-ks-normy-po-kotorym-hosteram-vynosyat-zapr"
+        "title": "Как получить дерево категорий одним запросом WITH RECURSIVE в SQL",
+        "url": "https://tproger.ru/articles/kak-poluchit-derevo-kategorij-odnim-zaprosom-with-recursive-v-sq"
       },
       {
-        "title": "Ядра Linux 5.10 и 5.15 сняли с поддержки: в них остались тысячи CVE",
-        "url": "https://tproger.ru/news/yadra-linux-5-10-i-5-15-snyali-s-podderzhki-v-nih-ostalis-tysyachi"
+        "title": "Как проверить кеширование HTTP через ETag и If-None-Match в curl",
+        "url": "https://tproger.ru/articles/kak-proverit-kewirovanie-http-cherez-etag-i-if-none-match-v-curl"
       },
       {
-        "title": "Raspberry Pi OS перешла на ежедневные сборки, а Armbian 26.11 получил LUKS",
-        "url": "https://tproger.ru/news/raspberry-pi-os-perewla-na-ezhednevnye-sborki-a-armbian-26-11-po"
+        "title": "Пример Server-Sent Events: как передать прогресс задачи в браузер",
+        "url": "https://tproger.ru/articles/primer-server-sent-events-kak-peredat-progress-zadachi-v-brauze"
       },
       {
-        "title": "Нейросети для создания мелодии: ТОП-10 ИИ-сервисов в 2026 году",
-        "url": "https://tproger.ru/articles/nejroseti-dlya-sozdaniya-melodii-top-10-ii-servisov-v-2026-godu"
+        "title": "Как сделать модальное окно на HTML с элементом dialog",
+        "url": "https://tproger.ru/articles/kak-sdelat-modalnoe-okno-na-html-s-elementom-dialog"
       }
     ]
   },
-  "summary": "Сводка digest-20261201-1404: погода недоступна (HTTP Error 503: Service Unavailable); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261202-1451: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
