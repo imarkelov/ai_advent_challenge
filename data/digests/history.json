@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261027-1133",
-    "generated_at": "2026-10-27T11:33:06Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 11.7,
-      "feels_like_c": 8.8,
-      "description": "Ясно",
-      "wind_ms": 3.7
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Whoosh на период межсезонья переведёт сотрудников на четырёхдневку и сократит зарплаты на 20% — это коснётся офисных сотрудников",
-          "url": "https://vc.ru/transport/3218219-whoosh-perevod-sotrudnikov-na-chetirednevku?from=rss"
-        },
-        {
-          "title": "Apple удалила VPN-клиент Incy из российского App Store",
-          "url": "https://vc.ru/services/3218611-apple-udavila-vpn-incy-iz-rossiiskogo-appstore?from=rss"
-        },
-        {
-          "title": "Минцифры хочет ввести для виртуальных операторов связи минимальный тариф в 250 рублей и запретить им использовать сети больше чем одного оператора — «Ъ»",
-          "url": "https://vc.ru/services/3218792-mincifry-vvodit-minimalnyj-tarif-dlya-virtualnyh-operatorov-svyazi?from=rss"
-        },
-        {
-          "title": "Wildberries открыл приём заявок от собственников складов на долгосрочную сдачу помещений в аренду",
-          "url": "https://vc.ru/marketplace/3218842-wildberries-prinimaet-zayavki-na-arendu-skladov?from=rss"
-        },
-        {
-          "title": "ЦБ Великобритании весной 2026 года начал проверку Revolut из-за опасений по поводу быстрого внедрения продуктов — FT",
-          "url": "https://vc.ru/money/3218569-czb-velikobritanii-proveryaet-revolut?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Роскомнадзор предложил ввести обязательную идентификацию детей в соцсетях",
-          "url": "https://habr.com/ru/news/1100048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100048"
-        },
-        {
-          "title": "Виртуальная электростанция для Google: как получить гигаватт мощности для дата‑центров",
-          "url": "https://habr.com/ru/news/1100044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100044"
-        },
-        {
-          "title": "«Лаборатория Касперского» помогла Интерполу задержать 1462 подозреваемых в киберпреступлениях в Африке",
-          "url": "https://habr.com/ru/news/1100042/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100042"
-        },
-        {
-          "title": "В Китае видеокарты Nvidia RTX 5090 используют в качестве доноров для AI‑серверов",
-          "url": "https://habr.com/ru/news/1100030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100030"
-        },
-        {
-          "title": "Microsoft улучшила встроенный тест скорости в Windows 11",
-          "url": "https://habr.com/ru/news/1100026/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100026"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Резюме больше, а нанимать сложнее. Где буксует найм в ИТ",
-          "url": "https://tproger.ru/articles/kandidaty-ne-nahodyat-rabotu-kompanii-sotrudnikov-chto-mewaet"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6.1 Terra по $1 за миллион входных токенов и открыла Decisions API",
-          "url": "https://tproger.ru/news/openai-vypustila-gpt-6-1-terra-po-1-za-million-vhodnyh-tokenov"
-        },
-        {
-          "title": "Что запускать локально в октябре 2026: 6 открытых моделей от OCR на 76 МБ до серверных MoE",
-          "url": "https://tproger.ru/articles/chto-zapuskat-lokalno-v-oktyabre-2026-6-otkrytyh-modelej-ot-ocr"
-        },
-        {
-          "title": "Почему токены флагманских LLM подешевели до 80%, а расходы на ИИ-агентов продолжают расти: экономика API в 2026 году",
-          "url": "https://tproger.ru/articles/pochemu-tokeny-flagmanskih-llm-podeweveli-do-80-a-rashody-na-ii"
-        },
-        {
-          "title": "Нейросети для создания песен-поздравлений: ТОП-10 сервисов в 2026 году",
-          "url": "https://tproger.ru/articles/nejroseti-dlya-sozdaniya-pesen-pozdravlenij-top-10-servisov-v-202"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261027-1133: Самара 11.7°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261027-1724",
     "generated_at": "2026-10-27T17:24:29Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261202-1451: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261203-1918",
+    "generated_at": "2026-12-03T19:18:01Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -5.3,
+      "feels_like_c": -9.7,
+      "description": "Пасмурно",
+      "wind_ms": 9.5
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Биткоин за сутки обвалился на более чем 11% после призыва крупных ИТ-компаний к «скорейшему» переходу на постквантовое шифрование",
+          "url": "https://vc.ru/crypto/3295684-bitkoin-obvalilsya-prizyv-it-kompaniy-shifrovaniyu?from=rss"
+        },
+        {
+          "title": "Минцифры разъяснило правила работы базы IMEI — отключать уже используемые в российских сетях устройства не будут",
+          "url": "https://vc.ru/tech/3295777-mintsifry-ob-yasnyaet-rabotu-bazy-imei?from=rss"
+        },
+        {
+          "title": "Instagram* не будет показывать в рекомендациях авторов, которые не маркируют ИИ-контент",
+          "url": "https://vc.ru/social/3295372-instagram-ne-budet-pokazyvat-ii-kontent-bez-markirovki?from=rss"
+        },
+        {
+          "title": "Правительство утвердило правила работы базы IMEI — в неё будут включать данные об устройствах, разрешённых и запрещённых к использованию в российских сотовых сетях",
+          "url": "https://vc.ru/tech/3294298-pravila-rabotyi-bazy-imei?from=rss"
+        },
+        {
+          "title": "День 1744: продажи новых легковых автомобилей в ноябре 2026-го упали на 14,5% год к году",
+          "url": "https://vc.ru/money/3294863-prodazhi-novykh-legkovykh-avtomobilei-v-rossii?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Не сайты хостеров, а сайты на хостингах: месяц замеров 63 сайтов на 8 российских хостингах",
+          "url": "https://habr.com/ru/articles/1115676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115676"
+        },
+        {
+          "title": "Существует ли свобода воли в мире алгоритмов: как мозг человека обходит детерминизм?",
+          "url": "https://habr.com/ru/articles/1115674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115674"
+        },
+        {
+          "title": "ИИ-стоматолог для Planmeca. Часть 2",
+          "url": "https://habr.com/ru/articles/1115672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115672"
+        },
+        {
+          "title": "От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера",
+          "url": "https://habr.com/ru/articles/1115670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115670"
+        },
+        {
+          "title": "DevSecOps как enablement: Security Champions, автоматизация и единый контур AppSec",
+          "url": "https://habr.com/ru/companies/rshb/articles/1115668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115668"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Техлид в телекоме: как расти в инженерной роли",
+          "url": "https://tproger.ru/articles/tehlid-v-telekome-kak-rasti-v-inzhenernoj-roli"
+        },
+        {
+          "title": "Почему все приложения стали одинаковыми и что с этим делают дизайнеры",
+          "url": "https://tproger.ru/articles/pochemu-vse-prilozheniya-stali-odinakovymi-i-chto-s-etim-delayut-diza"
+        },
+        {
+          "title": "Техгиганты зовут на постквантовую криптографию: пора ли и что случилось",
+          "url": "https://tproger.ru/news/tehgiganty-zovut-na-postkvantovuyu-kriptografiyu-pora-li-i-chto-sl"
+        },
+        {
+          "title": "GLM-5.4 вошла в топ-20 Code Arena и обошла GLM-5.3 на 69 очков",
+          "url": "https://tproger.ru/news/glm-5-4-vowla-v-top-20-code-arena-i-obowla-glm-5-3-na-69-ochkov"
+        },
+        {
+          "title": "8 техгигантов поддержали ускоренный переход на постквантовую криптографию",
+          "url": "https://tproger.ru/news/8-tehgigantov-podderzhali-uskorennyj-perehod-na-postkvantovuyu-kri"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261203-1918: Самара -5.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

@@ -1,76 +1,80 @@
 {
-  "id": "digest-20261202-1451",
-  "generated_at": "2026-12-02T14:51:39Z",
+  "id": "digest-20261203-1918",
+  "generated_at": "2026-12-03T19:18:01Z",
   "weather": {
-    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    "city": "Самара",
+    "temp_c": -5.3,
+    "feels_like_c": -9.7,
+    "description": "Пасмурно",
+    "wind_ms": 9.5
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Умер Уоррен Баффетт — основатель Berkshire Hathaway и один из самых успешных в мире инвесторов",
-        "url": "https://vc.ru/offline/3292384-uorren-baffett-osnovatel-berkshire-hathaway?from=rss"
+        "title": "Биткоин за сутки обвалился на более чем 11% после призыва крупных ИТ-компаний к «скорейшему» переходу на постквантовое шифрование",
+        "url": "https://vc.ru/crypto/3295684-bitkoin-obvalilsya-prizyv-it-kompaniy-shifrovaniyu?from=rss"
       },
       {
-        "title": "Приложение «ВКонтакте» под названием «Вкусняшка: гуляем вместе» пропало из App Store",
-        "url": "https://vc.ru/social/3293289-prilozhenie-vkontakte-vkusnyashka-propalo-iz-app-store?from=rss"
+        "title": "Минцифры разъяснило правила работы базы IMEI — отключать уже используемые в российских сетях устройства не будут",
+        "url": "https://vc.ru/tech/3295777-mintsifry-ob-yasnyaet-rabotu-bazy-imei?from=rss"
       },
       {
-        "title": "Устройство «Маяк» для определения геолокации машины и оплата в «Пэй» с кредитного лимита: «Яндекс» провёл конференцию YaC 2026",
-        "url": "https://vc.ru/services/3293432-ustroystvo-mayak-ot-yandeks-dlya-geolokatsii-i-oplata-v-pay?from=rss"
+        "title": "Instagram* не будет показывать в рекомендациях авторов, которые не маркируют ИИ-контент",
+        "url": "https://vc.ru/social/3295372-instagram-ne-budet-pokazyvat-ii-kontent-bez-markirovki?from=rss"
       },
       {
-        "title": "Великобритания ввела санкции против разработчика российского аналога Starlink — «Бюро 1440»",
-        "url": "https://vc.ru/legal/3293091-velikobritaniya-vvela-sanktsii-protiv-byuro-1440?from=rss"
+        "title": "Правительство утвердило правила работы базы IMEI — в неё будут включать данные об устройствах, разрешённых и запрещённых к использованию в российских сотовых сетях",
+        "url": "https://vc.ru/tech/3294298-pravila-rabotyi-bazy-imei?from=rss"
       },
       {
-        "title": "Дженсен Хуанг на закрытых слушаниях в Конгрессе США заявил, что не передавал Элис Хуанг конфиденциальную информацию и не считает её шпионкой",
-        "url": "https://vc.ru/legal/3292543-dzhensen-huang-na-slushaniyakh-v-kongresse-ssha-o-shpionazhe-i-chipakh-nvidia?from=rss"
+        "title": "День 1744: продажи новых легковых автомобилей в ноябре 2026-го упали на 14,5% год к году",
+        "url": "https://vc.ru/money/3294863-prodazhi-novykh-legkovykh-avtomobilei-v-rossii?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "JetBrains запустила программу добровольного ухода для сотрудников",
-        "url": "https://habr.com/ru/articles/1115174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115174"
+        "title": "Не сайты хостеров, а сайты на хостингах: месяц замеров 63 сайтов на 8 российских хостингах",
+        "url": "https://habr.com/ru/articles/1115676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115676"
       },
       {
-        "title": "Мини-задача: проверяем фильтр заявок",
-        "url": "https://habr.com/ru/companies/naumen/articles/1115168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115168"
+        "title": "Существует ли свобода воли в мире алгоритмов: как мозг человека обходит детерминизм?",
+        "url": "https://habr.com/ru/articles/1115674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115674"
       },
       {
-        "title": "Дуров представил ленту новостей в Telegram и ИИ-проект Dictator",
-        "url": "https://habr.com/ru/articles/1115162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115162"
+        "title": "ИИ-стоматолог для Planmeca. Часть 2",
+        "url": "https://habr.com/ru/articles/1115672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115672"
       },
       {
-        "title": "Вакансий дизайна на минимуме, а найма ещё меньше: что осенний отчёт Lenny Rachitsky говорит дизайнеру вне США",
-        "url": "https://habr.com/ru/articles/1115160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115160"
+        "title": "От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера",
+        "url": "https://habr.com/ru/articles/1115670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115670"
       },
       {
-        "title": "Вышла модель для глубоких исследований — DR Tulu 2",
-        "url": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114986"
+        "title": "DevSecOps как enablement: Security Champions, автоматизация и единый контур AppSec",
+        "url": "https://habr.com/ru/companies/rshb/articles/1115668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115668"
       }
     ],
     "tproger": [
       {
-        "title": "Как настроить EditorConfig для Python, YAML и табуляции в Makefile",
-        "url": "https://tproger.ru/articles/kak-nastroit-editorconfig-dlya-python-yaml-i-tabulyacii-v-makefi"
+        "title": "Техлид в телекоме: как расти в инженерной роли",
+        "url": "https://tproger.ru/articles/tehlid-v-telekome-kak-rasti-v-inzhenernoj-roli"
       },
       {
-        "title": "Как получить дерево категорий одним запросом WITH RECURSIVE в SQL",
-        "url": "https://tproger.ru/articles/kak-poluchit-derevo-kategorij-odnim-zaprosom-with-recursive-v-sq"
+        "title": "Почему все приложения стали одинаковыми и что с этим делают дизайнеры",
+        "url": "https://tproger.ru/articles/pochemu-vse-prilozheniya-stali-odinakovymi-i-chto-s-etim-delayut-diza"
       },
       {
-        "title": "Как проверить кеширование HTTP через ETag и If-None-Match в curl",
-        "url": "https://tproger.ru/articles/kak-proverit-kewirovanie-http-cherez-etag-i-if-none-match-v-curl"
+        "title": "Техгиганты зовут на постквантовую криптографию: пора ли и что случилось",
+        "url": "https://tproger.ru/news/tehgiganty-zovut-na-postkvantovuyu-kriptografiyu-pora-li-i-chto-sl"
       },
       {
-        "title": "Пример Server-Sent Events: как передать прогресс задачи в браузер",
-        "url": "https://tproger.ru/articles/primer-server-sent-events-kak-peredat-progress-zadachi-v-brauze"
+        "title": "GLM-5.4 вошла в топ-20 Code Arena и обошла GLM-5.3 на 69 очков",
+        "url": "https://tproger.ru/news/glm-5-4-vowla-v-top-20-code-arena-i-obowla-glm-5-3-na-69-ochkov"
       },
       {
-        "title": "Как сделать модальное окно на HTML с элементом dialog",
-        "url": "https://tproger.ru/articles/kak-sdelat-modalnoe-okno-na-html-s-elementom-dialog"
+        "title": "8 техгигантов поддержали ускоренный переход на постквантовую криптографию",
+        "url": "https://tproger.ru/news/8-tehgigantov-podderzhali-uskorennyj-perehod-na-postkvantovuyu-kri"
       }
     ]
   },
-  "summary": "Сводка digest-20261202-1451: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261203-1918: Самара -5.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
