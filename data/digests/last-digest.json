@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261203-1918",
-  "generated_at": "2026-12-03T19:18:01Z",
+  "id": "digest-20261204-1249",
+  "generated_at": "2026-12-04T12:49:44Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.3,
-    "feels_like_c": -9.7,
+    "temp_c": -5.9,
+    "feels_like_c": -10.4,
     "description": "Пасмурно",
-    "wind_ms": 9.5
+    "wind_ms": 8.9
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Биткоин за сутки обвалился на более чем 11% после призыва крупных ИТ-компаний к «скорейшему» переходу на постквантовое шифрование",
-        "url": "https://vc.ru/crypto/3295684-bitkoin-obvalilsya-prizyv-it-kompaniy-shifrovaniyu?from=rss"
+        "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
+        "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
       },
       {
-        "title": "Минцифры разъяснило правила работы базы IMEI — отключать уже используемые в российских сетях устройства не будут",
-        "url": "https://vc.ru/tech/3295777-mintsifry-ob-yasnyaet-rabotu-bazy-imei?from=rss"
+        "title": "«Яндекс Go» запустил трансферы на российские горнолыжные курорты, в том числе Архыз, Домбай, Шерегеш и Манжерок",
+        "url": "https://vc.ru/transport/3297611-yandeks-go-transfery-gornolyzhnyye-kurorty?from=rss"
       },
       {
-        "title": "Instagram* не будет показывать в рекомендациях авторов, которые не маркируют ИИ-контент",
-        "url": "https://vc.ru/social/3295372-instagram-ne-budet-pokazyvat-ii-kontent-bez-markirovki?from=rss"
+        "title": "«2ГИС» начал показывать водителям во время поездок места, где они получали штрафы",
+        "url": "https://vc.ru/transport/3297663-2gis-i-sber-zapustili-kartu-shtrafov-dlya-voditeley?from=rss"
       },
       {
-        "title": "Правительство утвердило правила работы базы IMEI — в неё будут включать данные об устройствах, разрешённых и запрещённых к использованию в российских сотовых сетях",
-        "url": "https://vc.ru/tech/3294298-pravila-rabotyi-bazy-imei?from=rss"
+        "title": "Ответ мёртвому интернету: в Нью-Йорке прошла «Фермерская ярмарка датасетов» — участники обменивались личными коллекциями данных, но не ради обучения ИИ",
+        "url": "https://vc.ru/offline/3297878-fermerskaya-yarmarka-datasetov-v-nyu-yorke?from=rss"
       },
       {
-        "title": "День 1744: продажи новых легковых автомобилей в ноябре 2026-го упали на 14,5% год к году",
-        "url": "https://vc.ru/money/3294863-prodazhi-novykh-legkovykh-avtomobilei-v-rossii?from=rss"
+        "title": "[Завершилась] Текстовая трансляция: топ-менеджеры «Сбера» подводят итоги 2026 года и делятся планами на 2027-й",
+        "url": "https://vc.ru/promo/3295230-itogi-konferencii-sdelano-v-sbere-erid-2VfnxxG6kah?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Не сайты хостеров, а сайты на хостингах: месяц замеров 63 сайтов на 8 российских хостингах",
-        "url": "https://habr.com/ru/articles/1115676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115676"
+        "title": "DoorDash сообщила об утечке данных в результате кибератаки с применением ИИ",
+        "url": "https://habr.com/ru/articles/1115950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115950"
       },
       {
-        "title": "Существует ли свобода воли в мире алгоритмов: как мозг человека обходит детерминизм?",
-        "url": "https://habr.com/ru/articles/1115674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115674"
+        "title": "Почему в файтингах ноги скользят по полу. И как я попытался это исправить",
+        "url": "https://habr.com/ru/articles/1115982/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115982"
       },
       {
-        "title": "ИИ-стоматолог для Planmeca. Часть 2",
-        "url": "https://habr.com/ru/articles/1115672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115672"
+        "title": "Бегство из Хрустального Терема. Часть 1 (Главы I‑V)",
+        "url": "https://habr.com/ru/articles/1115976/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115976"
       },
       {
-        "title": "От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера",
-        "url": "https://habr.com/ru/articles/1115670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115670"
+        "title": "Тусклая, но долгоживущая сверхновая удивила астрономов",
+        "url": "https://habr.com/ru/articles/1115974/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115974"
       },
       {
-        "title": "DevSecOps как enablement: Security Champions, автоматизация и единый контур AppSec",
-        "url": "https://habr.com/ru/companies/rshb/articles/1115668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115668"
+        "title": "Совет брать Python для вайбкодинга устарел к концу 2026 года",
+        "url": "https://habr.com/ru/articles/1115970/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115970"
       }
     ],
     "tproger": [
       {
-        "title": "Техлид в телекоме: как расти в инженерной роли",
-        "url": "https://tproger.ru/articles/tehlid-v-telekome-kak-rasti-v-inzhenernoj-roli"
+        "title": "Как растёт верификатор в YADRO: чего ждут от джуна, мидла и сеньора",
+        "url": "https://tproger.ru/articles/kak-rastyot-verifikator-v-yadro-chego-zhdut-ot-dzhuna-midla-i-sen"
       },
       {
-        "title": "Почему все приложения стали одинаковыми и что с этим делают дизайнеры",
-        "url": "https://tproger.ru/articles/pochemu-vse-prilozheniya-stali-odinakovymi-i-chto-s-etim-delayut-diza"
+        "title": "Qwen4-35B-A3B возглавила индекс Artificial Analysis до 150 млрд параметров",
+        "url": "https://tproger.ru/news/qwen4-35b-a3b-vozglavila-indeks-artificial-analysis-do-150-mlrd"
       },
       {
-        "title": "Техгиганты зовут на постквантовую криптографию: пора ли и что случилось",
-        "url": "https://tproger.ru/news/tehgiganty-zovut-na-postkvantovuyu-kriptografiyu-pora-li-i-chto-sl"
+        "title": "Qwen открыла веса Qwen4-35B-A3B с контекстом в 1 млн токенов",
+        "url": "https://tproger.ru/news/qwen-otkryla-vesa-qwen4-35b-a3b-s-kontekstom-v-1-mln-tokenov"
       },
       {
-        "title": "GLM-5.4 вошла в топ-20 Code Arena и обошла GLM-5.3 на 69 очков",
-        "url": "https://tproger.ru/news/glm-5-4-vowla-v-top-20-code-arena-i-obowla-glm-5-3-na-69-ochkov"
+        "title": "openSUSE закроет хостинг кода code.opensuse.org 7 декабря 2026 года",
+        "url": "https://tproger.ru/news/opensuse-zakroet-hosting-koda-code-opensuse-org-7-dekabrya-2026-g"
       },
       {
-        "title": "8 техгигантов поддержали ускоренный переход на постквантовую криптографию",
-        "url": "https://tproger.ru/news/8-tehgigantov-podderzhali-uskorennyj-perehod-na-postkvantovuyu-kri"
+        "title": "GitHub перевёл сервер-серверную аутентификацию Copilot SDK в общий доступ",
+        "url": "https://tproger.ru/news/github-perevyol-server-servernuyu-autentifikaciyu-copilot-sdk-v-obshh"
       }
     ]
   },
-  "summary": "Сводка digest-20261203-1918: Самара -5.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261204-1249: Самара -5.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
