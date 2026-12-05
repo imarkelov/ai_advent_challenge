@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261028-1203",
-    "generated_at": "2026-10-28T12:03:17Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 11.9,
-      "feels_like_c": 9.8,
-      "description": "Ясно",
-      "wind_ms": 0.8
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Восемь лет труда, почти 5000 сотрудников и $1 млрд ради «чистого удовольствия»: как разрабатывалась GTA VI",
-          "url": "https://vc.ru/story/3206511-razrabotka-gta-vi-trudnosti-i-byudzhet?from=rss"
-        },
-        {
-          "title": "Роскомнадзор внёс Apple и Microsoft в реестр ОРИ — обязал хранить данные о пользователях и делиться ими с властями",
-          "url": "https://vc.ru/legal/3220542-roskomnadzor-vklyuchil-apple-i-microsoft-v-reestr-ori?from=rss"
-        },
-        {
-          "title": "Первый китайский ИИ-фильм провалился в прокате — за неделю он собрал $181 тысячу при стоимости производства в $1,5 млн",
-          "url": "https://vc.ru/media/3221028-proval-pervogo-kitayskogo-ii-filma-sansindui-budushchee-i-proshloe?from=rss"
-        },
-        {
-          "title": "Wildberries запустил сервис самовывоза товаров из торговых точек партнёров для всех пользователей",
-          "url": "https://vc.ru/marketplace/3220893-wildberries-zapustil-click-and-collect-samovyvoz?from=rss"
-        },
-        {
-          "title": "Отчёт Ozon за квартал: чистая прибыль — 3,7 млрд рублей, резервы по убыткам из-за атак на склады — 30,1 млрд рублей",
-          "url": "https://vc.ru/marketplace/3220677-otchet-ozon-chistaya-pribyl-37-mlrd-rubley?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "В Калифорнии на шоссе I-880 сгорел электрогрузовик Tesla Semi",
-          "url": "https://habr.com/ru/news/1100572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100572"
-        },
-        {
-          "title": "Роскомнадзор внёс Apple и Microsoft в реестр организаторов распространения информации",
-          "url": "https://habr.com/ru/news/1100560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100560"
-        },
-        {
-          "title": "В PowerToys 0.102 для Windows 11 устранили два бага",
-          "url": "https://habr.com/ru/news/1100540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100540"
-        },
-        {
-          "title": "Сатья Наделла изменил мнение о безопасности повышения мощности ИИ",
-          "url": "https://habr.com/ru/news/1100536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100536"
-        },
-        {
-          "title": "Cloudflare и VoidZero представили tsrs — порт TypeScript на Rust, сгенерированный ИИ",
-          "url": "https://habr.com/ru/companies/selectel/news/1100148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100148"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как проверить зависимости проекта на уязвимости",
-          "url": "https://tproger.ru/articles/kak-proverit-zavisimosti-proekta-na-uyazvimosti"
-        },
-        {
-          "title": "Как я за два дня написал 30 open-source библиотек для Python, JS и SkyForge и автоматизировал релизы",
-          "url": "https://tproger.ru/articles/kak-ya-za-dva-dnya-napisal-30-open-source-bibliotek-dlya-python-js"
-        },
-        {
-          "title": "Как проверить, что память ИИ-агента работает, а не просто «есть»: методика за один вечер",
-          "url": "https://tproger.ru/articles/kak-proverit-chto-pamyat-ii-agenta-rabotaet-a-ne-prosto-est"
-        },
-        {
-          "title": "5 способов защитить ИИ-агента от prompt injection",
-          "url": "https://tproger.ru/articles/5-sposobov-zashhitit-ii-agenta-ot-prompt-injection"
-        },
-        {
-          "title": "ИИ для создания каверов: ТОП-10 нейросетей в 2026 году",
-          "url": "https://tproger.ru/articles/ii-dlya-sozdaniya-kaverov-top-10-nejrosetej-v-2026-godu"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261028-1203: Самара 11.9°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261028-2208",
     "generated_at": "2026-10-28T22:08:22Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261205-1509: Самара -10.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261205-2347",
+    "generated_at": "2026-12-05T23:47:21Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -11.6,
+      "feels_like_c": -16.2,
+      "description": "Пасмурно",
+      "wind_ms": 7.6
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
+          "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
+        },
+        {
+          "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
+          "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
+        },
+        {
+          "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
+          "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
+        },
+        {
+          "title": "Комиссия по ценным бумагам и биржам США обвинила Freedom Holding Тимура Турлова в мошенничестве",
+          "url": "https://vc.ru/money/3298971-obvineniya-freedom-holding-i-timura-turlova-v-moshennichestve-ot-sec?from=rss"
+        },
+        {
+          "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
+          "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra",
+          "url": "https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426"
+        },
+        {
+          "title": "Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта",
+          "url": "https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116424"
+        },
+        {
+          "title": "OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках",
+          "url": "https://habr.com/ru/articles/1116418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116418"
+        },
+        {
+          "title": "Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти",
+          "url": "https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412"
+        },
+        {
+          "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
+          "url": "https://habr.com/ru/articles/1116410/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116410"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Mistral показала, как кодинг-агент Vibe работает с большими репозиториями",
+          "url": "https://tproger.ru/news/mistral-pokazala-kak-koding-agent-vibe-rabotaet-s-bolwimi-repo"
+        },
+        {
+          "title": "Omarchy 4.6 рекомендует локальные ИИ-модели по видеокарте и объёму ОЗУ",
+          "url": "https://tproger.ru/news/omarchy-4-6-rekomenduet-lokalnye-ii-modeli-po-videokarte-i-obyo"
+        },
+        {
+          "title": "Volkswagen и госкошельки стран ЕС не пускают пользователей GrapheneOS",
+          "url": "https://tproger.ru/news/volkswagen-i-goskowelki-stran-es-ne-puskayut-polzovatelej-graph"
+        },
+        {
+          "title": "PeerTube 9.0 научился распределять нагрузку между несколькими узлами",
+          "url": "https://tproger.ru/news/peertube-9-0-nauchilsya-raspredelyat-nagruzku-mezhdu-neskolkimi-uz"
+        },
+        {
+          "title": "OpenSSH сменил тип ключа по умолчанию в ssh-keygen на ECDSA P-384",
+          "url": "https://tproger.ru/news/openssh-smenil-tip-klyucha-po-umolchaniyu-v-ssh-keygen-na-ecdsa-p-38"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261205-2347: Самара -11.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
