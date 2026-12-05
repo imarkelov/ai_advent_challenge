@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261205-0035",
-  "generated_at": "2026-12-05T00:35:57Z",
+  "id": "digest-20261205-1509",
+  "generated_at": "2026-12-05T15:09:37Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.2,
-    "feels_like_c": -13.4,
-    "description": "Переменная облачность",
-    "wind_ms": 5.9
+    "temp_c": -10.5,
+    "feels_like_c": -14.2,
+    "description": "Ясно",
+    "wind_ms": 1.4
   },
   "news": {
     "vc.ru": [
       {
-        "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
-        "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
-      },
-      {
         "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
         "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
+      },
+      {
+        "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
+        "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
       },
       {
         "title": "Комиссия по ценным бумагам и биржам США обвинила Freedom Holding Тимура Турлова в мошенничестве",
         "url": "https://vc.ru/money/3298971-obvineniya-freedom-holding-i-timura-turlova-v-moshennichestve-ot-sec?from=rss"
       },
       {
-        "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
-        "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
+        "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
+        "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
       },
       {
-        "title": "«2ГИС» начал показывать водителям во время поездок места, где они получали штрафы",
-        "url": "https://vc.ru/transport/3297663-2gis-i-sber-zapustili-kartu-shtrafov-dlya-voditeley?from=rss"
+        "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
+        "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона",
-        "url": "https://habr.com/ru/articles/1115882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115882"
+        "title": "Как я хакнул кнопочный телефон от Samsung, превратил его в смартфон, и научил запускать нативный софт на C++",
+        "url": "https://habr.com/ru/companies/timeweb/articles/1116230/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116230"
       },
       {
-        "title": "Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP",
-        "url": "https://habr.com/ru/articles/1116178/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116178"
+        "title": "Как Тейлор взломал маркетинг с помощью AI",
+        "url": "https://habr.com/ru/articles/1116326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116326"
       },
       {
-        "title": "Хлопок одной рукой: первый мелкосерийный вариант",
-        "url": "https://habr.com/ru/articles/1105730/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105730"
+        "title": "Откликнуться первым: как рекрутёры разбирают отклики в 2026 году и что с этим делать",
+        "url": "https://habr.com/ru/articles/1116320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116320"
       },
       {
-        "title": "Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория",
-        "url": "https://habr.com/ru/articles/1116048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116048"
+        "title": "Поймать шум",
+        "url": "https://habr.com/ru/articles/1116318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116318"
       },
       {
-        "title": "Как я поставил Claude Code на расписание и не сломал main",
-        "url": "https://habr.com/ru/articles/1116162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116162"
+        "title": "Купить или написать самим: как ИИ поменял наш список подписок в GPTunneL",
+        "url": "https://habr.com/ru/companies/gptunnel/articles/1116316/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116316"
       }
     ],
     "tproger": [
       {
+        "title": "Composer исправил уязвимость, а pnpm, uv, mise и Bundler ужесточили проверки",
+        "url": "https://tproger.ru/news/composer-ispravil-uyazvimost-a-pnpm-uv-mise-i-bundler-uzhestoch"
+      },
+      {
+        "title": "FreeCAD 26.3 вышел с календарной нумерацией и тремя релизами в год",
+        "url": "https://tproger.ru/news/freecad-26-3-vywel-s-kalendarnoj-numeraciej-i-tremya-relizami-v-g"
+      },
+      {
+        "title": "OpenAI заявила об опровержении гладкой гипотезы Пуанкаре в размерности 4",
+        "url": "https://tproger.ru/news/openai-zayavila-ob-oproverzhenii-gladkoj-gipotezy-puankare-v-razme"
+      },
+      {
+        "title": "В статье OpenAI нашли первую суперлинейную нижнюю оценку для булевых схем",
+        "url": "https://tproger.ru/news/v-state-openai-nawli-pervuyu-superlinejnuyu-nizhnyuyu-ocenku-dlya-bul"
+      },
+      {
         "title": "Альфа Ladybird 2026.49.1 закрыла уязвимости и починила установку на Linux",
         "url": "https://tproger.ru/news/alfa-ladybird-2026-49-1-zakryla-uyazvimosti-i-pochinila-ustanovku"
-      },
-      {
-        "title": "GitHub отключит бессрочные user-токены для новых приложений с 5 января",
-        "url": "https://tproger.ru/news/github-otklyuchit-bessrochnye-user-tokeny-dlya-novyh-prilozhenij-s-5"
-      },
-      {
-        "title": "Вышел SGLang 1.0 с роутером на Rust и строгой проверкой настроек",
-        "url": "https://tproger.ru/news/vywel-sglang-1-0-s-routerom-na-rust-i-strogoj-proverkoj-nastroek"
-      },
-      {
-        "title": "ИИ-агент сравнялся с детективами в сборе досье: $16 против $284",
-        "url": "https://tproger.ru/news/ii-agent-sravnyalsya-s-detektivami-v-sbore-dose-16-protiv-284"
-      },
-      {
-        "title": "Mercurial 7.2.6 закрыл 4 уязвимости с выполнением кода через репозитории",
-        "url": "https://tproger.ru/news/mercurial-7-2-6-zakryl-4-uyazvimosti-s-vypolneniem-koda-cherez-rep"
       }
     ]
   },
-  "summary": "Сводка digest-20261205-0035: Самара -9.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261205-1509: Самара -10.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
