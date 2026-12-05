@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261204-1249",
-  "generated_at": "2026-12-04T12:49:44Z",
+  "id": "digest-20261205-0035",
+  "generated_at": "2026-12-05T00:35:57Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.9,
-    "feels_like_c": -10.4,
-    "description": "Пасмурно",
-    "wind_ms": 8.9
+    "temp_c": -9.2,
+    "feels_like_c": -13.4,
+    "description": "Переменная облачность",
+    "wind_ms": 5.9
   },
   "news": {
     "vc.ru": [
@@ -15,66 +15,66 @@
         "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
       },
       {
-        "title": "«Яндекс Go» запустил трансферы на российские горнолыжные курорты, в том числе Архыз, Домбай, Шерегеш и Манжерок",
-        "url": "https://vc.ru/transport/3297611-yandeks-go-transfery-gornolyzhnyye-kurorty?from=rss"
+        "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
+        "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
+      },
+      {
+        "title": "Комиссия по ценным бумагам и биржам США обвинила Freedom Holding Тимура Турлова в мошенничестве",
+        "url": "https://vc.ru/money/3298971-obvineniya-freedom-holding-i-timura-turlova-v-moshennichestve-ot-sec?from=rss"
+      },
+      {
+        "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
+        "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
       },
       {
         "title": "«2ГИС» начал показывать водителям во время поездок места, где они получали штрафы",
         "url": "https://vc.ru/transport/3297663-2gis-i-sber-zapustili-kartu-shtrafov-dlya-voditeley?from=rss"
-      },
-      {
-        "title": "Ответ мёртвому интернету: в Нью-Йорке прошла «Фермерская ярмарка датасетов» — участники обменивались личными коллекциями данных, но не ради обучения ИИ",
-        "url": "https://vc.ru/offline/3297878-fermerskaya-yarmarka-datasetov-v-nyu-yorke?from=rss"
-      },
-      {
-        "title": "[Завершилась] Текстовая трансляция: топ-менеджеры «Сбера» подводят итоги 2026 года и делятся планами на 2027-й",
-        "url": "https://vc.ru/promo/3295230-itogi-konferencii-sdelano-v-sbere-erid-2VfnxxG6kah?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "DoorDash сообщила об утечке данных в результате кибератаки с применением ИИ",
-        "url": "https://habr.com/ru/articles/1115950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115950"
+        "title": "MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона",
+        "url": "https://habr.com/ru/articles/1115882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115882"
       },
       {
-        "title": "Почему в файтингах ноги скользят по полу. И как я попытался это исправить",
-        "url": "https://habr.com/ru/articles/1115982/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115982"
+        "title": "Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP",
+        "url": "https://habr.com/ru/articles/1116178/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116178"
       },
       {
-        "title": "Бегство из Хрустального Терема. Часть 1 (Главы I‑V)",
-        "url": "https://habr.com/ru/articles/1115976/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115976"
+        "title": "Хлопок одной рукой: первый мелкосерийный вариант",
+        "url": "https://habr.com/ru/articles/1105730/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105730"
       },
       {
-        "title": "Тусклая, но долгоживущая сверхновая удивила астрономов",
-        "url": "https://habr.com/ru/articles/1115974/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115974"
+        "title": "Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория",
+        "url": "https://habr.com/ru/articles/1116048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116048"
       },
       {
-        "title": "Совет брать Python для вайбкодинга устарел к концу 2026 года",
-        "url": "https://habr.com/ru/articles/1115970/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115970"
+        "title": "Как я поставил Claude Code на расписание и не сломал main",
+        "url": "https://habr.com/ru/articles/1116162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116162"
       }
     ],
     "tproger": [
       {
-        "title": "Как растёт верификатор в YADRO: чего ждут от джуна, мидла и сеньора",
-        "url": "https://tproger.ru/articles/kak-rastyot-verifikator-v-yadro-chego-zhdut-ot-dzhuna-midla-i-sen"
+        "title": "Альфа Ladybird 2026.49.1 закрыла уязвимости и починила установку на Linux",
+        "url": "https://tproger.ru/news/alfa-ladybird-2026-49-1-zakryla-uyazvimosti-i-pochinila-ustanovku"
       },
       {
-        "title": "Qwen4-35B-A3B возглавила индекс Artificial Analysis до 150 млрд параметров",
-        "url": "https://tproger.ru/news/qwen4-35b-a3b-vozglavila-indeks-artificial-analysis-do-150-mlrd"
+        "title": "GitHub отключит бессрочные user-токены для новых приложений с 5 января",
+        "url": "https://tproger.ru/news/github-otklyuchit-bessrochnye-user-tokeny-dlya-novyh-prilozhenij-s-5"
       },
       {
-        "title": "Qwen открыла веса Qwen4-35B-A3B с контекстом в 1 млн токенов",
-        "url": "https://tproger.ru/news/qwen-otkryla-vesa-qwen4-35b-a3b-s-kontekstom-v-1-mln-tokenov"
+        "title": "Вышел SGLang 1.0 с роутером на Rust и строгой проверкой настроек",
+        "url": "https://tproger.ru/news/vywel-sglang-1-0-s-routerom-na-rust-i-strogoj-proverkoj-nastroek"
       },
       {
-        "title": "openSUSE закроет хостинг кода code.opensuse.org 7 декабря 2026 года",
-        "url": "https://tproger.ru/news/opensuse-zakroet-hosting-koda-code-opensuse-org-7-dekabrya-2026-g"
+        "title": "ИИ-агент сравнялся с детективами в сборе досье: $16 против $284",
+        "url": "https://tproger.ru/news/ii-agent-sravnyalsya-s-detektivami-v-sbore-dose-16-protiv-284"
       },
       {
-        "title": "GitHub перевёл сервер-серверную аутентификацию Copilot SDK в общий доступ",
-        "url": "https://tproger.ru/news/github-perevyol-server-servernuyu-autentifikaciyu-copilot-sdk-v-obshh"
+        "title": "Mercurial 7.2.6 закрыл 4 уязвимости с выполнением кода через репозитории",
+        "url": "https://tproger.ru/news/mercurial-7-2-6-zakryl-4-uyazvimosti-s-vypolneniem-koda-cherez-rep"
       }
     ]
   },
-  "summary": "Сводка digest-20261204-1249: Самара -5.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261205-0035: Самара -9.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
