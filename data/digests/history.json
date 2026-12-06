@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261028-2208",
-    "generated_at": "2026-10-28T22:08:22Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -0.3,
-      "feels_like_c": -3.0,
-      "description": "Туман",
-      "wind_ms": 3.0
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Круизный лайнер Villa Vie Odyssey остановил «непрерывное» кругосветное путешествие и «выселил» постояльцев в Камбодже — из-за роста цен на топливо",
-          "url": "https://vc.ru/offline/3221954-kruiznyj-lajner-villa-vie-odyssey-vyiselil-passazhirov-v-kambodzhe?from=rss"
-        },
-        {
-          "title": "Восемь лет труда, почти 5000 сотрудников и $1 млрд ради «чистого удовольствия»: как разрабатывалась GTA VI",
-          "url": "https://vc.ru/story/3206511-razrabotka-gta-vi-trudnosti-i-byudzhet?from=rss"
-        },
-        {
-          "title": "Первый китайский ИИ-фильм провалился в прокате — за неделю он собрал $181 тысячу при производстве в $1,5 млн",
-          "url": "https://vc.ru/media/3221028-proval-pervogo-kitayskogo-ii-filma-sansindui-budushchee-i-proshloe?from=rss"
-        },
-        {
-          "title": "Роскомнадзор внёс Apple и Microsoft в реестр ОРИ — обязал хранить данные о пользователях и делиться ими с властями",
-          "url": "https://vc.ru/legal/3220542-roskomnadzor-vklyuchil-apple-i-microsoft-v-reestr-ori?from=rss"
-        },
-        {
-          "title": "Wildberries запустил сервис самовывоза товаров из торговых точек партнёров для всех пользователей",
-          "url": "https://vc.ru/marketplace/3220893-wildberries-zapustil-click-and-collect-samovyvoz?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Arrowmax представила умную отвёртку с камерой и нейросетью для подбора бит",
-          "url": "https://habr.com/ru/news/1100820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100820"
-        },
-        {
-          "title": "Исследователь нашёл способ взломать Telegram через анимированные стикеры без участия пользователя",
-          "url": "https://habr.com/ru/news/1100814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100814"
-        },
-        {
-          "title": "Apple представила MacBook Pro с сенсорным OLED‑экраном и динамическим островом вместо «чёлки»",
-          "url": "https://habr.com/ru/news/1100810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100810"
-        },
-        {
-          "title": "Вышла Gemini 4 Carbon: поиск уязвимостей, кодинг и работа несколько дней подряд",
-          "url": "https://habr.com/ru/companies/bothub/news/1100802/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100802"
-        },
-        {
-          "title": "Вышла утилита SimSlim, которая снижает расход памяти симуляторов Xcode с 4 ГБ до 900 МБ",
-          "url": "https://habr.com/ru/news/1100794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100794"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Artificial Analysis обновила Intelligence Index до v5: новые тесты и лидеры",
-          "url": "https://tproger.ru/news/artificial-analysis-obnovila-intelligence-index-do-v5-novye-tes"
-        },
-        {
-          "title": "Google анонсировала Gemini 4 Carbon с упором на кибербезопасность",
-          "url": "https://tproger.ru/news/google-anonsirovala-gemini-4-carbon-s-uporom-na-kiberbezopasnost"
-        },
-        {
-          "title": "Практика SQL онлайн: 5 сервисов с задачами и подготовкой к собеседованиям в 2026 году",
-          "url": "https://tproger.ru/articles/praktika-sql-onlajn-5-servisov-s-zadachami-i-podgotovkoj-k-sobes"
-        },
-        {
-          "title": "ТОП-10 нейросетей для создания музыки и песен в 2026 году",
-          "url": "https://tproger.ru/articles/top-10-nejrosetej-dlya-sozdaniya-muzyki-i-pesen-v-2026-godu"
-        },
-        {
-          "title": "Как проверить зависимости проекта на уязвимости",
-          "url": "https://tproger.ru/articles/kak-proverit-zavisimosti-proekta-na-uyazvimosti"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261028-2208: Самара -0.3°C, Туман; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261029-0413",
     "generated_at": "2026-10-29T04:13:05Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261205-2347: Самара -11.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261206-0540",
+    "generated_at": "2026-12-06T05:40:01Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.8,
+      "feels_like_c": -17.5,
+      "description": "Переменная облачность",
+      "wind_ms": 8.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
+          "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
+        },
+        {
+          "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
+          "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
+        },
+        {
+          "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
+          "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
+        },
+        {
+          "title": "Комиссия по ценным бумагам и биржам США обвинила Freedom Holding Тимура Турлова в мошенничестве",
+          "url": "https://vc.ru/money/3298971-obvineniya-freedom-holding-i-timura-turlova-v-moshennichestve-ot-sec?from=rss"
+        },
+        {
+          "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
+          "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Medallion Architecture для LLM-конвейера новостей Мехико",
+          "url": "https://habr.com/ru/articles/1116444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116444"
+        },
+        {
+          "title": "MCP внутри Lazarus IDE: на консольной задаче работает плохо, а на GUI-задаче хорошо",
+          "url": "https://habr.com/ru/articles/1116442/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116442"
+        },
+        {
+          "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
+          "url": "https://habr.com/ru/articles/1116438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116438"
+        },
+        {
+          "title": "Бенчмарк-байки: как я ИИ для геймдева выбирал",
+          "url": "https://habr.com/ru/articles/1116416/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116416"
+        },
+        {
+          "title": "Выпуск дистрибутива Parrot OS 7.5 для этичного хакинга с ядром Linux 7.2",
+          "url": "https://habr.com/ru/articles/1116348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116348"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "ИИ-агент с MCP сделал приложение с формой в Lazarus в 3,7 раза быстрее CLI",
+          "url": "https://tproger.ru/news/ii-agent-s-mcp-sdelal-prilozhenie-s-formoj-v-lazarus-v-3-7-raza-b"
+        },
+        {
+          "title": "Parrot OS 7.5 вышел на ядре Linux 7.2 и получил спин на Hyprland",
+          "url": "https://tproger.ru/news/parrot-os-7-5-vywel-na-yadre-linux-7-2-i-poluchil-spin-na-hyprland"
+        },
+        {
+          "title": "Minisign 2 добавил постквантовые подписи SLH-DSA с ключами по 32 байта",
+          "url": "https://tproger.ru/news/minisign-2-dobavil-postkvantovye-podpisi-slh-dsa-s-klyuchami-po-32"
+        },
+        {
+          "title": "Mistral показала, как кодинг-агент Vibe работает с большими репозиториями",
+          "url": "https://tproger.ru/news/mistral-pokazala-kak-koding-agent-vibe-rabotaet-s-bolwimi-repo"
+        },
+        {
+          "title": "Omarchy 4.6 рекомендует локальные ИИ-модели по видеокарте и объёму ОЗУ",
+          "url": "https://tproger.ru/news/omarchy-4-6-rekomenduet-lokalnye-ii-modeli-po-videokarte-i-obyo"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261206-0540: Самара -12.8°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
