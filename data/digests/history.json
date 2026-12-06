@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261029-1213",
-    "generated_at": "2026-10-29T12:13:45Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 11.2,
-      "feels_like_c": 9.1,
-      "description": "Преимущественно ясно",
-      "wind_ms": 1.5
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Минцифры готовит требование об обязательной регистрации IMEI для ввезённых в Россию «серых» смартфонов в течение двух недель — потом их перестанут обслуживать в сетях связи",
-          "url": "https://vc.ru/tech/3223517-obyazatelnaya-registratsiya-imei-dlya-serykh-smartfonov-v-rossii?from=rss"
-        },
-        {
-          "title": "«М.Видео» запустила аренду восстановленной электроники и бытовой техники",
-          "url": "https://vc.ru/tech/3223074-arenda-vosstanovlennoy-elektroniki-v-mvideo?from=rss"
-        },
-        {
-          "title": "«Авито» анонсировал запуск продаж товаров через аукционы со ставками",
-          "url": "https://vc.ru/services/3223099-auktsiony-na-avito-prodazha-tovarov-so-stavkami?from=rss"
-        },
-        {
-          "title": "Круизный лайнер Villa Vie Odyssey остановил «непрерывное» кругосветное путешествие и «выселил» постояльцев в Камбодже — из-за роста цен на топливо",
-          "url": "https://vc.ru/offline/3221954-kruiznyj-lajner-villa-vie-odyssey-vyiselil-passazhirov-v-kambodzhe?from=rss"
-        },
-        {
-          "title": "Отчёт «Яндекса» за квартал: выручка — 411 млрд рублей, скорректированная прибыль — 46 млрд рублей",
-          "url": "https://vc.ru/money/3222808-otchet-yandeksa-vyruchka-i-pribyl-kompanii?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "В Южной Корее вводят трёхлетний запрет на сдачу экзаменов для учащихся, которые используют очки с ИИ для списывания",
-          "url": "https://habr.com/ru/news/1101214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101214"
-        },
-        {
-          "title": "«VK Видео» ускорил запуск роликов в два раза",
-          "url": "https://habr.com/ru/news/1101192/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101192"
-        },
-        {
-          "title": "Claude начал блокировать пользователей за российский паспорт",
-          "url": "https://habr.com/ru/companies/aurorium/news/1101164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101164"
-        },
-        {
-          "title": "В OpenIDE появилась поддержка Ruby: редактор, отладчик, тесты и Rails",
-          "url": "https://habr.com/ru/companies/haulmont/news/1101160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101160"
-        },
-        {
-          "title": "Наконец-то есть кому делегировать: MWS AI выпустила универсального ИИ-агента для офисной рутины",
-          "url": "https://habr.com/ru/companies/ru_mts/news/1101142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101142"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Рейтинг российских BPM-систем",
-          "url": "https://tproger.ru/articles/rejting-rossijskih-bpm-sistem"
-        },
-        {
-          "title": "Artificial Analysis обновила Intelligence Index до v5: новые тесты и лидеры",
-          "url": "https://tproger.ru/news/artificial-analysis-obnovila-intelligence-index-do-v5-novye-tes"
-        },
-        {
-          "title": "Google анонсировала Gemini 4 Carbon с упором на кибербезопасность",
-          "url": "https://tproger.ru/news/google-anonsirovala-gemini-4-carbon-s-uporom-na-kiberbezopasnost"
-        },
-        {
-          "title": "Практика SQL онлайн: 5 сервисов с задачами и подготовкой к собеседованиям в 2026 году",
-          "url": "https://tproger.ru/articles/praktika-sql-onlajn-5-servisov-s-zadachami-i-podgotovkoj-k-sobes"
-        },
-        {
-          "title": "ТОП-10 нейросетей для создания музыки и песен в 2026 году",
-          "url": "https://tproger.ru/articles/top-10-nejrosetej-dlya-sozdaniya-muzyki-i-pesen-v-2026-godu"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261029-1213: Самара 11.2°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261029-2223",
     "generated_at": "2026-10-29T22:23:47Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261206-1510: Самара -10.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261206-2352",
+    "generated_at": "2026-12-06T23:52:41Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -10.6,
+      "feels_like_c": -16.0,
+      "description": "Переменная облачность",
+      "wind_ms": 12.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Крупные компании в Калифорнии с 1 января 2027 года будут обязаны предоставлять клиентам возможность общаться с «живыми» сотрудниками службы поддержки вместо ИИ-ботов",
+          "url": "https://vc.ru/services/3302164-zakon-kalifornii-o-prave-na-chelovecheskoe-obsluzhivanie?from=rss"
+        },
+        {
+          "title": "Сотрудники Mercedes-Benz в Германии согласились работать на 2,5 часа в неделю больше без доплаты — ради сохранения заводов в стране",
+          "url": "https://vc.ru/transport/3301660-sotrudniki-mercedes-benz-uvelichivayut-rabotchie-chasy?from=rss"
+        },
+        {
+          "title": "День 1746: турпоток из России во Вьетнам вырос на 131% в 2026 году",
+          "url": "https://vc.ru/money/3300420-turpotok-iz-rossii-vo-vetnam-uvelichilsya?from=rss"
+        },
+        {
+          "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
+          "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
+        },
+        {
+          "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
+          "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку",
+          "url": "https://habr.com/ru/articles/1116690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116690"
+        },
+        {
+          "title": "Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами",
+          "url": "https://habr.com/ru/articles/1116674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116674"
+        },
+        {
+          "title": "Создаём 3 д‑миниатюрки от картинки до печати",
+          "url": "https://habr.com/ru/articles/1116672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116672"
+        },
+        {
+          "title": "Мне грустно об этом говорить, но фронтенд всё",
+          "url": "https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666"
+        },
+        {
+          "title": "Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss",
+          "url": "https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Ловушки для LLM-серверов собрали 426 832 запроса с 11 312 IP за 4 недели",
+          "url": "https://tproger.ru/news/lovuwki-dlya-llm-serverov-sobrali-426-832-zaprosa-s-11-312-ip-za"
+        },
+        {
+          "title": "Саймон Уиллисон показал Datasette Apps для дашбордов на HTML и JS",
+          "url": "https://tproger.ru/news/sajmon-uillison-pokazal-datasette-apps-dlya-dawbordov-na-html-i-j"
+        },
+        {
+          "title": "На ecdlp.live решили первые ECDLP, проверенных решений для P-256 пока нет",
+          "url": "https://tproger.ru/news/na-ecdlp-live-rewili-pervye-ecdlp-proverennyh-rewenij-dlya-p-256"
+        },
+        {
+          "title": "Авторы UTM выпустили бету открытого VNC-клиента Marionette для iPhone и iPad",
+          "url": "https://tproger.ru/news/avtory-utm-vypustili-betu-otkrytogo-vnc-klienta-marionette-dlya-i"
+        },
+        {
+          "title": "Intel не станет исправлять в кремнии дефект Hyper-Threading в Core 12–14",
+          "url": "https://tproger.ru/news/intel-ne-stanet-ispravlyat-v-kremnii-defekt-hyper-threading-v-co"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261206-2352: Самара -10.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

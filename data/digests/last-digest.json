@@ -1,22 +1,22 @@
 {
-  "id": "digest-20261206-1510",
-  "generated_at": "2026-12-06T15:10:31Z",
+  "id": "digest-20261206-2352",
+  "generated_at": "2026-12-06T23:52:41Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -10.2,
-    "feels_like_c": -15.0,
+    "temp_c": -10.6,
+    "feels_like_c": -16.0,
     "description": "Переменная облачность",
-    "wind_ms": 9.9
+    "wind_ms": 12.8
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Сотрудники Mercedes-Benz в Германии согласились работать на 2,5 часа в неделю больше без доплаты — ради сохранения заводов в стране",
-        "url": "https://vc.ru/transport/3301660-sotrudniki-mercedes-benz-uvelichivayut-rabotchie-chasy?from=rss"
-      },
-      {
         "title": "Крупные компании в Калифорнии с 1 января 2027 года будут обязаны предоставлять клиентам возможность общаться с «живыми» сотрудниками службы поддержки вместо ИИ-ботов",
         "url": "https://vc.ru/services/3302164-zakon-kalifornii-o-prave-na-chelovecheskoe-obsluzhivanie?from=rss"
+      },
+      {
+        "title": "Сотрудники Mercedes-Benz в Германии согласились работать на 2,5 часа в неделю больше без доплаты — ради сохранения заводов в стране",
+        "url": "https://vc.ru/transport/3301660-sotrudniki-mercedes-benz-uvelichivayut-rabotchie-chasy?from=rss"
       },
       {
         "title": "День 1746: турпоток из России во Вьетнам вырос на 131% в 2026 году",
@@ -33,48 +33,48 @@
     ],
     "habr": [
       {
-        "title": "Карта топлива за пять дней: как мы выбирали и меняли архитектуру",
-        "url": "https://habr.com/ru/companies/tbank/articles/1114050/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114050"
+        "title": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку",
+        "url": "https://habr.com/ru/articles/1116690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116690"
       },
       {
-        "title": "Микро-ЭВМ КР1816ВЕ35 и LoRa",
-        "url": "https://habr.com/ru/articles/1116564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116564"
+        "title": "Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами",
+        "url": "https://habr.com/ru/articles/1116674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116674"
       },
       {
-        "title": "Авторы UTM выпустили бета‑версию открытого VNC‑клиента Marionette для iOS и iPadOS",
-        "url": "https://habr.com/ru/articles/1116582/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116582"
+        "title": "Создаём 3 д‑миниатюрки от картинки до печати",
+        "url": "https://habr.com/ru/articles/1116672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116672"
       },
       {
-        "title": "Мобильная разработка за неделю #656 (30 ноября — 6 декабря)",
-        "url": "https://habr.com/ru/articles/1116580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116580"
+        "title": "Мне грустно об этом говорить, но фронтенд всё",
+        "url": "https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666"
       },
       {
-        "title": "И это взломали: детальный разбор механизма шифрования от TLS и эллиптических кривых до ML-KEM",
-        "url": "https://habr.com/ru/articles/1116566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116566"
+        "title": "Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss",
+        "url": "https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662"
       }
     ],
     "tproger": [
       {
-        "title": "Астрономы выступили против спутника-зеркала Reflect Orbital",
-        "url": "https://tproger.ru/news/astronomy-vystupili-protiv-sputnika-zerkala-reflect-orbital"
+        "title": "Ловушки для LLM-серверов собрали 426 832 запроса с 11 312 IP за 4 недели",
+        "url": "https://tproger.ru/news/lovuwki-dlya-llm-serverov-sobrali-426-832-zaprosa-s-11-312-ip-za"
       },
       {
-        "title": "На сайте G.Skill подменили ссылки загрузки ПО на бэкдор для Windows",
-        "url": "https://tproger.ru/news/na-sajte-g-skill-podmenili-ssylki-zagruzki-po-na-bekdor-dlya-wind"
+        "title": "Саймон Уиллисон показал Datasette Apps для дашбордов на HTML и JS",
+        "url": "https://tproger.ru/news/sajmon-uillison-pokazal-datasette-apps-dlya-dawbordov-na-html-i-j"
       },
       {
-        "title": "OpenSSH добавил экспериментальные композитные ключи ssh-mldsa87-p384",
-        "url": "https://tproger.ru/news/openssh-dobavil-eksperimentalnye-kompozitnye-klyuchi-ssh-mldsa87"
+        "title": "На ecdlp.live решили первые ECDLP, проверенных решений для P-256 пока нет",
+        "url": "https://tproger.ru/news/na-ecdlp-live-rewili-pervye-ecdlp-proverennyh-rewenij-dlya-p-256"
       },
       {
-        "title": "Microsoft выпустила MAI Transcribe 2.5: 65 языков и $0,10 за час аудио",
-        "url": "https://tproger.ru/news/microsoft-vypustila-mai-transcribe-2-5-65-yazykov-i-0-10-za-chas"
+        "title": "Авторы UTM выпустили бету открытого VNC-клиента Marionette для iPhone и iPad",
+        "url": "https://tproger.ru/news/avtory-utm-vypustili-betu-otkrytogo-vnc-klienta-marionette-dlya-i"
       },
       {
-        "title": "ИИ-агент с MCP сделал приложение с формой в Lazarus в 3,7 раза быстрее CLI",
-        "url": "https://tproger.ru/news/ii-agent-s-mcp-sdelal-prilozhenie-s-formoj-v-lazarus-v-3-7-raza-b"
+        "title": "Intel не станет исправлять в кремнии дефект Hyper-Threading в Core 12–14",
+        "url": "https://tproger.ru/news/intel-ne-stanet-ispravlyat-v-kremnii-defekt-hyper-threading-v-co"
       }
     ]
   },
-  "summary": "Сводка digest-20261206-1510: Самара -10.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261206-2352: Самара -10.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
