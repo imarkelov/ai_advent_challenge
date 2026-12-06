@@ -1,15 +1,27 @@
 {
-  "id": "digest-20261206-0540",
-  "generated_at": "2026-12-06T05:40:01Z",
+  "id": "digest-20261206-1510",
+  "generated_at": "2026-12-06T15:10:31Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.8,
-    "feels_like_c": -17.5,
+    "temp_c": -10.2,
+    "feels_like_c": -15.0,
     "description": "Переменная облачность",
-    "wind_ms": 8.0
+    "wind_ms": 9.9
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Сотрудники Mercedes-Benz в Германии согласились работать на 2,5 часа в неделю больше без доплаты — ради сохранения заводов в стране",
+        "url": "https://vc.ru/transport/3301660-sotrudniki-mercedes-benz-uvelichivayut-rabotchie-chasy?from=rss"
+      },
+      {
+        "title": "Крупные компании в Калифорнии с 1 января 2027 года будут обязаны предоставлять клиентам возможность общаться с «живыми» сотрудниками службы поддержки вместо ИИ-ботов",
+        "url": "https://vc.ru/services/3302164-zakon-kalifornii-o-prave-na-chelovecheskoe-obsluzhivanie?from=rss"
+      },
+      {
+        "title": "День 1746: турпоток из России во Вьетнам вырос на 131% в 2026 году",
+        "url": "https://vc.ru/money/3300420-turpotok-iz-rossii-vo-vetnam-uvelichilsya?from=rss"
+      },
       {
         "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
         "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
@@ -17,64 +29,52 @@
       {
         "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
         "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
-      },
-      {
-        "title": "В App Store появилось приложение «Сбера» с функцией бесконтактной оплаты через Apple Watch",
-        "url": "https://vc.ru/money/3297726-prilozhenie-sbera-dlya-beskontaktnoy-oplaty-cherez-apple-watch?from=rss"
-      },
-      {
-        "title": "Комиссия по ценным бумагам и биржам США обвинила Freedom Holding Тимура Турлова в мошенничестве",
-        "url": "https://vc.ru/money/3298971-obvineniya-freedom-holding-i-timura-turlova-v-moshennichestve-ot-sec?from=rss"
-      },
-      {
-        "title": "Браузер Chrome с 15 марта 2027 года перестанет доверять части HTTPS-сертификатов",
-        "url": "https://vc.ru/services/3298422-chrome-perestanetsya-doveryat-ustarevshim-https-sertifikatam?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Medallion Architecture для LLM-конвейера новостей Мехико",
-        "url": "https://habr.com/ru/articles/1116444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116444"
+        "title": "Карта топлива за пять дней: как мы выбирали и меняли архитектуру",
+        "url": "https://habr.com/ru/companies/tbank/articles/1114050/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114050"
       },
       {
-        "title": "MCP внутри Lazarus IDE: на консольной задаче работает плохо, а на GUI-задаче хорошо",
-        "url": "https://habr.com/ru/articles/1116442/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116442"
+        "title": "Микро-ЭВМ КР1816ВЕ35 и LoRa",
+        "url": "https://habr.com/ru/articles/1116564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116564"
       },
       {
-        "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
-        "url": "https://habr.com/ru/articles/1116438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116438"
+        "title": "Авторы UTM выпустили бета‑версию открытого VNC‑клиента Marionette для iOS и iPadOS",
+        "url": "https://habr.com/ru/articles/1116582/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116582"
       },
       {
-        "title": "Бенчмарк-байки: как я ИИ для геймдева выбирал",
-        "url": "https://habr.com/ru/articles/1116416/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116416"
+        "title": "Мобильная разработка за неделю #656 (30 ноября — 6 декабря)",
+        "url": "https://habr.com/ru/articles/1116580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116580"
       },
       {
-        "title": "Выпуск дистрибутива Parrot OS 7.5 для этичного хакинга с ядром Linux 7.2",
-        "url": "https://habr.com/ru/articles/1116348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116348"
+        "title": "И это взломали: детальный разбор механизма шифрования от TLS и эллиптических кривых до ML-KEM",
+        "url": "https://habr.com/ru/articles/1116566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116566"
       }
     ],
     "tproger": [
       {
+        "title": "Астрономы выступили против спутника-зеркала Reflect Orbital",
+        "url": "https://tproger.ru/news/astronomy-vystupili-protiv-sputnika-zerkala-reflect-orbital"
+      },
+      {
+        "title": "На сайте G.Skill подменили ссылки загрузки ПО на бэкдор для Windows",
+        "url": "https://tproger.ru/news/na-sajte-g-skill-podmenili-ssylki-zagruzki-po-na-bekdor-dlya-wind"
+      },
+      {
+        "title": "OpenSSH добавил экспериментальные композитные ключи ssh-mldsa87-p384",
+        "url": "https://tproger.ru/news/openssh-dobavil-eksperimentalnye-kompozitnye-klyuchi-ssh-mldsa87"
+      },
+      {
+        "title": "Microsoft выпустила MAI Transcribe 2.5: 65 языков и $0,10 за час аудио",
+        "url": "https://tproger.ru/news/microsoft-vypustila-mai-transcribe-2-5-65-yazykov-i-0-10-za-chas"
+      },
+      {
         "title": "ИИ-агент с MCP сделал приложение с формой в Lazarus в 3,7 раза быстрее CLI",
         "url": "https://tproger.ru/news/ii-agent-s-mcp-sdelal-prilozhenie-s-formoj-v-lazarus-v-3-7-raza-b"
-      },
-      {
-        "title": "Parrot OS 7.5 вышел на ядре Linux 7.2 и получил спин на Hyprland",
-        "url": "https://tproger.ru/news/parrot-os-7-5-vywel-na-yadre-linux-7-2-i-poluchil-spin-na-hyprland"
-      },
-      {
-        "title": "Minisign 2 добавил постквантовые подписи SLH-DSA с ключами по 32 байта",
-        "url": "https://tproger.ru/news/minisign-2-dobavil-postkvantovye-podpisi-slh-dsa-s-klyuchami-po-32"
-      },
-      {
-        "title": "Mistral показала, как кодинг-агент Vibe работает с большими репозиториями",
-        "url": "https://tproger.ru/news/mistral-pokazala-kak-koding-agent-vibe-rabotaet-s-bolwimi-repo"
-      },
-      {
-        "title": "Omarchy 4.6 рекомендует локальные ИИ-модели по видеокарте и объёму ОЗУ",
-        "url": "https://tproger.ru/news/omarchy-4-6-rekomenduet-lokalnye-ii-modeli-po-videokarte-i-obyo"
       }
     ]
   },
-  "summary": "Сводка digest-20261206-0540: Самара -12.8°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261206-1510: Самара -10.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
