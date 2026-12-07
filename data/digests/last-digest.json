@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261206-2352",
-  "generated_at": "2026-12-06T23:52:41Z",
+  "id": "digest-20261207-0600",
+  "generated_at": "2026-12-07T06:00:07Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -10.6,
-    "feels_like_c": -16.0,
-    "description": "Переменная облачность",
-    "wind_ms": 12.8
+    "temp_c": -10.8,
+    "feels_like_c": -16.2,
+    "description": "Пасмурно",
+    "wind_ms": 13.2
   },
   "news": {
     "vc.ru": [
@@ -19,41 +19,53 @@
         "url": "https://vc.ru/transport/3301660-sotrudniki-mercedes-benz-uvelichivayut-rabotchie-chasy?from=rss"
       },
       {
+        "title": "День 1748: Минфин и Минэкономразвития обсуждают отдельный налоговый режим для россиян, работающих через цифровые платформы",
+        "url": "https://vc.ru/money/3303074-nalogovyi-rezhim-dlya-rossiyan-na-tsifrovykh-platformakh?from=rss"
+      },
+      {
         "title": "День 1746: турпоток из России во Вьетнам вырос на 131% в 2026 году",
         "url": "https://vc.ru/money/3300420-turpotok-iz-rossii-vo-vetnam-uvelichilsya?from=rss"
       },
       {
         "title": "Nvidia впервые за 20 лет отложила подачу квартального отчёта в SEC на фоне расследования совета директоров в отношении Дженсена Хуанга",
         "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss"
-      },
-      {
-        "title": "Биткоин упал ниже $50 тысяч впервые с августа 2024 года",
-        "url": "https://vc.ru/crypto/3299246-kurs-bitkoina-upal-nizhe-50-tysyach-dollarov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку",
-        "url": "https://habr.com/ru/articles/1116690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116690"
+        "title": "Почему плавное движение вызывает резкий перелом?",
+        "url": "https://habr.com/ru/companies/getaclass/articles/1116714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116714"
       },
       {
-        "title": "Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами",
-        "url": "https://habr.com/ru/articles/1116674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116674"
+        "title": "Агент системного аналитика в VS Code: Kilo Code и память проекта без сложной инфраструктуры",
+        "url": "https://habr.com/ru/articles/1116712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116712"
       },
       {
-        "title": "Создаём 3 д‑миниатюрки от картинки до печати",
-        "url": "https://habr.com/ru/articles/1116672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116672"
+        "title": "Apple Watch с функцией Siri Recap генерируют конспекты разговоров чужих людей",
+        "url": "https://habr.com/ru/articles/1116710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116710"
       },
       {
-        "title": "Мне грустно об этом говорить, но фронтенд всё",
-        "url": "https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666"
+        "title": "NAG автоматизировал обслуживание десятков тысяч единиц телеком-оборудования с помощью Okdesk",
+        "url": "https://habr.com/ru/companies/okdesk/articles/1114750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114750"
       },
       {
-        "title": "Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss",
-        "url": "https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662"
+        "title": "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
+        "url": "https://habr.com/ru/articles/1116708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116708"
       }
     ],
     "tproger": [
+      {
+        "title": "Siri Recap в бете watchOS 27.3 пересказал чужие разговоры рядом с часами",
+        "url": "https://tproger.ru/news/siri-recap-v-bete-watchos-27-3-pereskazal-chuzhie-razgovory-ryadom"
+      },
+      {
+        "title": "Вышел VHS Revive Studio: 14 фильтров на Python для реставрации VHS",
+        "url": "https://tproger.ru/news/vywel-vhs-revive-studio-14-filtrov-na-python-dlya-restavracii-v"
+      },
+      {
+        "title": "Google, OpenAI и Anthropic заморозили ИИ-криптоисследования по просьбе NSA",
+        "url": "https://tproger.ru/news/google-openai-i-anthropic-zamorozili-ii-kriptoissledovaniya-po-p"
+      },
       {
         "title": "Ловушки для LLM-серверов собрали 426 832 запроса с 11 312 IP за 4 недели",
         "url": "https://tproger.ru/news/lovuwki-dlya-llm-serverov-sobrali-426-832-zaprosa-s-11-312-ip-za"
@@ -61,20 +73,8 @@
       {
         "title": "Саймон Уиллисон показал Datasette Apps для дашбордов на HTML и JS",
         "url": "https://tproger.ru/news/sajmon-uillison-pokazal-datasette-apps-dlya-dawbordov-na-html-i-j"
-      },
-      {
-        "title": "На ecdlp.live решили первые ECDLP, проверенных решений для P-256 пока нет",
-        "url": "https://tproger.ru/news/na-ecdlp-live-rewili-pervye-ecdlp-proverennyh-rewenij-dlya-p-256"
-      },
-      {
-        "title": "Авторы UTM выпустили бету открытого VNC-клиента Marionette для iPhone и iPad",
-        "url": "https://tproger.ru/news/avtory-utm-vypustili-betu-otkrytogo-vnc-klienta-marionette-dlya-i"
-      },
-      {
-        "title": "Intel не станет исправлять в кремнии дефект Hyper-Threading в Core 12–14",
-        "url": "https://tproger.ru/news/intel-ne-stanet-ispravlyat-v-kremnii-defekt-hyper-threading-v-co"
       }
     ]
   },
-  "summary": "Сводка digest-20261206-2352: Самара -10.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261207-0600: Самара -10.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
