@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261030-0413",
-    "generated_at": "2026-10-30T04:13:29Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -2.5,
-      "feels_like_c": -5.2,
-      "description": "Туман",
-      "wind_ms": 1.1
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Минцифры готовит требование об обязательной регистрации IMEI для ввезённых в Россию «серых» смартфонов в течение двух недель — потом их перестанут обслуживать в сетях связи",
-          "url": "https://vc.ru/tech/3223517-obyazatelnaya-registratsiya-imei-dlya-serykh-smartfonov-v-rossii?from=rss"
-        },
-        {
-          "title": "Логотип красиво светится, при нажатии экран пошатывает: в соцсетях публикуют первые видео с сенсорным MacBook Pro",
-          "url": "https://vc.ru/tech/3224085-sensornyj-macbook-pro-s-logotipom-apple?from=rss"
-        },
-        {
-          "title": "И никакого ИИ: Prada выпустила рекламу с рисунками 75-летнего художника Disney",
-          "url": "https://vc.ru/marketing/3223546-prada-reklama-ruchnaya-animatsiya-disney?from=rss"
-        },
-        {
-          "title": "«Авито» анонсировал запуск продаж товаров через аукционы со ставками",
-          "url": "https://vc.ru/services/3223099-auktsiony-na-avito-prodazha-tovarov-so-stavkami?from=rss"
-        },
-        {
-          "title": "Госдума поддержала в первом чтении законопроект о повышении МРОТ с 27 093 рублей до 28 935 рублей в месяц",
-          "url": "https://vc.ru/money/3224364-gosduma-podderzhala-zakonoproekt-o-povyshenii-mrot?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Команда IPFire представила открытый проект fireperf — инструмент для измерения производительности сети",
-          "url": "https://habr.com/ru/news/1101370/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101370"
-        },
-        {
-          "title": "В Claude Code появилась опция, позволяющая ИИ-агенту выполнять все опасные команды терминала без подтверждения человека",
-          "url": "https://habr.com/ru/news/1101046/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101046"
-        },
-        {
-          "title": "Взлом Binance: с биржи вывели криптовалюту почти на $6 млрд",
-          "url": "https://habr.com/ru/news/1101442/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101442"
-        },
-        {
-          "title": "AI‑поиск снизил выручку Google от поисковых сервисов, но компания будет исправлять ситуацию рекламой в ответах нейросети",
-          "url": "https://habr.com/ru/news/1101426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101426"
-        },
-        {
-          "title": "В Android Studio появилась поддержка более 40 AI‑агентов, включая Claude и Codex",
-          "url": "https://habr.com/ru/news/1101424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101424"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenAI удвоила квоту Codex на Pro-тарифах и отменила урезание Pro 200",
-          "url": "https://tproger.ru/news/openai-udvoila-kvotu-codex-na-pro-tarifah-i-otmenila-urezanie-pr"
-        },
-        {
-          "title": "Mistral выложила веса Large 4 и закрепила цену API на уровне скидки превью",
-          "url": "https://tproger.ru/news/mistral-vylozhila-vesa-large-4-i-vdvoe-snizila-cenu-api-protiv-pr"
-        },
-        {
-          "title": "Claude Code каждые 30 секунд тратит токены на сводку для строки статуса",
-          "url": "https://tproger.ru/news/claude-code-kazhdye-30-sekund-tratit-tokeny-na-svodku-dlya-stroki"
-        },
-        {
-          "title": "Рейтинг российских BPM-систем",
-          "url": "https://tproger.ru/articles/rejting-rossijskih-bpm-sistem"
-        },
-        {
-          "title": "Artificial Analysis обновила Intelligence Index до v5: новые тесты и лидеры",
-          "url": "https://tproger.ru/news/artificial-analysis-obnovila-intelligence-index-do-v5-novye-tes"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261030-0413: Самара -2.5°C, Туман; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261030-1204",
     "generated_at": "2026-10-30T12:04:16Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261207-0600: Самара -10.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261208-0111",
+    "generated_at": "2026-12-08T01:11:42Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.1,
+      "feels_like_c": -14.2,
+      "description": "Пасмурно",
+      "wind_ms": 12.2
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Путин разрешил вводить временное управление в отношении ЦОДов, которые не исполнили требование о резервировании 10% мощностей",
+          "url": "https://vc.ru/services/3304810-putin-vvel-vremennoye-upravlenie-dlya-tsodov-bez-rezervirovaniya-moshchnostey?from=rss"
+        },
+        {
+          "title": "WSJ: руководители некоторых американских компаний начали приглашать сотрудников на пробежки вместо совещаний — для подчинённых это шанс «заработать очки», но многим он даётся тяжело",
+          "url": "https://vc.ru/hr/3303632-probezhki-s-rukovodstvom?from=rss"
+        },
+        {
+          "title": "Застройщик «Самолёт» получит кредит от «Сбера», ВТБ, «Совкомбанка» и «Россельхозбанка» на реструктуризацию долгов",
+          "url": "https://vc.ru/money/3304045-zastrojshhik-samolet-kredit-sber-vtb?from=rss"
+        },
+        {
+          "title": "New York Times Co. купит соцсеть для киноманов Letterboxd за $330 млн",
+          "url": "https://vc.ru/media/3304456-new-york-times-pokupka-letterboxd?from=rss"
+        },
+        {
+          "title": "«Мудрый ирис» или «творческий гладиолус»: бывший разработчик из Tinder запустил в России сервис для знакомств Blume — в нём ограничено количество одновременных диалогов, а профили делят на «цветочные типажи»",
+          "url": "https://vc.ru/services/3304280-servis-znakomstv-blume-ot-razrabotchika-tinder?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Галактическая почта 2.0: закрываем подмену отправителя",
+          "url": "https://habr.com/ru/articles/1117166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117166"
+        },
+        {
+          "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
+          "url": "https://habr.com/ru/articles/1117164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117164"
+        },
+        {
+          "title": "Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn",
+          "url": "https://habr.com/ru/articles/1117162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117162"
+        },
+        {
+          "title": "Может ли десяток Клавдиев собрать Game Dev Story обратно",
+          "url": "https://habr.com/ru/articles/1116166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116166"
+        },
+        {
+          "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
+          "url": "https://habr.com/ru/articles/1117156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117156"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Hisense на VIDAA отправлял Nexxen отпечатки звука примерно раз в 2,7 секунды",
+          "url": "https://tproger.ru/news/hisense-na-vidaa-otpravlyal-nexxen-otpechatki-zvuka-primerno-raz-v"
+        },
+        {
+          "title": "NVIDIA выпустила RTX Spark N1X: Arm-ноутбуки получили до 128 ГБ памяти",
+          "url": "https://tproger.ru/news/nvidia-vypustila-rtx-spark-n1x-arm-noutbuki-poluchili-do-128-gb"
+        },
+        {
+          "title": "Сбой GitHub Actions и Pages 7 декабря: инцидент длился 40 минут",
+          "url": "https://tproger.ru/news/sboj-github-actions-i-pages-7-dekabrya-incident-dlilsya-40-minut"
+        },
+        {
+          "title": "Raspberry Pi 5 получила превью спящего режима с потреблением 230–370 мВт",
+          "url": "https://tproger.ru/news/raspberry-pi-5-poluchila-prevyu-spyashhego-rezhima-s-potrebleniem-230"
+        },
+        {
+          "title": "В QEMU сняли полный запрет на ИИ-код и ввели метку AI-used-for",
+          "url": "https://tproger.ru/news/v-qemu-snyali-polnyj-zapret-na-ii-kod-i-vveli-metku-ai-used-for"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261208-0111: Самара -9.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
