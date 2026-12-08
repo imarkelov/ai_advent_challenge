@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261208-0111",
-  "generated_at": "2026-12-08T01:11:42Z",
+  "id": "digest-20261208-1736",
+  "generated_at": "2026-12-08T17:36:43Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.1,
-    "feels_like_c": -14.2,
-    "description": "Пасмурно",
-    "wind_ms": 12.2
+    "temp_c": -10.4,
+    "feels_like_c": -14.3,
+    "description": "Преимущественно ясно",
+    "wind_ms": 2.7
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Путин разрешил вводить временное управление в отношении ЦОДов, которые не исполнили требование о резервировании 10% мощностей",
-        "url": "https://vc.ru/services/3304810-putin-vvel-vremennoye-upravlenie-dlya-tsodov-bez-rezervirovaniya-moshchnostey?from=rss"
+        "title": "Разработчица создала интерактивную карту в стиле GTA VI, которая превращает поручения для парня в «миссии»",
+        "url": "https://vc.ru/services/3306623-interaktivnaya-karta-gta-6-dlya-porucheniy?from=rss"
       },
       {
-        "title": "WSJ: руководители некоторых американских компаний начали приглашать сотрудников на пробежки вместо совещаний — для подчинённых это шанс «заработать очки», но многим он даётся тяжело",
-        "url": "https://vc.ru/hr/3303632-probezhki-s-rukovodstvom?from=rss"
+        "title": "«Теперь выйти в ноль — уже успех»: почему производители каннабиса предлагают свои фермы под дата-центры",
+        "url": "https://vc.ru/money/3303384-kanabis-i-data-tsentry?from=rss"
       },
       {
-        "title": "Застройщик «Самолёт» получит кредит от «Сбера», ВТБ, «Совкомбанка» и «Россельхозбанка» на реструктуризацию долгов",
-        "url": "https://vc.ru/money/3304045-zastrojshhik-samolet-kredit-sber-vtb?from=rss"
+        "title": "FT: Audi запланировала сократить до 12,5 тысячи сотрудников и уменьшить продолжительность рабочего времени на 20%",
+        "url": "https://vc.ru/transport/3307063-audi-sokrashenie-sotrudnikov-i-umenshenie-rabotnogo-vremeni?from=rss"
       },
       {
-        "title": "New York Times Co. купит соцсеть для киноманов Letterboxd за $330 млн",
-        "url": "https://vc.ru/media/3304456-new-york-times-pokupka-letterboxd?from=rss"
+        "title": "NASA опубликовало первые снимки, сделанные космическим телескопом «Нэнси Грейс Роман» — его поле зрения примерно в 100 раз шире, чем у «Хаббла»",
+        "url": "https://vc.ru/future/3306073-nasa-snimki-teleskopa-nensi-greis-roman?from=rss"
       },
       {
-        "title": "«Мудрый ирис» или «творческий гладиолус»: бывший разработчик из Tinder запустил в России сервис для знакомств Blume — в нём ограничено количество одновременных диалогов, а профили делят на «цветочные типажи»",
-        "url": "https://vc.ru/services/3304280-servis-znakomstv-blume-ot-razrabotchika-tinder?from=rss"
+        "title": "В России подготовили поправки, позволяющие назначить Набиуллину главой ЦБ на четвёртый срок — Reuters",
+        "url": "https://vc.ru/money/3306895-popravki-dlya-naznacheniya-nabiullinoi-glavoi-cb?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Галактическая почта 2.0: закрываем подмену отправителя",
-        "url": "https://habr.com/ru/articles/1117166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117166"
+        "title": "Здравый смысл — против выгорания",
+        "url": "https://habr.com/ru/articles/1117622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117622"
       },
       {
-        "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
-        "url": "https://habr.com/ru/articles/1117164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117164"
+        "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
+        "url": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117620"
       },
       {
-        "title": "Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn",
-        "url": "https://habr.com/ru/articles/1117162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117162"
+        "title": "Своя LMS на Elixir, о которой никто не просил",
+        "url": "https://habr.com/ru/articles/1117618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117618"
       },
       {
-        "title": "Может ли десяток Клавдиев собрать Game Dev Story обратно",
-        "url": "https://habr.com/ru/articles/1116166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116166"
+        "title": "Фильтр Блума: Как спасти БД от «пустых» запросов?",
+        "url": "https://habr.com/ru/articles/1117614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117614"
       },
       {
-        "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
-        "url": "https://habr.com/ru/articles/1117156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117156"
+        "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
+        "url": "https://habr.com/ru/articles/1117610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117610"
       }
     ],
     "tproger": [
       {
-        "title": "Hisense на VIDAA отправлял Nexxen отпечатки звука примерно раз в 2,7 секунды",
-        "url": "https://tproger.ru/news/hisense-na-vidaa-otpravlyal-nexxen-otpechatki-zvuka-primerno-raz-v"
+        "title": "Облачные платформы для резервной инфраструктуры и Disaster Recovery",
+        "url": "https://tproger.ru/articles/oblachnye-platformy-dlya-rezervnoj-infrastruktury-i-disaster-recov"
       },
       {
-        "title": "NVIDIA выпустила RTX Spark N1X: Arm-ноутбуки получили до 128 ГБ памяти",
-        "url": "https://tproger.ru/news/nvidia-vypustila-rtx-spark-n1x-arm-noutbuki-poluchili-do-128-gb"
+        "title": "ИИ пишет тесты. Что делать с инструментами тестирования?",
+        "url": "https://tproger.ru/articles/ii-piwet-testy-chto-delat-s-instrumentami-testirovaniya"
       },
       {
-        "title": "Сбой GitHub Actions и Pages 7 декабря: инцидент длился 40 минут",
-        "url": "https://tproger.ru/news/sboj-github-actions-i-pages-7-dekabrya-incident-dlilsya-40-minut"
+        "title": "ТОП-5 ИИ-ассистентов для бизнеса: чем они полезны руководителю и сотрудникам",
+        "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-6"
       },
       {
-        "title": "Raspberry Pi 5 получила превью спящего режима с потреблением 230–370 мВт",
-        "url": "https://tproger.ru/news/raspberry-pi-5-poluchila-prevyu-spyashhego-rezhima-s-potrebleniem-230"
+        "title": "Математик Anthropic заявил о результатах по abc-гипотезе с помощью Claude",
+        "url": "https://tproger.ru/news/matematik-anthropic-zayavil-o-rezultatah-po-abc-gipoteze-s-pomoshh"
       },
       {
-        "title": "В QEMU сняли полный запрет на ИИ-код и ввели метку AI-used-for",
-        "url": "https://tproger.ru/news/v-qemu-snyali-polnyj-zapret-na-ii-kod-i-vveli-metku-ai-used-for"
+        "title": "В видеокодеке Zoom нашли переполнение буфера с локальным выполнением кода",
+        "url": "https://tproger.ru/news/v-videokodeke-zoom-nawli-perepolnenie-bufera-s-lokalnym-vypolne"
       }
     ]
   },
-  "summary": "Сводка digest-20261208-0111: Самара -9.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261208-1736: Самара -10.4°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

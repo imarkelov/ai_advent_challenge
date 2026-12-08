@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261030-1204",
-    "generated_at": "2026-10-30T12:04:16Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 10.7,
-      "feels_like_c": 8.2,
-      "description": "Ясно",
-      "wind_ms": 2.3
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Взлом Binance: криптобиржа приостановила вывод средств, предполагаемый ущерб — $6,3 млрд",
-          "url": "https://vc.ru/crypto/3224844-vzlom-binance-priostanovka-vyvoda-sredstv?from=rss"
-        },
-        {
-          "title": "Апелляционный суд США разрешил пока не возобновлять программу розыгрыша грин-карт — решение нижестоящего суда обжаловало правительство",
-          "url": "https://vc.ru/migration/3225604-apellyatsionnyj-sud-priostanovil-programmu-rozygrysha-grin-kart?from=rss"
-        },
-        {
-          "title": "Минцифры готовит требование об обязательной регистрации IMEI для ввезённых в Россию «серых» смартфонов в течение двух недель — потом их перестанут обслуживать в сетях связи",
-          "url": "https://vc.ru/tech/3223517-obyazatelnaya-registratsiya-imei-dlya-serykh-smartfonov-v-rossii?from=rss"
-        },
-        {
-          "title": "Логотип красиво светится, при нажатии экран пошатывает: в соцсетях публикуют первые видео с сенсорным MacBook Pro",
-          "url": "https://vc.ru/tech/3224085-sensornyj-macbook-pro-s-logotipom-apple?from=rss"
-        },
-        {
-          "title": "Госдума поддержала в первом чтении законопроект о повышении МРОТ с 27 093 рублей до 28 935 рублей в месяц",
-          "url": "https://vc.ru/money/3224364-gosduma-podderzhala-zakonoproekt-o-povyshenii-mrot?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Reddit начнёт требовать вход по учётной записи для доступа к контенту",
-          "url": "https://habr.com/ru/news/1101718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101718"
-        },
-        {
-          "title": "Kojima Productions показала первый трейлер аниме Death Stranding Isolations",
-          "url": "https://habr.com/ru/companies/ggsel/news/1101706/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101706"
-        },
-        {
-          "title": "Антон Логвинов раскритиковал Phantom Blade Zero за копирование игр FromSoftware",
-          "url": "https://habr.com/ru/companies/ggsel/news/1101684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101684"
-        },
-        {
-          "title": "The Elder Scrolls 6: Sentinel — инсайдеры раскрыли название и место действия TES 6",
-          "url": "https://habr.com/ru/companies/ggsel/news/1101676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101676"
-        },
-        {
-          "title": "Pornhub станет конкурентом Twitch и YouTube — платформа объявила о запуске контента по играм, спорту и другим темам",
-          "url": "https://habr.com/ru/news/1101670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101670"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как обновить PostgreSQL с минимальным простоем: pg_upgrade, логическая репликация и план отката",
-          "url": "https://tproger.ru/articles/kak-obnovit-postgresql-s-minimalnym-prostoem-pg-upgrade-logi"
-        },
-        {
-          "title": "Облачные серверы в России: сравниваем провайдеров на одинаковой конфигурации",
-          "url": "https://tproger.ru/articles/oblachnye-servery-v-rossii-sravnivaem-provajderov-na-odinakovoj"
-        },
-        {
-          "title": "Связь без сбоев: как устроена разработка телеком-платформы YADRO",
-          "url": "https://tproger.ru/articles/svyaz-bez-sboev-kak-ustroena-razrabotka-telekom-platformy-yadro"
-        },
-        {
-          "title": "OpenAI удвоила квоту Codex на Pro-тарифах и отменила урезание Pro 200",
-          "url": "https://tproger.ru/news/openai-udvoila-kvotu-codex-na-pro-tarifah-i-otmenila-urezanie-pr"
-        },
-        {
-          "title": "Mistral выложила веса Large 4 и закрепила цену API на уровне скидки превью",
-          "url": "https://tproger.ru/news/mistral-vylozhila-vesa-large-4-i-vdvoe-snizila-cenu-api-protiv-pr"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261030-1204: Самара 10.7°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261030-2154",
     "generated_at": "2026-10-30T21:54:33Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261208-0111: Самара -9.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261208-1736",
+    "generated_at": "2026-12-08T17:36:43Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -10.4,
+      "feels_like_c": -14.3,
+      "description": "Преимущественно ясно",
+      "wind_ms": 2.7
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Разработчица создала интерактивную карту в стиле GTA VI, которая превращает поручения для парня в «миссии»",
+          "url": "https://vc.ru/services/3306623-interaktivnaya-karta-gta-6-dlya-porucheniy?from=rss"
+        },
+        {
+          "title": "«Теперь выйти в ноль — уже успех»: почему производители каннабиса предлагают свои фермы под дата-центры",
+          "url": "https://vc.ru/money/3303384-kanabis-i-data-tsentry?from=rss"
+        },
+        {
+          "title": "FT: Audi запланировала сократить до 12,5 тысячи сотрудников и уменьшить продолжительность рабочего времени на 20%",
+          "url": "https://vc.ru/transport/3307063-audi-sokrashenie-sotrudnikov-i-umenshenie-rabotnogo-vremeni?from=rss"
+        },
+        {
+          "title": "NASA опубликовало первые снимки, сделанные космическим телескопом «Нэнси Грейс Роман» — его поле зрения примерно в 100 раз шире, чем у «Хаббла»",
+          "url": "https://vc.ru/future/3306073-nasa-snimki-teleskopa-nensi-greis-roman?from=rss"
+        },
+        {
+          "title": "В России подготовили поправки, позволяющие назначить Набиуллину главой ЦБ на четвёртый срок — Reuters",
+          "url": "https://vc.ru/money/3306895-popravki-dlya-naznacheniya-nabiullinoi-glavoi-cb?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Здравый смысл — против выгорания",
+          "url": "https://habr.com/ru/articles/1117622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117622"
+        },
+        {
+          "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
+          "url": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117620"
+        },
+        {
+          "title": "Своя LMS на Elixir, о которой никто не просил",
+          "url": "https://habr.com/ru/articles/1117618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117618"
+        },
+        {
+          "title": "Фильтр Блума: Как спасти БД от «пустых» запросов?",
+          "url": "https://habr.com/ru/articles/1117614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117614"
+        },
+        {
+          "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
+          "url": "https://habr.com/ru/articles/1117610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117610"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Облачные платформы для резервной инфраструктуры и Disaster Recovery",
+          "url": "https://tproger.ru/articles/oblachnye-platformy-dlya-rezervnoj-infrastruktury-i-disaster-recov"
+        },
+        {
+          "title": "ИИ пишет тесты. Что делать с инструментами тестирования?",
+          "url": "https://tproger.ru/articles/ii-piwet-testy-chto-delat-s-instrumentami-testirovaniya"
+        },
+        {
+          "title": "ТОП-5 ИИ-ассистентов для бизнеса: чем они полезны руководителю и сотрудникам",
+          "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-6"
+        },
+        {
+          "title": "Математик Anthropic заявил о результатах по abc-гипотезе с помощью Claude",
+          "url": "https://tproger.ru/news/matematik-anthropic-zayavil-o-rezultatah-po-abc-gipoteze-s-pomoshh"
+        },
+        {
+          "title": "В видеокодеке Zoom нашли переполнение буфера с локальным выполнением кода",
+          "url": "https://tproger.ru/news/v-videokodeke-zoom-nawli-perepolnenie-bufera-s-lokalnym-vypolne"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261208-1736: Самара -10.4°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
