@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261208-1736",
-  "generated_at": "2026-12-08T17:36:43Z",
+  "id": "digest-20261209-0310",
+  "generated_at": "2026-12-09T03:10:21Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -10.4,
-    "feels_like_c": -14.3,
-    "description": "Преимущественно ясно",
-    "wind_ms": 2.7
+    "temp_c": -8.7,
+    "feels_like_c": -12.8,
+    "description": "Пасмурно",
+    "wind_ms": 5.2
   },
   "news": {
     "vc.ru": [
@@ -15,66 +15,66 @@
         "url": "https://vc.ru/services/3306623-interaktivnaya-karta-gta-6-dlya-porucheniy?from=rss"
       },
       {
+        "title": "В России подготовили поправки, позволяющие назначить Набиуллину главой ЦБ на четвёртый срок — Reuters",
+        "url": "https://vc.ru/money/3306895-popravki-dlya-naznacheniya-nabiullinoi-glavoi-cb?from=rss"
+      },
+      {
         "title": "«Теперь выйти в ноль — уже успех»: почему производители каннабиса предлагают свои фермы под дата-центры",
         "url": "https://vc.ru/money/3303384-kanabis-i-data-tsentry?from=rss"
       },
       {
-        "title": "FT: Audi запланировала сократить до 12,5 тысячи сотрудников и уменьшить продолжительность рабочего времени на 20%",
-        "url": "https://vc.ru/transport/3307063-audi-sokrashenie-sotrudnikov-i-umenshenie-rabotnogo-vremeni?from=rss"
+        "title": "Nothing официально представила наушники Ear (note) с кейсом-диктофоном и расшифровкой разговоров",
+        "url": "https://vc.ru/tech/3307550-nothing-predstavila-naushniki-ear-note-s-keisom-diktofonom?from=rss"
       },
       {
         "title": "NASA опубликовало первые снимки, сделанные космическим телескопом «Нэнси Грейс Роман» — его поле зрения примерно в 100 раз шире, чем у «Хаббла»",
         "url": "https://vc.ru/future/3306073-nasa-snimki-teleskopa-nensi-greis-roman?from=rss"
-      },
-      {
-        "title": "В России подготовили поправки, позволяющие назначить Набиуллину главой ЦБ на четвёртый срок — Reuters",
-        "url": "https://vc.ru/money/3306895-popravki-dlya-naznacheniya-nabiullinoi-glavoi-cb?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Здравый смысл — против выгорания",
-        "url": "https://habr.com/ru/articles/1117622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117622"
+        "title": "Вышел проект Rowel 1.2.3 для безопасного хранение конфиденциальной информации в зашифрованном автономном хранилище",
+        "url": "https://habr.com/ru/articles/1117426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117426"
       },
       {
-        "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
-        "url": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117620"
+        "title": "Релиз Firefox 162.0",
+        "url": "https://habr.com/ru/articles/1117612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117612"
       },
       {
-        "title": "Своя LMS на Elixir, о которой никто не просил",
-        "url": "https://habr.com/ru/articles/1117618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117618"
+        "title": "Выпуск PasteBar 0.8 — открытого менеджера буфера обмена для macOS и Windows",
+        "url": "https://habr.com/ru/articles/1117380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117380"
       },
       {
-        "title": "Фильтр Блума: Как спасти БД от «пустых» запросов?",
-        "url": "https://habr.com/ru/articles/1117614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117614"
+        "title": "Пользователь в X «отладил» все федеральные законы США с помощью Lean, обнаружив более 65 000 ошибок",
+        "url": "https://habr.com/ru/articles/1117714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117714"
       },
       {
-        "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
-        "url": "https://habr.com/ru/articles/1117610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117610"
+        "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
+        "url": "https://habr.com/ru/articles/1117710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117710"
       }
     ],
     "tproger": [
       {
-        "title": "Облачные платформы для резервной инфраструктуры и Disaster Recovery",
-        "url": "https://tproger.ru/articles/oblachnye-platformy-dlya-rezervnoj-infrastruktury-i-disaster-recov"
+        "title": "Как навести порядок в коммитах перед ревью через git rebase -i",
+        "url": "https://tproger.ru/articles/kak-navesti-poryadok-v-kommitah-pered-revyu-cherez-git-rebase-i"
       },
       {
-        "title": "ИИ пишет тесты. Что делать с инструментами тестирования?",
-        "url": "https://tproger.ru/articles/ii-piwet-testy-chto-delat-s-instrumentami-testirovaniya"
+        "title": "Как обрабатывать ошибки в Rust, чтобы битый конфиг не ронял утилиту",
+        "url": "https://tproger.ru/articles/kak-obrabatyvat-owibki-v-rust-chtoby-bityj-konfig-ne-ronyal-util"
       },
       {
-        "title": "ТОП-5 ИИ-ассистентов для бизнеса: чем они полезны руководителю и сотрудникам",
-        "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-6"
+        "title": "Как найти коммит, который сломал тест, через git bisect run",
+        "url": "https://tproger.ru/articles/kak-najti-kommit-kotoryj-slomal-test-cherez-git-bisect-run"
       },
       {
-        "title": "Математик Anthropic заявил о результатах по abc-гипотезе с помощью Claude",
-        "url": "https://tproger.ru/news/matematik-anthropic-zayavil-o-rezultatah-po-abc-gipoteze-s-pomoshh"
+        "title": "Как включить strict в TypeScript и исправить появившиеся ошибки",
+        "url": "https://tproger.ru/articles/kak-vklyuchit-strict-v-typescript-i-ispravit-poyavivwiesya-owibki"
       },
       {
-        "title": "В видеокодеке Zoom нашли переполнение буфера с локальным выполнением кода",
-        "url": "https://tproger.ru/news/v-videokodeke-zoom-nawli-perepolnenie-bufera-s-lokalnym-vypolne"
+        "title": "Как понять через strace и lsof, что делает зависший процесс в Linux",
+        "url": "https://tproger.ru/articles/kak-ponyat-cherez-strace-i-lsof-chto-delaet-zaviswij-process-v-li"
       }
     ]
   },
-  "summary": "Сводка digest-20261208-1736: Самара -10.4°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261209-0310: Самара -8.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
