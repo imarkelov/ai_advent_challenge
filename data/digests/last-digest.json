@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261209-0310",
-  "generated_at": "2026-12-09T03:10:21Z",
+  "id": "digest-20261209-1954",
+  "generated_at": "2026-12-09T19:54:40Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.7,
-    "feels_like_c": -12.8,
+    "temp_c": -8.6,
+    "feels_like_c": -12.5,
     "description": "Пасмурно",
-    "wind_ms": 5.2
+    "wind_ms": 4.0
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Kodak объявила о возобновлении производства микрофильмов для защиты цифровых архивов от кибератак и потери данных",
+        "url": "https://vc.ru/offline/3309693-kodak-vozobnovlyaet-proizvodstvo-mikrofilmov?from=rss"
+      },
+      {
+        "title": "Документальный фильм основателя «Додо Пиццы» о его путешествии в тундру выйдет в прокат в апреле 2027 года",
+        "url": "https://vc.ru/life/3308977-dokumentalnyj-film-fyodora-ovchinnikova-o-puteshestvii-v-tundru?from=rss"
+      },
+      {
+        "title": "В Wildberries назвали избыточным введение обязательного использования Max для подтверждения личности на маркетплейсах — о такой идее сообщили источники СМИ",
+        "url": "https://vc.ru/marketplace/3310153-wildberries-izbytochnoe-ispolzovanie-max?from=rss"
+      },
       {
         "title": "Разработчица создала интерактивную карту в стиле GTA VI, которая превращает поручения для парня в «миссии»",
         "url": "https://vc.ru/services/3306623-interaktivnaya-karta-gta-6-dlya-porucheniy?from=rss"
       },
       {
-        "title": "В России подготовили поправки, позволяющие назначить Набиуллину главой ЦБ на четвёртый срок — Reuters",
-        "url": "https://vc.ru/money/3306895-popravki-dlya-naznacheniya-nabiullinoi-glavoi-cb?from=rss"
-      },
-      {
-        "title": "«Теперь выйти в ноль — уже успех»: почему производители каннабиса предлагают свои фермы под дата-центры",
-        "url": "https://vc.ru/money/3303384-kanabis-i-data-tsentry?from=rss"
-      },
-      {
-        "title": "Nothing официально представила наушники Ear (note) с кейсом-диктофоном и расшифровкой разговоров",
-        "url": "https://vc.ru/tech/3307550-nothing-predstavila-naushniki-ear-note-s-keisom-diktofonom?from=rss"
-      },
-      {
-        "title": "NASA опубликовало первые снимки, сделанные космическим телескопом «Нэнси Грейс Роман» — его поле зрения примерно в 100 раз шире, чем у «Хаббла»",
-        "url": "https://vc.ru/future/3306073-nasa-snimki-teleskopa-nensi-greis-roman?from=rss"
+        "title": "День 1750: выручка российских застройщиков жилья за год снизилась на 4%, до 3,44 трлн рублей",
+        "url": "https://vc.ru/money/3308404-viruchka-rossiiskih-zastroishikov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Вышел проект Rowel 1.2.3 для безопасного хранение конфиденциальной информации в зашифрованном автономном хранилище",
-        "url": "https://habr.com/ru/articles/1117426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117426"
+        "title": "Бесплатную платформу damn.academy теперь можно установить локально со всеми курсами, даже без доступа к интернету",
+        "url": "https://habr.com/ru/articles/1118142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118142"
       },
       {
-        "title": "Релиз Firefox 162.0",
-        "url": "https://habr.com/ru/articles/1117612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117612"
+        "title": "Сами себе выписали штраф на 8 300 ₽ за простой, которого не было",
+        "url": "https://habr.com/ru/companies/redatlas/articles/1118138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118138"
       },
       {
-        "title": "Выпуск PasteBar 0.8 — открытого менеджера буфера обмена для macOS и Windows",
-        "url": "https://habr.com/ru/articles/1117380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117380"
+        "title": "Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей",
+        "url": "https://habr.com/ru/articles/1118134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118134"
       },
       {
-        "title": "Пользователь в X «отладил» все федеральные законы США с помощью Lean, обнаружив более 65 000 ошибок",
-        "url": "https://habr.com/ru/articles/1117714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117714"
+        "title": "Как собрать iOS-приложение на винде без макбука за 0 ₽ и запустить на айфоне в обход App Store: гайд, конфиг и сборка",
+        "url": "https://habr.com/ru/articles/1118132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118132"
       },
       {
-        "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
-        "url": "https://habr.com/ru/articles/1117710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117710"
+        "title": "Обзор пакета DUFOMap",
+        "url": "https://habr.com/ru/articles/1118130/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118130"
       }
     ],
     "tproger": [
       {
-        "title": "Как навести порядок в коммитах перед ревью через git rebase -i",
-        "url": "https://tproger.ru/articles/kak-navesti-poryadok-v-kommitah-pered-revyu-cherez-git-rebase-i"
+        "title": "600 фильмов спустя, или Почему мы носим маски",
+        "url": "https://tproger.ru/articles/600-filmov-spustya-ili-pochemu-my-nosim-maski"
       },
       {
-        "title": "Как обрабатывать ошибки в Rust, чтобы битый конфиг не ронял утилиту",
-        "url": "https://tproger.ru/articles/kak-obrabatyvat-owibki-v-rust-chtoby-bityj-konfig-ne-ronyal-util"
+        "title": "Локальная LLM для точной работы с Excel и большими данными: строим приватного Telegram-бота на C# с Python-песочницей",
+        "url": "https://tproger.ru/articles/lokalnaya-llm-dlya-tochnoj-raboty-s-excel-i-bolwimi-dannymi-stro"
       },
       {
-        "title": "Как найти коммит, который сломал тест, через git bisect run",
-        "url": "https://tproger.ru/articles/kak-najti-kommit-kotoryj-slomal-test-cherez-git-bisect-run"
+        "title": "Node.js 26.15.0 закрыл 17 уязвимостей, а 24.24.0 — 16, четыре уровня High",
+        "url": "https://tproger.ru/news/node-js-26-15-0-zakryl-17-uyazvimostej-a-24-24-0-16-chetyre-ur"
       },
       {
-        "title": "Как включить strict в TypeScript и исправить появившиеся ошибки",
-        "url": "https://tproger.ru/articles/kak-vklyuchit-strict-v-typescript-i-ispravit-poyavivwiesya-owibki"
+        "title": "Lifetimes в Rust: как читать и исправлять ошибки времени жизни",
+        "url": "https://tproger.ru/articles/lifetimes-v-rust-kak-chitat-i-ispravlyat-owibki-vremeni-zhizni"
       },
       {
-        "title": "Как понять через strace и lsof, что делает зависший процесс в Linux",
-        "url": "https://tproger.ru/articles/kak-ponyat-cherez-strace-i-lsof-chto-delaet-zaviswij-process-v-li"
+        "title": "VACUUM в PostgreSQL: как работает и когда нужен VACUUM FULL",
+        "url": "https://tproger.ru/articles/vacuum-v-postgresql-kak-rabotaet-i-kogda-nuzhen-vacuum-full"
       }
     ]
   },
-  "summary": "Сводка digest-20261209-0310: Самара -8.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261209-1954: Самара -8.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
