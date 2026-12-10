@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261209-1954",
-  "generated_at": "2026-12-09T19:54:40Z",
+  "id": "digest-20261210-1249",
+  "generated_at": "2026-12-10T12:49:25Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.6,
-    "feels_like_c": -12.5,
+    "temp_c": -7.0,
+    "feels_like_c": -10.8,
     "description": "Пасмурно",
-    "wind_ms": 4.0
+    "wind_ms": 3.9
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Kodak объявила о возобновлении производства микрофильмов для защиты цифровых архивов от кибератак и потери данных",
-        "url": "https://vc.ru/offline/3309693-kodak-vozobnovlyaet-proizvodstvo-mikrofilmov?from=rss"
+        "title": "«Т-Банк» выпустил новое приложение для iOS — Strata Archeology",
+        "url": "https://vc.ru/money/3311186-t-bank-prilozhenie-strata-archeology-ios?from=rss"
       },
       {
-        "title": "Документальный фильм основателя «Додо Пиццы» о его путешествии в тундру выйдет в прокат в апреле 2027 года",
-        "url": "https://vc.ru/life/3308977-dokumentalnyj-film-fyodora-ovchinnikova-o-puteshestvii-v-tundru?from=rss"
+        "title": "«Альфа-банк» выпустил новое приложение для iOS — оно замаскировано под игру с шпионскими миссиями",
+        "url": "https://vc.ru/money/3311661-alfabank-zapustil-prilozhenie-ios-shpionskie-missii?from=rss"
       },
       {
-        "title": "В Wildberries назвали избыточным введение обязательного использования Max для подтверждения личности на маркетплейсах — о такой идее сообщили источники СМИ",
-        "url": "https://vc.ru/marketplace/3310153-wildberries-izbytochnoe-ispolzovanie-max?from=rss"
+        "title": "Ozon запустил платформу по поиску и аренде складов для сторонних заказчиков",
+        "url": "https://vc.ru/marketplace/3311476-ozon-zapustil-platformu-dlya-arendy-skladov?from=rss"
       },
       {
-        "title": "Разработчица создала интерактивную карту в стиле GTA VI, которая превращает поручения для парня в «миссии»",
-        "url": "https://vc.ru/services/3306623-interaktivnaya-karta-gta-6-dlya-porucheniy?from=rss"
+        "title": "Палата представителей США одобрила законопроект, который запрещает до 2042 года ввоз, продажу и производство в стране «подключённых» автомобилей из Китая, России, Ирана и КНДР",
+        "url": "https://vc.ru/transport/3311907-ssha-zapret-vvoz-podklyuchennyh-avtomobilej-iz-kitaya-i-rossii?from=rss"
       },
       {
-        "title": "День 1750: выручка российских застройщиков жилья за год снизилась на 4%, до 3,44 трлн рублей",
-        "url": "https://vc.ru/money/3308404-viruchka-rossiiskih-zastroishikov?from=rss"
+        "title": "Nvidia временно снизила зарплату генерального директора Дженсена Хуанга до $1 и запретила ему получать бонусы и новые пакеты акций",
+        "url": "https://vc.ru/hr/3311094-nvidia-snizila-zarplatu-dzhensena-khuanga-do-odnogo-dollara?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Бесплатную платформу damn.academy теперь можно установить локально со всеми курсами, даже без доступа к интернету",
-        "url": "https://habr.com/ru/articles/1118142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118142"
+        "title": "Перепись Рунета: просканировали 500 500 доменов.RU и склеили с базой ФНС — что нашли внутри",
+        "url": "https://habr.com/ru/articles/1118438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118438"
       },
       {
-        "title": "Сами себе выписали штраф на 8 300 ₽ за простой, которого не было",
-        "url": "https://habr.com/ru/companies/redatlas/articles/1118138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118138"
+        "title": "Родные атаки на трёх языках: как устроен и как проверялся детектор промпт-инъекций",
+        "url": "https://habr.com/ru/articles/1118430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118430"
       },
       {
-        "title": "Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей",
-        "url": "https://habr.com/ru/articles/1118134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118134"
+        "title": "Сертификат FNMT глазами разработчика: X.509, PKCS#12 и несколько хранилищ, в которых он теряется",
+        "url": "https://habr.com/ru/articles/1118428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118428"
       },
       {
-        "title": "Как собрать iOS-приложение на винде без макбука за 0 ₽ и запустить на айфоне в обход App Store: гайд, конфиг и сборка",
-        "url": "https://habr.com/ru/articles/1118132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118132"
+        "title": "Обычные регламенты редко соблюдают на 100%, поэтому мы «зашили» их в саму систему",
+        "url": "https://habr.com/ru/companies/business_pad/articles/1118424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118424"
       },
       {
-        "title": "Обзор пакета DUFOMap",
-        "url": "https://habr.com/ru/articles/1118130/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118130"
+        "title": "Как я менеджер паролей сделал и при чём тут habr‑random‑coffee bot",
+        "url": "https://habr.com/ru/articles/1118420/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118420"
       }
     ],
     "tproger": [
       {
-        "title": "600 фильмов спустя, или Почему мы носим маски",
-        "url": "https://tproger.ru/articles/600-filmov-spustya-ili-pochemu-my-nosim-maski"
+        "title": "Парсинг SHEIN на Python: три платья со скидкой 38%",
+        "url": "https://tproger.ru/articles/parsing-shein-na-python-tri-platya-so-skidkoj-38"
       },
       {
-        "title": "Локальная LLM для точной работы с Excel и большими данными: строим приватного Telegram-бота на C# с Python-песочницей",
-        "url": "https://tproger.ru/articles/lokalnaya-llm-dlya-tochnoj-raboty-s-excel-i-bolwimi-dannymi-stro"
+        "title": "Оценка сроков разработки: почему одна кнопка занимает три месяца",
+        "url": "https://tproger.ru/articles/ocenka-srokov-razrabotki-pochemu-odna-knopka-zanimaet-tri-mesyaca"
       },
       {
-        "title": "Node.js 26.15.0 закрыл 17 уязвимостей, а 24.24.0 — 16, четыре уровня High",
-        "url": "https://tproger.ru/news/node-js-26-15-0-zakryl-17-uyazvimostej-a-24-24-0-16-chetyre-ur"
+        "title": "Hetzner и OVH открыты из России по IP, но в мобильном замере поток обрывается",
+        "url": "https://tproger.ru/news/hetzner-i-ovh-otkryty-iz-rossii-po-ip-no-v-mobilnom-zamere-pot"
       },
       {
-        "title": "Lifetimes в Rust: как читать и исправлять ошибки времени жизни",
-        "url": "https://tproger.ru/articles/lifetimes-v-rust-kak-chitat-i-ispravlyat-owibki-vremeni-zhizni"
+        "title": "Внутренняя Model 4 Anthropic объявила переход на Gaberil, думая о грейдере",
+        "url": "https://tproger.ru/news/vnutrennyaya-model-4-anthropic-obyavila-perehod-na-gaberil-dumaya"
       },
       {
-        "title": "VACUUM в PostgreSQL: как работает и когда нужен VACUUM FULL",
-        "url": "https://tproger.ru/articles/vacuum-v-postgresql-kak-rabotaet-i-kogda-nuzhen-vacuum-full"
+        "title": "Минцифры предложило защищать узлы связи физически в проекте стратегии-2035",
+        "url": "https://tproger.ru/news/mincifry-predlozhilo-zashhishhat-uzly-svyazi-fizicheski-v-proekte-stra"
       }
     ]
   },
-  "summary": "Сводка digest-20261209-1954: Самара -8.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261210-1249: Самара -7.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
