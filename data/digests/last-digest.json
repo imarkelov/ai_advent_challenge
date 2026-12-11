@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261210-1249",
-  "generated_at": "2026-12-10T12:49:25Z",
+  "id": "digest-20261211-0850",
+  "generated_at": "2026-12-11T08:50:44Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -7.0,
-    "feels_like_c": -10.8,
-    "description": "Пасмурно",
-    "wind_ms": 3.9
+    "temp_c": -6.6,
+    "feels_like_c": -10.9,
+    "description": "Небольшой снег",
+    "wind_ms": 7.4
   },
   "news": {
     "vc.ru": [
-      {
-        "title": "«Т-Банк» выпустил новое приложение для iOS — Strata Archeology",
-        "url": "https://vc.ru/money/3311186-t-bank-prilozhenie-strata-archeology-ios?from=rss"
-      },
       {
         "title": "«Альфа-банк» выпустил новое приложение для iOS — оно замаскировано под игру с шпионскими миссиями",
         "url": "https://vc.ru/money/3311661-alfabank-zapustil-prilozhenie-ios-shpionskie-missii?from=rss"
       },
       {
-        "title": "Ozon запустил платформу по поиску и аренде складов для сторонних заказчиков",
-        "url": "https://vc.ru/marketplace/3311476-ozon-zapustil-platformu-dlya-arendy-skladov?from=rss"
+        "title": "День 1752: ЦБ на последнем заседании 2026 года сохранит ключевую ставку на уровне 14%, ожидают все опрошенные Forbes экономисты",
+        "url": "https://vc.ru/money/3313606-cb-sokhranits-klyuchevuyu-stavku-14-protsentov?from=rss"
+      },
+      {
+        "title": "«Т-Банк» выпустил новое приложение для iOS — Strata Archeology",
+        "url": "https://vc.ru/money/3311186-t-bank-prilozhenie-strata-archeology-ios?from=rss"
       },
       {
         "title": "Палата представителей США одобрила законопроект, который запрещает до 2042 года ввоз, продажу и производство в стране «подключённых» автомобилей из Китая, России, Ирана и КНДР",
         "url": "https://vc.ru/transport/3311907-ssha-zapret-vvoz-podklyuchennyh-avtomobilej-iz-kitaya-i-rossii?from=rss"
       },
       {
-        "title": "Nvidia временно снизила зарплату генерального директора Дженсена Хуанга до $1 и запретила ему получать бонусы и новые пакеты акций",
-        "url": "https://vc.ru/hr/3311094-nvidia-snizila-zarplatu-dzhensena-khuanga-do-odnogo-dollara?from=rss"
+        "title": "Ozon запустил платформу по поиску и аренде складов для сторонних заказчиков",
+        "url": "https://vc.ru/marketplace/3311476-ozon-zapustil-platformu-dlya-arendy-skladov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Перепись Рунета: просканировали 500 500 доменов.RU и склеили с базой ФНС — что нашли внутри",
-        "url": "https://habr.com/ru/articles/1118438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118438"
+        "title": "Анатомия зависания: почему Spring-приложение отвечает 15 секунд при свободном CPU",
+        "url": "https://habr.com/ru/companies/spring_aio/articles/1102198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102198"
       },
       {
-        "title": "Родные атаки на трёх языках: как устроен и как проверялся детектор промпт-инъекций",
-        "url": "https://habr.com/ru/articles/1118430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118430"
+        "title": "Хакеры начали эксплуатировать уязвимость в ASP.NET для атак на серверы Microsoft IIS",
+        "url": "https://habr.com/ru/articles/1118768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118768"
       },
       {
-        "title": "Сертификат FNMT глазами разработчика: X.509, PKCS#12 и несколько хранилищ, в которых он теряется",
-        "url": "https://habr.com/ru/articles/1118428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118428"
+        "title": "Selectel обновил мониторинг и логирование в Managed Kubernetes",
+        "url": "https://habr.com/ru/companies/selectel/articles/1118760/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118760"
       },
       {
-        "title": "Обычные регламенты редко соблюдают на 100%, поэтому мы «зашили» их в саму систему",
-        "url": "https://habr.com/ru/companies/business_pad/articles/1118424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118424"
+        "title": "Последняя инстанция: кто останется в разработке, когда код будет писать ИИ",
+        "url": "https://habr.com/ru/articles/1118774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118774"
       },
       {
-        "title": "Как я менеджер паролей сделал и при чём тут habr‑random‑coffee bot",
-        "url": "https://habr.com/ru/articles/1118420/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118420"
+        "title": "В «Доктор Веб» сообщили о технической ошибке при обновлении вирусных баз на рабочих станциях и серверах под Linux",
+        "url": "https://habr.com/ru/articles/1118772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118772"
       }
     ],
     "tproger": [
       {
-        "title": "Парсинг SHEIN на Python: три платья со скидкой 38%",
-        "url": "https://tproger.ru/articles/parsing-shein-na-python-tri-platya-so-skidkoj-38"
+        "title": "MiniMax прогнала M4 через 8 агентов: расход токенов разошёлся почти втрое",
+        "url": "https://tproger.ru/news/minimax-prognala-m4-cherez-8-agentov-rashod-tokenov-razowyolsya-po"
       },
       {
-        "title": "Оценка сроков разработки: почему одна кнопка занимает три месяца",
-        "url": "https://tproger.ru/articles/ocenka-srokov-razrabotki-pochemu-odna-knopka-zanimaet-tri-mesyaca"
+        "title": "Nanbeige открыла 3B-модель для агентов и заявила 67,85 на SWE-bench Pro",
+        "url": "https://tproger.ru/news/nanbeige-otkryla-3b-model-dlya-agentov-i-zayavila-67-85-na-swe-be"
       },
       {
-        "title": "Hetzner и OVH открыты из России по IP, но в мобильном замере поток обрывается",
-        "url": "https://tproger.ru/news/hetzner-i-ovh-otkryty-iz-rossii-po-ip-no-v-mobilnom-zamere-pot"
+        "title": "Красные флаги в вакансии и на собеседовании: 10 признаков",
+        "url": "https://tproger.ru/articles/krasnye-flagi-v-vakansii-i-na-sobesedovanii-10-priznakov"
       },
       {
-        "title": "Внутренняя Model 4 Anthropic объявила переход на Gaberil, думая о грейдере",
-        "url": "https://tproger.ru/news/vnutrennyaya-model-4-anthropic-obyavila-perehod-na-gaberil-dumaya"
+        "title": "Презентация для защиты курсовой и диплома: структура, слайды, примеры",
+        "url": "https://tproger.ru/articles/prezentaciya-dlya-zashhity-kursovoj-i-diploma-struktura-slajdy-pr"
       },
       {
-        "title": "Минцифры предложило защищать узлы связи физически в проекте стратегии-2035",
-        "url": "https://tproger.ru/news/mincifry-predlozhilo-zashhishhat-uzly-svyazi-fizicheski-v-proekte-stra"
+        "title": "Защита и ускорение сайтов: обзор российских CDN-провайдеров",
+        "url": "https://tproger.ru/articles/zashhita-i-uskorenie-sajtov-obzor-rossijskih-cdn-provajderov"
       }
     ]
   },
-  "summary": "Сводка digest-20261210-1249: Самара -7.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261211-0850: Самара -6.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

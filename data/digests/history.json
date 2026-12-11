@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261031-1646",
-    "generated_at": "2026-10-31T16:46:01Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 4.1,
-      "feels_like_c": 1.3,
-      "description": "Преимущественно ясно",
-      "wind_ms": 4.3
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Samsung запустила рекламу раскладушки Galaxy Z Fold 8, высмеивающую дефект экрана на некоторых iPhone Duo",
-          "url": "https://vc.ru/marketing/3227697-samsung-vysmeivaet-defekty-ekrana-iphone-duo?from=rss"
-        },
-        {
-          "title": "Взлом Binance: криптобиржа приостановила вывод средств, предполагаемый ущерб — $6,3 млрд",
-          "url": "https://vc.ru/crypto/3224844-vzlom-binance-priostanovka-vyvoda-sredstv?from=rss"
-        },
-        {
-          "title": "Вывод средств рассчитывает возобновить до 1 ноября 2026 года, потери полностью покроет: содиректор Binance — о работе биржи после взлома",
-          "url": "https://vc.ru/crypto/3226326-binance-vozobnovit-vyvod-sredstv-posle-vzloma?from=rss"
-        },
-        {
-          "title": "Апелляционный суд США разрешил пока не возобновлять программу розыгрыша грин-карт — решение нижестоящего суда обжаловало правительство",
-          "url": "https://vc.ru/migration/3225604-apellyatsionnyj-sud-priostanovil-programmu-rozygrysha-grin-kart?from=rss"
-        },
-        {
-          "title": "Хакеры украли свыше $2,5 млн со счетов пользователей сервиса рынков предсказаний Polymarket — СМИ",
-          "url": "https://vc.ru/services/3225747-hakery-ukrali-dengi-u-polzovateley-polymarket?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Cisco предоставила своему инженеру неограниченный доступ к ИИ-токенам для переписывания легаси-кода",
-          "url": "https://habr.com/ru/news/1102096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102096"
-        },
-        {
-          "title": "Шадаев допустил блокировку всех SIM‑карт владельца аккаунта в MAX, признанного мошенническим",
-          "url": "https://habr.com/ru/news/1102074/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102074"
-        },
-        {
-          "title": "Microsoft закрыла проект The Garage",
-          "url": "https://habr.com/ru/news/1102066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102066"
-        },
-        {
-          "title": "Люди боятся беспилотных такси: 70% американцев им не доверяют",
-          "url": "https://habr.com/ru/news/1102036/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102036"
-        },
-        {
-          "title": "Self-hosted модель «Le Chonk» вышла из превью. Как сравнялись с GLM и почему Альтман недоволен?",
-          "url": "https://habr.com/ru/companies/selectel/news/1101750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101750"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "ТОП-6 систем для работы с договорами в 2026 году",
-          "url": "https://tproger.ru/articles/top-6-sistem-dlya-raboty-s-dogovorami-v-2026-godu"
-        },
-        {
-          "title": "Как обновить PostgreSQL с минимальным простоем: pg_upgrade, логическая репликация и план отката",
-          "url": "https://tproger.ru/articles/kak-obnovit-postgresql-s-minimalnym-prostoem-pg-upgrade-logi"
-        },
-        {
-          "title": "Облачные серверы в России: сравниваем провайдеров на одинаковой конфигурации",
-          "url": "https://tproger.ru/articles/oblachnye-servery-v-rossii-sravnivaem-provajderov-na-odinakovoj"
-        },
-        {
-          "title": "Связь без сбоев: как устроена разработка телеком-платформы YADRO",
-          "url": "https://tproger.ru/articles/svyaz-bez-sboev-kak-ustroena-razrabotka-telekom-platformy-yadro"
-        },
-        {
-          "title": "OpenAI удвоила квоту Codex на Pro-тарифах и отменила урезание Pro 200",
-          "url": "https://tproger.ru/news/openai-udvoila-kvotu-codex-na-pro-tarifah-i-otmenila-urezanie-pr"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261031-1646: Самара 4.1°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261031-2056",
     "generated_at": "2026-10-31T20:56:20Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261210-1249: Самара -7.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261211-0850",
+    "generated_at": "2026-12-11T08:50:44Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -6.6,
+      "feels_like_c": -10.9,
+      "description": "Небольшой снег",
+      "wind_ms": 7.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Альфа-банк» выпустил новое приложение для iOS — оно замаскировано под игру с шпионскими миссиями",
+          "url": "https://vc.ru/money/3311661-alfabank-zapustil-prilozhenie-ios-shpionskie-missii?from=rss"
+        },
+        {
+          "title": "День 1752: ЦБ на последнем заседании 2026 года сохранит ключевую ставку на уровне 14%, ожидают все опрошенные Forbes экономисты",
+          "url": "https://vc.ru/money/3313606-cb-sokhranits-klyuchevuyu-stavku-14-protsentov?from=rss"
+        },
+        {
+          "title": "«Т-Банк» выпустил новое приложение для iOS — Strata Archeology",
+          "url": "https://vc.ru/money/3311186-t-bank-prilozhenie-strata-archeology-ios?from=rss"
+        },
+        {
+          "title": "Палата представителей США одобрила законопроект, который запрещает до 2042 года ввоз, продажу и производство в стране «подключённых» автомобилей из Китая, России, Ирана и КНДР",
+          "url": "https://vc.ru/transport/3311907-ssha-zapret-vvoz-podklyuchennyh-avtomobilej-iz-kitaya-i-rossii?from=rss"
+        },
+        {
+          "title": "Ozon запустил платформу по поиску и аренде складов для сторонних заказчиков",
+          "url": "https://vc.ru/marketplace/3311476-ozon-zapustil-platformu-dlya-arendy-skladov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Анатомия зависания: почему Spring-приложение отвечает 15 секунд при свободном CPU",
+          "url": "https://habr.com/ru/companies/spring_aio/articles/1102198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102198"
+        },
+        {
+          "title": "Хакеры начали эксплуатировать уязвимость в ASP.NET для атак на серверы Microsoft IIS",
+          "url": "https://habr.com/ru/articles/1118768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118768"
+        },
+        {
+          "title": "Selectel обновил мониторинг и логирование в Managed Kubernetes",
+          "url": "https://habr.com/ru/companies/selectel/articles/1118760/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118760"
+        },
+        {
+          "title": "Последняя инстанция: кто останется в разработке, когда код будет писать ИИ",
+          "url": "https://habr.com/ru/articles/1118774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118774"
+        },
+        {
+          "title": "В «Доктор Веб» сообщили о технической ошибке при обновлении вирусных баз на рабочих станциях и серверах под Linux",
+          "url": "https://habr.com/ru/articles/1118772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118772"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "MiniMax прогнала M4 через 8 агентов: расход токенов разошёлся почти втрое",
+          "url": "https://tproger.ru/news/minimax-prognala-m4-cherez-8-agentov-rashod-tokenov-razowyolsya-po"
+        },
+        {
+          "title": "Nanbeige открыла 3B-модель для агентов и заявила 67,85 на SWE-bench Pro",
+          "url": "https://tproger.ru/news/nanbeige-otkryla-3b-model-dlya-agentov-i-zayavila-67-85-na-swe-be"
+        },
+        {
+          "title": "Красные флаги в вакансии и на собеседовании: 10 признаков",
+          "url": "https://tproger.ru/articles/krasnye-flagi-v-vakansii-i-na-sobesedovanii-10-priznakov"
+        },
+        {
+          "title": "Презентация для защиты курсовой и диплома: структура, слайды, примеры",
+          "url": "https://tproger.ru/articles/prezentaciya-dlya-zashhity-kursovoj-i-diploma-struktura-slajdy-pr"
+        },
+        {
+          "title": "Защита и ускорение сайтов: обзор российских CDN-провайдеров",
+          "url": "https://tproger.ru/articles/zashhita-i-uskorenie-sajtov-obzor-rossijskih-cdn-provajderov"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261211-0850: Самара -6.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
