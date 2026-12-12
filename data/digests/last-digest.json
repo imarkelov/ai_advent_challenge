@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261211-0850",
-  "generated_at": "2026-12-11T08:50:44Z",
+  "id": "digest-20261212-0501",
+  "generated_at": "2026-12-12T05:01:33Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -6.6,
-    "feels_like_c": -10.9,
-    "description": "Небольшой снег",
-    "wind_ms": 7.4
+    "temp_c": -10.2,
+    "feels_like_c": -14.3,
+    "description": "Переменная облачность",
+    "wind_ms": 4.8
   },
   "news": {
     "vc.ru": [
       {
-        "title": "«Альфа-банк» выпустил новое приложение для iOS — оно замаскировано под игру с шпионскими миссиями",
-        "url": "https://vc.ru/money/3311661-alfabank-zapustil-prilozhenie-ios-shpionskie-missii?from=rss"
+        "title": "«Яндекс» начал тестировать с рекламодателями ИИ-агента для консультаций клиентов — бизнес может бесплатно подключить его к своему сайту через «Директ»",
+        "url": "https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss"
       },
       {
-        "title": "День 1752: ЦБ на последнем заседании 2026 года сохранит ключевую ставку на уровне 14%, ожидают все опрошенные Forbes экономисты",
-        "url": "https://vc.ru/money/3313606-cb-sokhranits-klyuchevuyu-stavku-14-protsentov?from=rss"
+        "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
+        "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss"
       },
       {
-        "title": "«Т-Банк» выпустил новое приложение для iOS — Strata Archeology",
-        "url": "https://vc.ru/money/3311186-t-bank-prilozhenie-strata-archeology-ios?from=rss"
+        "title": "Сервис отмены подписок Rocket Money выплатит $27,5 млн штрафа — его самого обвинили в сложной отмене подписки",
+        "url": "https://vc.ru/services/3314027-rocket-money-vyplatit-shtraf-za-slozhnuyu-otmenu-podpiski?from=rss"
       },
       {
-        "title": "Палата представителей США одобрила законопроект, который запрещает до 2042 года ввоз, продажу и производство в стране «подключённых» автомобилей из Китая, России, Ирана и КНДР",
-        "url": "https://vc.ru/transport/3311907-ssha-zapret-vvoz-podklyuchennyh-avtomobilej-iz-kitaya-i-rossii?from=rss"
+        "title": "Wildberries запустит продажи уценённых товаров",
+        "url": "https://vc.ru/marketplace/3314446-wildberries-nachnet-prodazhi-ucenennyh-tovarov?from=rss"
       },
       {
-        "title": "Ozon запустил платформу по поиску и аренде складов для сторонних заказчиков",
-        "url": "https://vc.ru/marketplace/3311476-ozon-zapustil-platformu-dlya-arendy-skladov?from=rss"
+        "title": "«Яндекс» представил новую версию «Переводчика» — он работает на обученных с нуля компактных языковых моделях",
+        "url": "https://vc.ru/services/3314131-novaya-versiya-yandeks-perevodchika?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Анатомия зависания: почему Spring-приложение отвечает 15 секунд при свободном CPU",
-        "url": "https://habr.com/ru/companies/spring_aio/articles/1102198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102198"
+        "title": "МЭР-1",
+        "url": "https://habr.com/ru/articles/1106882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106882"
       },
       {
-        "title": "Хакеры начали эксплуатировать уязвимость в ASP.NET для атак на серверы Microsoft IIS",
-        "url": "https://habr.com/ru/articles/1118768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118768"
+        "title": "Выпуск обновления открытого проекта RustDesk 1.5.5",
+        "url": "https://habr.com/ru/articles/1118800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118800"
       },
       {
-        "title": "Selectel обновил мониторинг и логирование в Managed Kubernetes",
-        "url": "https://habr.com/ru/companies/selectel/articles/1118760/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118760"
+        "title": "Стрелки в звуке",
+        "url": "https://habr.com/ru/articles/860922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=860922"
       },
       {
-        "title": "Последняя инстанция: кто останется в разработке, когда код будет писать ИИ",
-        "url": "https://habr.com/ru/articles/1118774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118774"
+        "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+        "url": "https://habr.com/ru/articles/1119058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119058"
       },
       {
-        "title": "В «Доктор Веб» сообщили о технической ошибке при обновлении вирусных баз на рабочих станциях и серверах под Linux",
-        "url": "https://habr.com/ru/articles/1118772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118772"
+        "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+        "url": "https://habr.com/ru/articles/1119148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119148"
       }
     ],
     "tproger": [
       {
-        "title": "MiniMax прогнала M4 через 8 агентов: расход токенов разошёлся почти втрое",
-        "url": "https://tproger.ru/news/minimax-prognala-m4-cherez-8-agentov-rashod-tokenov-razowyolsya-po"
+        "title": "Спецификацию RISC-V утвердили как международный стандарт ISO/IEC 26791",
+        "url": "https://tproger.ru/news/specifikaciyu-risc-v-utverdili-kak-mezhdunarodnyj-standart-iso-iec"
       },
       {
-        "title": "Nanbeige открыла 3B-модель для агентов и заявила 67,85 на SWE-bench Pro",
-        "url": "https://tproger.ru/news/nanbeige-otkryla-3b-model-dlya-agentov-i-zayavila-67-85-na-swe-be"
+        "title": "Cloudflare перевыпускает 100 млн сертификатов до отказа от P-256",
+        "url": "https://tproger.ru/news/cloudflare-perevypuskaet-100-mln-sertifikatov-do-otkaza-ot-p-256"
       },
       {
-        "title": "Красные флаги в вакансии и на собеседовании: 10 признаков",
-        "url": "https://tproger.ru/articles/krasnye-flagi-v-vakansii-i-na-sobesedovanii-10-priznakov"
+        "title": "GPT-6.3 Astra обошла Fable 5.2 в Terminal-Bench 4.1 при цене в 11 раз ниже",
+        "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-fable-5-2-v-terminal-bench-4-1-pri-cene-v-1"
       },
       {
-        "title": "Презентация для защиты курсовой и диплома: структура, слайды, примеры",
-        "url": "https://tproger.ru/articles/prezentaciya-dlya-zashhity-kursovoj-i-diploma-struktura-slajdy-pr"
+        "title": "HCP Terraform отключён третьи сутки из-за несанкционированного доступа",
+        "url": "https://tproger.ru/news/hcp-terraform-otklyuchyon-treti-sutki-iz-za-nesankcionirovannogo-d"
       },
       {
-        "title": "Защита и ускорение сайтов: обзор российских CDN-провайдеров",
-        "url": "https://tproger.ru/articles/zashhita-i-uskorenie-sajtov-obzor-rossijskih-cdn-provajderov"
+        "title": "OpenAI выпустила GPT-6.3 Astra: какой уровень рассуждений выбрать",
+        "url": "https://tproger.ru/news/openai-vypustila-gpt-6-3-astra-kakoj-uroven-rassuzhdenij-vybrat"
       }
     ]
   },
-  "summary": "Сводка digest-20261211-0850: Самара -6.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261212-0501: Самара -10.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

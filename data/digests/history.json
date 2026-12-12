@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261031-2056",
-    "generated_at": "2026-10-31T20:56:20Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.1,
-      "feels_like_c": -0.5,
-      "description": "Переменная облачность",
-      "wind_ms": 3.2
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Samsung запустила рекламу раскладушки Galaxy Z Fold 8, высмеивающую дефект экрана на некоторых iPhone Duo",
-          "url": "https://vc.ru/marketing/3227697-samsung-vysmeivaet-defekty-ekrana-iphone-duo?from=rss"
-        },
-        {
-          "title": "Binance сообщила, что смогла возместить 90% украденных в ходе взлома активов за счёт собственных средств",
-          "url": "https://vc.ru/crypto/3227876-binance-vozmetila-90-procent-ukradennih-aktivov?from=rss"
-        },
-        {
-          "title": "Взлом Binance: криптобиржа приостановила вывод средств, предполагаемый ущерб — $6,3 млрд",
-          "url": "https://vc.ru/crypto/3224844-vzlom-binance-priostanovka-vyvoda-sredstv?from=rss"
-        },
-        {
-          "title": "Вывод средств рассчитывает возобновить до 1 ноября 2026 года, потери полностью покроет: содиректор Binance — о работе биржи после взлома",
-          "url": "https://vc.ru/crypto/3226326-binance-vozobnovit-vyvod-sredstv-posle-vzloma?from=rss"
-        },
-        {
-          "title": "День 1711: с начала 2026 года судебные приставы взыскали с физических и юридических лиц больше 1,1 трлн рублей",
-          "url": "https://vc.ru/money/3227387-sudebnye-pristavy-vzyskali-bolee-1-1-trln-rublej?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Утекли фотографии новых 3D‑принтеров Bambu Lab с семью и девятью сменными инструментами",
-          "url": "https://habr.com/ru/news/1102158/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102158"
-        },
-        {
-          "title": "Elegoo представила свой первый 3D‑сканер M1 Ultra с экраном и Wi‑Fi",
-          "url": "https://habr.com/ru/news/1102156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102156"
-        },
-        {
-          "title": "Разработчик выпустил приложение для управления MacBook постукиваниями по экрану",
-          "url": "https://habr.com/ru/news/1102146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102146"
-        },
-        {
-          "title": "Cisco предоставила своему инженеру неограниченный доступ к ИИ-токенам для переписывания легаси-кода",
-          "url": "https://habr.com/ru/news/1102096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102096"
-        },
-        {
-          "title": "Шадаев допустил блокировку всех SIM‑карт владельца аккаунта в MAX, признанного мошенническим",
-          "url": "https://habr.com/ru/news/1102074/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102074"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "ТОП-6 систем для работы с договорами в 2026 году",
-          "url": "https://tproger.ru/articles/top-6-sistem-dlya-raboty-s-dogovorami-v-2026-godu"
-        },
-        {
-          "title": "Как обновить PostgreSQL с минимальным простоем: pg_upgrade, логическая репликация и план отката",
-          "url": "https://tproger.ru/articles/kak-obnovit-postgresql-s-minimalnym-prostoem-pg-upgrade-logi"
-        },
-        {
-          "title": "Облачные серверы в России: сравниваем провайдеров на одинаковой конфигурации",
-          "url": "https://tproger.ru/articles/oblachnye-servery-v-rossii-sravnivaem-provajderov-na-odinakovoj"
-        },
-        {
-          "title": "Связь без сбоев: как устроена разработка телеком-платформы YADRO",
-          "url": "https://tproger.ru/articles/svyaz-bez-sboev-kak-ustroena-razrabotka-telekom-platformy-yadro"
-        },
-        {
-          "title": "OpenAI удвоила квоту Codex на Pro-тарифах и отменила урезание Pro 200",
-          "url": "https://tproger.ru/news/openai-udvoila-kvotu-codex-na-pro-tarifah-i-otmenila-urezanie-pr"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261031-2056: Самара 2.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261101-0408",
     "generated_at": "2026-11-01T04:08:53Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261211-0850: Самара -6.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261212-0501",
+    "generated_at": "2026-12-12T05:01:33Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -10.2,
+      "feels_like_c": -14.3,
+      "description": "Переменная облачность",
+      "wind_ms": 4.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Яндекс» начал тестировать с рекламодателями ИИ-агента для консультаций клиентов — бизнес может бесплатно подключить его к своему сайту через «Директ»",
+          "url": "https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss"
+        },
+        {
+          "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
+          "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss"
+        },
+        {
+          "title": "Сервис отмены подписок Rocket Money выплатит $27,5 млн штрафа — его самого обвинили в сложной отмене подписки",
+          "url": "https://vc.ru/services/3314027-rocket-money-vyplatit-shtraf-za-slozhnuyu-otmenu-podpiski?from=rss"
+        },
+        {
+          "title": "Wildberries запустит продажи уценённых товаров",
+          "url": "https://vc.ru/marketplace/3314446-wildberries-nachnet-prodazhi-ucenennyh-tovarov?from=rss"
+        },
+        {
+          "title": "«Яндекс» представил новую версию «Переводчика» — он работает на обученных с нуля компактных языковых моделях",
+          "url": "https://vc.ru/services/3314131-novaya-versiya-yandeks-perevodchika?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "МЭР-1",
+          "url": "https://habr.com/ru/articles/1106882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106882"
+        },
+        {
+          "title": "Выпуск обновления открытого проекта RustDesk 1.5.5",
+          "url": "https://habr.com/ru/articles/1118800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118800"
+        },
+        {
+          "title": "Стрелки в звуке",
+          "url": "https://habr.com/ru/articles/860922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=860922"
+        },
+        {
+          "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+          "url": "https://habr.com/ru/articles/1119058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119058"
+        },
+        {
+          "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+          "url": "https://habr.com/ru/articles/1119148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119148"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Спецификацию RISC-V утвердили как международный стандарт ISO/IEC 26791",
+          "url": "https://tproger.ru/news/specifikaciyu-risc-v-utverdili-kak-mezhdunarodnyj-standart-iso-iec"
+        },
+        {
+          "title": "Cloudflare перевыпускает 100 млн сертификатов до отказа от P-256",
+          "url": "https://tproger.ru/news/cloudflare-perevypuskaet-100-mln-sertifikatov-do-otkaza-ot-p-256"
+        },
+        {
+          "title": "GPT-6.3 Astra обошла Fable 5.2 в Terminal-Bench 4.1 при цене в 11 раз ниже",
+          "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-fable-5-2-v-terminal-bench-4-1-pri-cene-v-1"
+        },
+        {
+          "title": "HCP Terraform отключён третьи сутки из-за несанкционированного доступа",
+          "url": "https://tproger.ru/news/hcp-terraform-otklyuchyon-treti-sutki-iz-za-nesankcionirovannogo-d"
+        },
+        {
+          "title": "OpenAI выпустила GPT-6.3 Astra: какой уровень рассуждений выбрать",
+          "url": "https://tproger.ru/news/openai-vypustila-gpt-6-3-astra-kakoj-uroven-rassuzhdenij-vybrat"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261212-0501: Самара -10.2°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
