@@ -1,15 +1,19 @@
 {
-  "id": "digest-20261212-2129",
-  "generated_at": "2026-12-12T21:29:51Z",
+  "id": "digest-20261213-1131",
+  "generated_at": "2026-12-13T11:31:09Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -11.5,
-    "feels_like_c": -15.5,
-    "description": "Ясно",
-    "wind_ms": 3.6
+    "temp_c": -9.5,
+    "feels_like_c": -14.7,
+    "description": "Пасмурно",
+    "wind_ms": 12.3
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Власти Китая начали цензурировать микродрамы с «вульгарными» сюжетами — про романы с миллиардерами, тайных наследников и топ-менеджеров",
+        "url": "https://vc.ru/social/3318067-cenzura-mikrodram-v-kitaye-borba-s-vulgarnymi-syuzhetami?from=rss"
+      },
       {
         "title": "OpenAI подтвердила перенос на 2027 год презентации своего потребительского устройства, которое разрабатывает вместе с бывшим главным дизайнером Apple Джони Айвом",
         "url": "https://vc.ru/tech/3316461-openai-perenes-prezentatsiyu-ii-ustroystva-s-dzhoni-aivom?from=rss"
@@ -25,32 +29,28 @@
       {
         "title": "Сервис отмены подписок Rocket Money выплатит $27,5 млн штрафа — его самого обвинили в сложной отмене подписки",
         "url": "https://vc.ru/services/3314027-rocket-money-vyplatit-shtraf-za-slozhnuyu-otmenu-podpiski?from=rss"
-      },
-      {
-        "title": "День 1753: ЦБ оштрафовал «Райффайзенбанк» на 5 млн рублей за нарушение антисанкционных мер",
-        "url": "https://vc.ru/money/3316253-cb-oshtrafoval-raiffaizenbank-za-narushenie-antisanktsionnykh-mer?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Семь итераций ради одной надписи. Как я упростила согласование заказов",
-        "url": "https://habr.com/ru/articles/1119350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119350"
+        "title": "SyaoKVM ад и боль от Supermicro BMC",
+        "url": "https://habr.com/ru/articles/1119482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119482"
       },
       {
-        "title": "Как ставить любой софт на iPhone (IPA)",
-        "url": "https://habr.com/ru/articles/1119346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119346"
+        "title": "[Перевод] Что именно делает malloc",
+        "url": "https://habr.com/ru/articles/1119480/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119480"
       },
       {
-        "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS",
-        "url": "https://habr.com/ru/articles/1119336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119336"
+        "title": "Куда стучится твой комп, пока ты ничего не делаешь?",
+        "url": "https://habr.com/ru/articles/1119476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119476"
       },
       {
-        "title": "AWG-Easy 3: как мы научили одну VPN-панель управлять несколькими серверами",
-        "url": "https://habr.com/ru/articles/1119332/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119332"
+        "title": "chillffi: Фреймворк для простой, изолированной и динамической работы с FFI в Rust",
+        "url": "https://habr.com/ru/articles/1119422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119422"
       },
       {
-        "title": "LastPNG: самый быстрый и эффективный компрессор PNG среди всех",
-        "url": "https://habr.com/ru/articles/1119318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119318"
+        "title": "[Перевод] Мой однопоточный мозг: инструкция по выживанию",
+        "url": "https://habr.com/ru/articles/1119450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119450"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261212-2129: Самара -11.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261213-1131: Самара -9.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
