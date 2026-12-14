@@ -1,15 +1,19 @@
 {
-  "id": "digest-20261213-1131",
-  "generated_at": "2026-12-13T11:31:09Z",
+  "id": "digest-20261214-0310",
+  "generated_at": "2026-12-14T03:10:08Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.5,
-    "feels_like_c": -14.7,
+    "temp_c": -12.9,
+    "feels_like_c": -18.5,
     "description": "Пасмурно",
-    "wind_ms": 12.3
+    "wind_ms": 13.8
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "День 1754: Роскомнадзор подготовил проект решения о выделении дополнительного финансирования на развитие системы интернет-блокировок",
+        "url": "https://vc.ru/money/3318275-roskomnadzor-vydelyaet-finansirovanie-dlya-internet-blokirovok?from=rss"
+      },
       {
         "title": "Власти Китая начали цензурировать микродрамы с «вульгарными» сюжетами — про романы с миллиардерами, тайных наследников и топ-менеджеров",
         "url": "https://vc.ru/social/3318067-cenzura-mikrodram-v-kitaye-borba-s-vulgarnymi-syuzhetami?from=rss"
@@ -25,56 +29,52 @@
       {
         "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
         "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss"
-      },
-      {
-        "title": "Сервис отмены подписок Rocket Money выплатит $27,5 млн штрафа — его самого обвинили в сложной отмене подписки",
-        "url": "https://vc.ru/services/3314027-rocket-money-vyplatit-shtraf-za-slozhnuyu-otmenu-podpiski?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "SyaoKVM ад и боль от Supermicro BMC",
-        "url": "https://habr.com/ru/articles/1119482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119482"
+        "title": "От медицины до финансов: сравниваем качество поиска",
+        "url": "https://habr.com/ru/articles/1119650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119650"
       },
       {
-        "title": "[Перевод] Что именно делает malloc",
-        "url": "https://habr.com/ru/articles/1119480/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119480"
+        "title": "Открытый проект OpenMouse (позволяет настраивать детально все параметры компьютерных мышек) стал доступен для Linux",
+        "url": "https://habr.com/ru/articles/1119484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119484"
       },
       {
-        "title": "Куда стучится твой комп, пока ты ничего не делаешь?",
-        "url": "https://habr.com/ru/articles/1119476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119476"
+        "title": "84 тысячи разрывов в записи звонка. Откуда они взялись?",
+        "url": "https://habr.com/ru/articles/1115652/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115652"
       },
       {
-        "title": "chillffi: Фреймворк для простой, изолированной и динамической работы с FFI в Rust",
-        "url": "https://habr.com/ru/articles/1119422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119422"
+        "title": "Unitree представила библиотеку навыков для роботов",
+        "url": "https://habr.com/ru/articles/1119648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119648"
       },
       {
-        "title": "[Перевод] Мой однопоточный мозг: инструкция по выживанию",
-        "url": "https://habr.com/ru/articles/1119450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119450"
+        "title": "Представлен выпуск браузерного движка Servo 0.9.0, написанного на Rust",
+        "url": "https://habr.com/ru/articles/1119506/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119506"
       }
     ],
     "tproger": [
       {
-        "title": "На роутере GL.iNet с драйвером MediaTek обошли пароль WPA2 и WPA3",
-        "url": "https://tproger.ru/news/na-routere-gl-inet-s-drajverom-mediatek-obowli-parol-wpa2-i-wpa"
+        "title": "Три из четырёх адресов PyPI не отвечают у большинства проб в России",
+        "url": "https://tproger.ru/news/tri-iz-chetyryoh-adresov-pypi-ne-otvechayut-u-bolwinstva-prob-v-ros"
       },
       {
-        "title": "Файловую систему Bcachefs переписали на Rust и выпустили версию 1.40",
-        "url": "https://tproger.ru/news/fajlovuyu-sistemu-bcachefs-perepisali-na-rust-i-vypustili-versiyu"
+        "title": "Модель на 1,1 трлн параметров запустили на ноутбуке с 16 ГБ памяти",
+        "url": "https://tproger.ru/news/model-na-1-1-trln-parametrov-zapustili-na-noutbuke-s-16-gb-pamya"
       },
       {
-        "title": "Детектор нашёл следы генераторов случайных чисел в 419 научных статьях",
-        "url": "https://tproger.ru/news/detektor-nawyol-sledy-generatorov-sluchajnyh-chisel-v-419-nauchnyh-s"
+        "title": "Fabric нашла признаки скрытого ИИ в 48% технических интервью на своей платформе",
+        "url": "https://tproger.ru/news/fabric-nawla-priznaki-skrytogo-ii-v-48-tehnicheskih-intervyu-na"
       },
       {
-        "title": "В TRACE Act нет запрета на китайские модели, но есть регистрация",
-        "url": "https://tproger.ru/news/v-trace-act-net-zapreta-na-kitajskie-modeli-no-est-registraciya"
+        "title": "Safe C++ ищет ошибки памяти при компиляции и не меняет сборку проекта",
+        "url": "https://tproger.ru/news/safe-c-ishhet-owibki-pamyati-pri-kompilyacii-i-ne-menyaet-sborku-pr"
       },
       {
-        "title": "Microsoft выпустила превью WSL 3.1.0: Linux-машину можно не выключать",
-        "url": "https://tproger.ru/news/microsoft-vypustila-prevyu-wsl-3-1-0-linux-mawinu-mozhno-ne-vykl"
+        "title": "Home Assistant 2026.12.2 закрывает критические уязвимости библиотеки orjson",
+        "url": "https://tproger.ru/news/home-assistant-2026-12-2-zakryvaet-kriticheskie-uyazvimosti-biblio"
       }
     ]
   },
-  "summary": "Сводка digest-20261213-1131: Самара -9.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261214-0310: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
