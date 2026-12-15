@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261214-0310",
-  "generated_at": "2026-12-14T03:10:08Z",
+  "id": "digest-20261215-0024",
+  "generated_at": "2026-12-15T00:24:26Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.9,
-    "feels_like_c": -18.5,
-    "description": "Пасмурно",
-    "wind_ms": 13.8
+    "temp_c": -10.4,
+    "feels_like_c": -15.4,
+    "description": "Небольшой снег",
+    "wind_ms": 10.7
   },
   "news": {
     "vc.ru": [
       {
-        "title": "День 1754: Роскомнадзор подготовил проект решения о выделении дополнительного финансирования на развитие системы интернет-блокировок",
-        "url": "https://vc.ru/money/3318275-roskomnadzor-vydelyaet-finansirovanie-dlya-internet-blokirovok?from=rss"
+        "title": "«Цель — не допустить, чтобы из-за небольшой группы пользователей стоимость услуг поднялась для всех абонентов»: в Минцифры объяснили планы ограничить зарубежный интернет-трафик",
+        "url": "https://vc.ru/services/3320830-mintsifry-ogranichit-mezhdunarodnyy-trafik?from=rss"
       },
       {
-        "title": "Власти Китая начали цензурировать микродрамы с «вульгарными» сюжетами — про романы с миллиардерами, тайных наследников и топ-менеджеров",
-        "url": "https://vc.ru/social/3318067-cenzura-mikrodram-v-kitaye-borba-s-vulgarnymi-syuzhetami?from=rss"
+        "title": "ФАС предупредила, что с 1 января 2027 года начнёт штрафовать за рекламу в Telegram и YouTube",
+        "url": "https://vc.ru/legal/3319984-fas-zapret-reklamy-v-telegram-i-youtube?from=rss"
       },
       {
-        "title": "OpenAI подтвердила перенос на 2027 год презентации своего потребительского устройства, которое разрабатывает вместе с бывшим главным дизайнером Apple Джони Айвом",
-        "url": "https://vc.ru/tech/3316461-openai-perenes-prezentatsiyu-ii-ustroystva-s-dzhoni-aivom?from=rss"
+        "title": "«Альфа-банк» выпустил новое приложение для iOS под названием «Life Compass: цели и баланс»",
+        "url": "https://vc.ru/money/3321356-alfa-bank-prilozhenie-life-compass-ios?from=rss"
       },
       {
-        "title": "«Яндекс» начал тестировать с рекламодателями ИИ-агента для консультаций клиентов — бизнес может бесплатно подключить его к своему сайту через «Директ»",
-        "url": "https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss"
+        "title": "Мессенджер Max выпустил новое приложение для iPhone",
+        "url": "https://vc.ru/services/3319802-messendzher-max-novoe-prilozhenie-dlya-iphone?from=rss"
       },
       {
-        "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
-        "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss"
+        "title": "Четырёхчасовая съёмка ради одной секунды видео и «процессуальное порно» в придачу: рукотворная реклама в эпоху нейросетей",
+        "url": "https://vc.ru/marketing/3313690-reklama-ruchnoj-rabotyi-v-epohu-ii?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "От медицины до финансов: сравниваем качество поиска",
-        "url": "https://habr.com/ru/articles/1119650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119650"
+        "title": "Своя ОС миф или реальность",
+        "url": "https://habr.com/ru/articles/1120134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120134"
       },
       {
-        "title": "Открытый проект OpenMouse (позволяет настраивать детально все параметры компьютерных мышек) стал доступен для Linux",
-        "url": "https://habr.com/ru/articles/1119484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119484"
+        "title": "Обход белых списков через Яндекс станцию",
+        "url": "https://habr.com/ru/articles/1119602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119602"
       },
       {
-        "title": "84 тысячи разрывов в записи звонка. Откуда они взялись?",
-        "url": "https://habr.com/ru/articles/1115652/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115652"
+        "title": "Побыл техножрецом: собрал с Астрой терминал из Warhammer 40k, не заглядывая в код",
+        "url": "https://habr.com/ru/articles/1120114/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120114"
       },
       {
-        "title": "Unitree представила библиотеку навыков для роботов",
-        "url": "https://habr.com/ru/articles/1119648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119648"
+        "title": "Как нефтесервисный холдинг взял под контроль тысячу ИТ-активов с помощью Solar LightHouse",
+        "url": "https://habr.com/ru/companies/solarsecurity/articles/1120110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120110"
       },
       {
-        "title": "Представлен выпуск браузерного движка Servo 0.9.0, написанного на Rust",
-        "url": "https://habr.com/ru/articles/1119506/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119506"
+        "title": "Самое неоднозначное «Спасибо»",
+        "url": "https://habr.com/ru/articles/1120104/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120104"
       }
     ],
     "tproger": [
       {
-        "title": "Три из четырёх адресов PyPI не отвечают у большинства проб в России",
-        "url": "https://tproger.ru/news/tri-iz-chetyryoh-adresov-pypi-ne-otvechayut-u-bolwinstva-prob-v-ros"
+        "title": "DeepSeek выпустила Flash 1214 и переключила на неё API deepseek-flash",
+        "url": "https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek"
       },
       {
-        "title": "Модель на 1,1 трлн параметров запустили на ноутбуке с 16 ГБ памяти",
-        "url": "https://tproger.ru/news/model-na-1-1-trln-parametrov-zapustili-na-noutbuke-s-16-gb-pamya"
+        "title": "GitHub package firewall начал проверять Python-пакеты до установки",
+        "url": "https://tproger.ru/news/github-package-firewall-nachal-proveryat-python-pakety-do-ustanov"
       },
       {
-        "title": "Fabric нашла признаки скрытого ИИ в 48% технических интервью на своей платформе",
-        "url": "https://tproger.ru/news/fabric-nawla-priznaki-skrytogo-ii-v-48-tehnicheskih-intervyu-na"
+        "title": "Google разрабатывает apksim для запуска Android-приложений без эмулятора",
+        "url": "https://tproger.ru/news/google-razrabatyvaet-apksim-dlya-zapuska-android-prilozhenij-bez-e"
       },
       {
-        "title": "Safe C++ ищет ошибки памяти при компиляции и не меняет сборку проекта",
-        "url": "https://tproger.ru/news/safe-c-ishhet-owibki-pamyati-pri-kompilyacii-i-ne-menyaet-sborku-pr"
+        "title": "Python 3.15 получил стабильный ABI для расширений без GIL",
+        "url": "https://tproger.ru/news/python-3-15-poluchil-stabilnyj-abi-dlya-raswirenij-bez-gil"
       },
       {
-        "title": "Home Assistant 2026.12.2 закрывает критические уязвимости библиотеки orjson",
-        "url": "https://tproger.ru/news/home-assistant-2026-12-2-zakryvaet-kriticheskie-uyazvimosti-biblio"
+        "title": "Собеседование на английском в IT: как пройти HR, техническую часть и system design",
+        "url": "https://tproger.ru/articles/sobesedovanie-na-anglijskom-v-it-kak-projti-hr-tehnicheskuyu-chas"
       }
     ]
   },
-  "summary": "Сводка digest-20261214-0310: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261215-0024: Самара -10.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
