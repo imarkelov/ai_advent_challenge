@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261216-1639",
-  "generated_at": "2026-12-16T16:39:20Z",
+  "id": "digest-20261216-2343",
+  "generated_at": "2026-12-16T23:43:58Z",
   "weather": {
     "city": "Самара",
     "temp_c": -9.4,
-    "feels_like_c": -14.2,
+    "feels_like_c": -13.6,
     "description": "Небольшой снег",
-    "wind_ms": 9.7
+    "wind_ms": 6.2
   },
   "news": {
     "vc.ru": [
@@ -23,37 +23,41 @@
         "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
       },
       {
-        "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
-        "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
+        "title": "Instagram* и Facebook* начнут показывать подросткам в США уведомления о необходимости перерыва каждые 15 минут и ограничат время использования двумя часами в день по умолчанию",
+        "url": "https://vc.ru/social/3327471-instagram-i-facebook-ogranicheniya-dlya-podrostkov?from=rss"
       },
       {
-        "title": "Тестировщики: Gemini сделала очки Google «умнее» Ray-Ban Meta*, но устройство остаётся скорее аксессуаром для энтузиастов",
-        "url": "https://vc.ru/tech/3314078-umnye-ochki-google-gemini-protiv-meta?from=rss"
+        "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
+        "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Как мы научили векторный поиск понимать WHERE",
-        "url": "https://habr.com/ru/companies/postgrespro/articles/1119764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119764"
+        "title": "CVE-2026-145930 (Dirty Wrap)",
+        "url": "https://habr.com/ru/articles/1121022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121022"
       },
       {
-        "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
-        "url": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120908"
+        "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
+        "url": "https://habr.com/ru/articles/1121014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121014"
       },
       {
-        "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
-        "url": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120896"
+        "title": "Как найти компромисс при настройке сетки в DCA-стратегии",
+        "url": "https://habr.com/ru/articles/1121012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121012"
       },
       {
-        "title": "Как проверить, подтверждает ли источник утверждение из ответа ИИ",
-        "url": "https://habr.com/ru/articles/1120864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120864"
+        "title": "Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA",
+        "url": "https://habr.com/ru/articles/1121010/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121010"
       },
       {
-        "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
-        "url": "https://habr.com/ru/articles/1119322/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119322"
+        "title": "Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера",
+        "url": "https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121008"
       }
     ],
     "tproger": [
+      {
+        "title": "Google выпустила бесплатный Gemini agent, который сам пишет первым",
+        "url": "https://tproger.ru/news/google-vypustila-gemini-agent-vhod-bez-parolya-no-s-podtverzhden"
+      },
       {
         "title": "Не размер имеет значение, а битность: сравнил 4 локальные LLM на ноутбуке с 32 ГБ RAM в задачах на Rust",
         "url": "https://tproger.ru/articles/ne-razmer-imeet-znachenie-a-bitnost-sravnil-4-lokalnye-llm-na"
@@ -69,12 +73,8 @@
       {
         "title": "Свежие обновления Windows 11 грузят CPU на машинах без TPM",
         "url": "https://tproger.ru/news/svezhie-obnovleniya-windows-11-gruzyat-cpu-na-mawinah-bez-tpm"
-      },
-      {
-        "title": "NEC открыла центр управления 200 ИИ-сотрудниками с правом остановки",
-        "url": "https://tproger.ru/news/nec-otkryla-centr-upravleniya-200-ii-sotrudnikami-s-pravom-ostano"
       }
     ]
   },
-  "summary": "Сводка digest-20261216-1639: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261216-2343: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

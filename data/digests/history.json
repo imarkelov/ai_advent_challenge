@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261103-1333",
-    "generated_at": "2026-11-03T13:33:53Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 6.4,
-      "feels_like_c": 4.4,
-      "description": "Небольшой дождь",
-      "wind_ms": 1.9
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Мощные электросамокаты и электровелосипеды приравняют к мопедам, а «курьерам запретят выезжать на тротуары»: Минтранс разработал проект изменений в ПДД",
-          "url": "https://vc.ru/transport/3232529-izmeneniya-v-pdd-dlya-elektrosamokatov-i-elektrovelosipedov?from=rss"
-        },
-        {
-          "title": "«Яндекс» в партнёрстве с Bork выпустил «Станцию Bork» за 78 тысяч рублей",
-          "url": "https://vc.ru/tech/3232754-yandeks-i-bork-stantsiya-bork?from=rss"
-        },
-        {
-          "title": "«Это займёт существенное время»: российский хостинг-провайдер Beget рассказал о промежуточных итогах восстановления работы после кибератаки",
-          "url": "https://vc.ru/services/3233359-beget-o-vosstanovlenii-posle-kiberataki?from=rss"
-        },
-        {
-          "title": "Путин разрешил временно использовать мощности зарубежных дата-центров и обязал владельцев российских ЦОДов резервировать 10% мощностей",
-          "url": "https://vc.ru/services/3231508-putin-razreshil-ispolzovanie-zarubezhnyh-data-tsentrov?from=rss"
-        },
-        {
-          "title": "Владельцы автомобилей Li Auto в России столкнулись с новой волной краж мастер-аккаунтов, некоторые кроссоверы не запускаются",
-          "url": "https://vc.ru/transport/3231665-krazha-master-akkauntov-li-auto-v-rossii?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "На «Госуслугах» появилась возможность сменить оператора связи с сохранением номера",
-          "url": "https://habr.com/ru/news/1103224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103224"
-        },
-        {
-          "title": "Экстремальная жара в 40 °C теперь может прийти и в страны Северной Европы",
-          "url": "https://habr.com/ru/news/1103214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103214"
-        },
-        {
-          "title": "Sony выпустила обновление для PS5 перед релизом GTA VI",
-          "url": "https://habr.com/ru/news/1103210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103210"
-        },
-        {
-          "title": "Создаем DMS на Java: RAG для корпоративных документов",
-          "url": "https://habr.com/ru/companies/haulmont/news/1103194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103194"
-        },
-        {
-          "title": "Beget: была кибератака с доступом к управляющему контуру всей архитектуры и последующим запуском обнуляющих скриптов",
-          "url": "https://habr.com/ru/news/1103190/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103190"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Собрал ПК, разобрался в BMW, выучил основы Python — всё с помощью ИИ",
-          "url": "https://tproger.ru/articles/osobogo-momenta-ne-bylo"
-        },
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        },
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        },
-        {
-          "title": "Пользовательские образы: что меняется, когда команда перестает настраивать окружение с нуля",
-          "url": "https://tproger.ru/articles/polzovatelskie-obrazy-chto-menyaetsya-kogda-komanda-perestaet-n"
-        },
-        {
-          "title": "Как управлять Claude Code и Codex с телефона: разбираем T3 Code",
-          "url": "https://tproger.ru/articles/kak-upravlyat-claude-code-i-codex-s-telefona-razbiraem-t3-code"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261103-1333: Самара 6.4°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261103-2251",
     "generated_at": "2026-11-03T22:51:13Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261216-1639: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261216-2343",
+    "generated_at": "2026-12-16T23:43:58Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.4,
+      "feels_like_c": -13.6,
+      "description": "Небольшой снег",
+      "wind_ms": 6.2
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Авито» начал тестировать бесплатный конструктор сайтов для профессиональных продавцов",
+          "url": "https://vc.ru/services/3326775-avito-testiruet-besplatnyj-konstruktor-sajtov?from=rss"
+        },
+        {
+          "title": "Глава Nvidia Дженсен Хуанг признался в новых любовных связях ещё как минимум с двумя иностранками — NYT",
+          "url": "https://vc.ru/hr/3325627-dzhensen-khuang-novye-svyazi-s-inostrankami?from=rss"
+        },
+        {
+          "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
+          "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
+        },
+        {
+          "title": "Instagram* и Facebook* начнут показывать подросткам в США уведомления о необходимости перерыва каждые 15 минут и ограничат время использования двумя часами в день по умолчанию",
+          "url": "https://vc.ru/social/3327471-instagram-i-facebook-ogranicheniya-dlya-podrostkov?from=rss"
+        },
+        {
+          "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
+          "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "CVE-2026-145930 (Dirty Wrap)",
+          "url": "https://habr.com/ru/articles/1121022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121022"
+        },
+        {
+          "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
+          "url": "https://habr.com/ru/articles/1121014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121014"
+        },
+        {
+          "title": "Как найти компромисс при настройке сетки в DCA-стратегии",
+          "url": "https://habr.com/ru/articles/1121012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121012"
+        },
+        {
+          "title": "Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA",
+          "url": "https://habr.com/ru/articles/1121010/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121010"
+        },
+        {
+          "title": "Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера",
+          "url": "https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121008"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Google выпустила бесплатный Gemini agent, который сам пишет первым",
+          "url": "https://tproger.ru/news/google-vypustila-gemini-agent-vhod-bez-parolya-no-s-podtverzhden"
+        },
+        {
+          "title": "Не размер имеет значение, а битность: сравнил 4 локальные LLM на ноутбуке с 32 ГБ RAM в задачах на Rust",
+          "url": "https://tproger.ru/articles/ne-razmer-imeet-znachenie-a-bitnost-sravnil-4-lokalnye-llm-na"
+        },
+        {
+          "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
+          "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s"
+        },
+        {
+          "title": "В 389 Directory Server нашли уязвимость с CVSS 9,8: утечка шла через VLV",
+          "url": "https://tproger.ru/news/v-389-directory-server-nawli-uyazvimost-s-cvss-9-8-utechka-wla-ch"
+        },
+        {
+          "title": "Свежие обновления Windows 11 грузят CPU на машинах без TPM",
+          "url": "https://tproger.ru/news/svezhie-obnovleniya-windows-11-gruzyat-cpu-na-mawinah-bez-tpm"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261216-2343: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
