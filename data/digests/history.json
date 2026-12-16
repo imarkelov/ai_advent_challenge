@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261103-0027",
-    "generated_at": "2026-11-03T00:27:47Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -0.8,
-      "feels_like_c": -3.5,
-      "description": "Туман",
-      "wind_ms": 2.9
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Путин разрешил временно использовать мощности зарубежных дата-центров и обязал владельцев российских ЦОДов резервировать 10% мощностей",
-          "url": "https://vc.ru/services/3231508-putin-razreshil-ispolzovanie-zarubezhnyh-data-tsentrov?from=rss"
-        },
-        {
-          "title": "Владельцы автомобилей Li Auto в России столкнулись с новой волной краж мастер-аккаунтов, некоторые кроссоверы не запускаются",
-          "url": "https://vc.ru/transport/3231665-krazha-master-akkauntov-li-auto-v-rossii?from=rss"
-        },
-        {
-          "title": "Canva выпустила приложение Affinity для iPad — основные функции редактирования фотографий и создания графики доступны бесплатно",
-          "url": "https://vc.ru/design/3231396-canva-affinity-dlya-ipad-besplatnye-funktsii?from=rss"
-        },
-        {
-          "title": "«Open source — это эксплуатация»: программист, стоящий за распространением PHP-исправлений, — о своём вкладе и проблемах открытого кода",
-          "url": "https://vc.ru/dev/3225970-otkrytyy-kod-i-ego-problemy?from=rss"
-        },
-        {
-          "title": "Сбой у российского хостинг-провайдера Beget — он признал «проблемы с инфраструктурой», которые инженеры вручную исправляют в дата-центрах",
-          "url": "https://vc.ru/services/3230287-sboy-u-hosting-provaidiera-beget?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Временно разрешено использовать зарубежные ЦОД (но есть нюанс)",
-          "url": "https://habr.com/ru/news/1102910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102910"
-        },
-        {
-          "title": "AI Backend Meetup 11 ноября онлайн",
-          "url": "https://habr.com/ru/companies/docdoc/news/1102830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102830"
-        },
-        {
-          "title": "В европейских продуктовых магазинах из‑за кибератаки резко поднялась температура в морозильных камерах",
-          "url": "https://habr.com/ru/news/1102824/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102824"
-        },
-        {
-          "title": "Фотосток Getty Images подал заявление о банкротстве",
-          "url": "https://habr.com/ru/news/1102808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102808"
-        },
-        {
-          "title": "Пользователь показал, что ИИ-учитель может сорваться и накричать на ученика",
-          "url": "https://habr.com/ru/news/1102718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102718"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        },
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        },
-        {
-          "title": "Пользовательские образы: что меняется, когда команда перестает настраивать окружение с нуля",
-          "url": "https://tproger.ru/articles/polzovatelskie-obrazy-chto-menyaetsya-kogda-komanda-perestaet-n"
-        },
-        {
-          "title": "Как управлять Claude Code и Codex с телефона: разбираем T3 Code",
-          "url": "https://tproger.ru/articles/kak-upravlyat-claude-code-i-codex-s-telefona-razbiraem-t3-code"
-        },
-        {
-          "title": "Андрей Карпатый собрал 6454 видео, которые 20 лет советуют на Hacker News",
-          "url": "https://tproger.ru/news/karpati-sobral-6454-video-kotorye-20-let-sovetuyut-na-hacker-new"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261103-0027: Самара -0.8°C, Туман; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261103-1333",
     "generated_at": "2026-11-03T13:33:53Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261216-0151: Самара -9.2°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261216-1639",
+    "generated_at": "2026-12-16T16:39:20Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.4,
+      "feels_like_c": -14.2,
+      "description": "Небольшой снег",
+      "wind_ms": 9.7
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Авито» начал тестировать бесплатный конструктор сайтов для профессиональных продавцов",
+          "url": "https://vc.ru/services/3326775-avito-testiruet-besplatnyj-konstruktor-sajtov?from=rss"
+        },
+        {
+          "title": "Глава Nvidia Дженсен Хуанг признался в новых любовных связях ещё как минимум с двумя иностранками — NYT",
+          "url": "https://vc.ru/hr/3325627-dzhensen-khuang-novye-svyazi-s-inostrankami?from=rss"
+        },
+        {
+          "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
+          "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
+        },
+        {
+          "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
+          "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
+        },
+        {
+          "title": "Тестировщики: Gemini сделала очки Google «умнее» Ray-Ban Meta*, но устройство остаётся скорее аксессуаром для энтузиастов",
+          "url": "https://vc.ru/tech/3314078-umnye-ochki-google-gemini-protiv-meta?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Как мы научили векторный поиск понимать WHERE",
+          "url": "https://habr.com/ru/companies/postgrespro/articles/1119764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119764"
+        },
+        {
+          "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
+          "url": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120908"
+        },
+        {
+          "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
+          "url": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120896"
+        },
+        {
+          "title": "Как проверить, подтверждает ли источник утверждение из ответа ИИ",
+          "url": "https://habr.com/ru/articles/1120864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120864"
+        },
+        {
+          "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
+          "url": "https://habr.com/ru/articles/1119322/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119322"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Не размер имеет значение, а битность: сравнил 4 локальные LLM на ноутбуке с 32 ГБ RAM в задачах на Rust",
+          "url": "https://tproger.ru/articles/ne-razmer-imeet-znachenie-a-bitnost-sravnil-4-lokalnye-llm-na"
+        },
+        {
+          "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
+          "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s"
+        },
+        {
+          "title": "В 389 Directory Server нашли уязвимость с CVSS 9,8: утечка шла через VLV",
+          "url": "https://tproger.ru/news/v-389-directory-server-nawli-uyazvimost-s-cvss-9-8-utechka-wla-ch"
+        },
+        {
+          "title": "Свежие обновления Windows 11 грузят CPU на машинах без TPM",
+          "url": "https://tproger.ru/news/svezhie-obnovleniya-windows-11-gruzyat-cpu-na-mawinah-bez-tpm"
+        },
+        {
+          "title": "NEC открыла центр управления 200 ИИ-сотрудниками с правом остановки",
+          "url": "https://tproger.ru/news/nec-otkryla-centr-upravleniya-200-ii-sotrudnikami-s-pravom-ostano"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261216-1639: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

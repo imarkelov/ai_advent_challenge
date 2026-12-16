@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261216-0151",
-  "generated_at": "2026-12-16T01:51:55Z",
+  "id": "digest-20261216-1639",
+  "generated_at": "2026-12-16T16:39:20Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.2,
-    "feels_like_c": -14.3,
+    "temp_c": -9.4,
+    "feels_like_c": -14.2,
     "description": "Небольшой снег",
-    "wind_ms": 12.0
+    "wind_ms": 9.7
   },
   "news": {
     "vc.ru": [
       {
-        "title": "В России открыли движение по обновлённому участку трассы М-12 «Восток» от Екатеринбурга до Тюмени",
-        "url": "https://vc.ru/transport/3324488-otkrytie-obnovlennogo-uchastka-trassy-m-12-ot-ekaterinburga-do-tyumeni?from=rss"
+        "title": "«Авито» начал тестировать бесплатный конструктор сайтов для профессиональных продавцов",
+        "url": "https://vc.ru/services/3326775-avito-testiruet-besplatnyj-konstruktor-sajtov?from=rss"
       },
       {
-        "title": "Российская «Айдол», чей человекоподобный робот упал на презентации в 2025 году, представила «Айдол 2.0 OEM»",
-        "url": "https://vc.ru/tech/3324652-aidol-2-0-oem-platforma-dlya-robotov?from=rss"
+        "title": "Глава Nvidia Дженсен Хуанг признался в новых любовных связях ещё как минимум с двумя иностранками — NYT",
+        "url": "https://vc.ru/hr/3325627-dzhensen-khuang-novye-svyazi-s-inostrankami?from=rss"
       },
       {
-        "title": "ЕЦБ представил первый с 2002 года масштабный редизайн банкнот евро",
-        "url": "https://vc.ru/money/3323057-ecb-reddizajn-banknot-evro-s-simvolikoj-prirody?from=rss"
+        "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
+        "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
       },
       {
-        "title": "Уоррен Баффетт завещал «примерно двум десяткам» сотрудников штаб-квартиры Berkshire Hathaway по $100 тысяч",
-        "url": "https://vc.ru/money/3323221-uorren-baffett-zaveshal-sotrudnikam-berkshire-hathaway?from=rss"
+        "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
+        "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
       },
       {
-        "title": "День 1756: Минфин внёс в Госдуму поправки об освобождении сделок с USDT от НДС",
-        "url": "https://vc.ru/money/3322447-minfin-osvobozhdenie-sdelok-s-usdt-ot-nds?from=rss"
+        "title": "Тестировщики: Gemini сделала очки Google «умнее» Ray-Ban Meta*, но устройство остаётся скорее аксессуаром для энтузиастов",
+        "url": "https://vc.ru/tech/3314078-umnye-ochki-google-gemini-protiv-meta?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "All Together: управляемый контур для агентской разработки за 16 недель",
-        "url": "https://habr.com/ru/articles/1120612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120612"
+        "title": "Как мы научили векторный поиск понимать WHERE",
+        "url": "https://habr.com/ru/companies/postgrespro/articles/1119764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119764"
       },
       {
-        "title": "Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов",
-        "url": "https://habr.com/ru/articles/1120604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120604"
+        "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
+        "url": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120908"
       },
       {
-        "title": "Коробка переключения передач",
-        "url": "https://habr.com/ru/articles/1119604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119604"
+        "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
+        "url": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120896"
       },
       {
-        "title": "[Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9",
-        "url": "https://habr.com/ru/companies/otus/articles/1116058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116058"
+        "title": "Как проверить, подтверждает ли источник утверждение из ответа ИИ",
+        "url": "https://habr.com/ru/articles/1120864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120864"
       },
       {
-        "title": "Salaat Time Engine для Salaat Time 3.0 на C и ITL",
-        "url": "https://habr.com/ru/articles/1120592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120592"
+        "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
+        "url": "https://habr.com/ru/articles/1119322/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119322"
       }
     ],
     "tproger": [
       {
-        "title": "Почему порядок циклов меняет скорость программы: кэш процессора на примерах",
-        "url": "https://tproger.ru/articles/pochemu-poryadok-ciklov-menyaet-skorost-programmy-kew-processora"
+        "title": "Не размер имеет значение, а битность: сравнил 4 локальные LLM на ноутбуке с 32 ГБ RAM в задачах на Rust",
+        "url": "https://tproger.ru/articles/ne-razmer-imeet-znachenie-a-bitnost-sravnil-4-lokalnye-llm-na"
       },
       {
-        "title": "Пишем базу данных на Python, которая переживёт остановку процесса",
-        "url": "https://tproger.ru/articles/piwem-bazu-dannyh-na-python-kotoraya-perezhivyot-ostanovku-process"
+        "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
+        "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s"
       },
       {
-        "title": "Как устроен контейнер Docker: собираем свой вручную в Linux",
-        "url": "https://tproger.ru/articles/kak-ustroen-kontejner-docker-sobiraem-svoj-vruchnuyu-v-linux"
+        "title": "В 389 Directory Server нашли уязвимость с CVSS 9,8: утечка шла через VLV",
+        "url": "https://tproger.ru/news/v-389-directory-server-nawli-uyazvimost-s-cvss-9-8-utechka-wla-ch"
       },
       {
-        "title": "Как Git хранит код: делаем коммит вручную без git add и git commit",
-        "url": "https://tproger.ru/articles/kak-git-hranit-kod-delaem-kommit-vruchnuyu-bez-git-add-i-git-comm"
+        "title": "Свежие обновления Windows 11 грузят CPU на машинах без TPM",
+        "url": "https://tproger.ru/news/svezhie-obnovleniya-windows-11-gruzyat-cpu-na-mawinah-bez-tpm"
       },
       {
-        "title": "Как собрать бота для расшифровки длинных записей в MAX на Python",
-        "url": "https://tproger.ru/articles/kak-sobrat-bota-dlya-raswifrovki-dlinnyh-zapisej-v-max-na-python"
+        "title": "NEC открыла центр управления 200 ИИ-сотрудниками с правом остановки",
+        "url": "https://tproger.ru/news/nec-otkryla-centr-upravleniya-200-ii-sotrudnikami-s-pravom-ostano"
       }
     ]
   },
-  "summary": "Сводка digest-20261216-0151: Самара -9.2°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261216-1639: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
