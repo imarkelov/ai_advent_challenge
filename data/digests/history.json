@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261102-1440",
-    "generated_at": "2026-11-02T14:40:54Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 4.2,
-      "feels_like_c": 1.6,
-      "description": "Ясно",
-      "wind_ms": 4.7
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Сбой у российского хостинг-провайдера Beget — он признал «проблемы с инфраструктурой», которые инженеры вручную исправляют в дата-центрах",
-          "url": "https://vc.ru/services/3230287-sboy-u-hosting-provaidiera-beget?from=rss"
-        },
-        {
-          "title": "«Open source — это эксплуатация»: программист, стоящий за распространением PHP-исправлений, — о своём вкладе и проблемах открытого кода",
-          "url": "https://vc.ru/dev/3225970-otkrytyy-kod-i-ego-problemy?from=rss"
-        },
-        {
-          "title": "Российский хостинг-провайдер Beget рассказал о кибератаке на инфраструктуру — работу сервисов продолжают восстанавливать",
-          "url": "https://vc.ru/services/3231240-kiberataki-na-hosting-beget-vosstanovlenie-servisov-prodolzhaetsya?from=rss"
-        },
-        {
-          "title": "Пользователи «Яндекс Пэй» пожаловались на проблемы с переводами и отображением баланса",
-          "url": "https://vc.ru/money/3231027-problemy-s-yandeks-pej?from=rss"
-        },
-        {
-          "title": "«Авито» начал тестировать личные переписки — для них нужно завести внутри чатов отдельный профиль без объявлений",
-          "url": "https://vc.ru/services/3230230-avito-testiruet-lichnye-chaty?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Фотосток Getty Images подал заявление о банкротстве",
-          "url": "https://habr.com/ru/news/1102808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102808"
-        },
-        {
-          "title": "Пользователь показал, что ИИ-учитель может сорваться и накричать на ученика",
-          "url": "https://habr.com/ru/news/1102718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102718"
-        },
-        {
-          "title": "ТОП-5 ИБ‑событий недели по версии Jet CSIRT",
-          "url": "https://habr.com/ru/companies/jetinfosystems/news/1102786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102786"
-        },
-        {
-          "title": "OpenAI может переименовать свои дата‑центры в «кампусы для ИИ‑вычислений»",
-          "url": "https://habr.com/ru/news/1102780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102780"
-        },
-        {
-          "title": "Сбой в работе хостинг-провайдера Beget назвали кибератакой и обстоятельством непреодолимой силы (форс-мажором)",
-          "url": "https://habr.com/ru/news/1102774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1102774"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        },
-        {
-          "title": "Пользовательские образы: что меняется, когда команда перестает настраивать окружение с нуля",
-          "url": "https://tproger.ru/articles/polzovatelskie-obrazy-chto-menyaetsya-kogda-komanda-perestaet-n"
-        },
-        {
-          "title": "Как управлять Claude Code и Codex с телефона: разбираем T3 Code",
-          "url": "https://tproger.ru/articles/kak-upravlyat-claude-code-i-codex-s-telefona-razbiraem-t3-code"
-        },
-        {
-          "title": "Андрей Карпатый собрал 6454 видео, которые 20 лет советуют на Hacker News",
-          "url": "https://tproger.ru/news/karpati-sobral-6454-video-kotorye-20-let-sovetuyut-na-hacker-new"
-        },
-        {
-          "title": "Ошибка в ядре Linux позволяет захватить сервер по сети без пароля",
-          "url": "https://tproger.ru/news/owibka-v-yadre-linux-pozvolyaet-zahvatit-server-po-seti-bez-parol"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261102-1440: Самара 4.2°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261103-0027",
     "generated_at": "2026-11-03T00:27:47Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261215-0024: Самара -10.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261216-0151",
+    "generated_at": "2026-12-16T01:51:55Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.2,
+      "feels_like_c": -14.3,
+      "description": "Небольшой снег",
+      "wind_ms": 12.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В России открыли движение по обновлённому участку трассы М-12 «Восток» от Екатеринбурга до Тюмени",
+          "url": "https://vc.ru/transport/3324488-otkrytie-obnovlennogo-uchastka-trassy-m-12-ot-ekaterinburga-do-tyumeni?from=rss"
+        },
+        {
+          "title": "Российская «Айдол», чей человекоподобный робот упал на презентации в 2025 году, представила «Айдол 2.0 OEM»",
+          "url": "https://vc.ru/tech/3324652-aidol-2-0-oem-platforma-dlya-robotov?from=rss"
+        },
+        {
+          "title": "ЕЦБ представил первый с 2002 года масштабный редизайн банкнот евро",
+          "url": "https://vc.ru/money/3323057-ecb-reddizajn-banknot-evro-s-simvolikoj-prirody?from=rss"
+        },
+        {
+          "title": "Уоррен Баффетт завещал «примерно двум десяткам» сотрудников штаб-квартиры Berkshire Hathaway по $100 тысяч",
+          "url": "https://vc.ru/money/3323221-uorren-baffett-zaveshal-sotrudnikam-berkshire-hathaway?from=rss"
+        },
+        {
+          "title": "День 1756: Минфин внёс в Госдуму поправки об освобождении сделок с USDT от НДС",
+          "url": "https://vc.ru/money/3322447-minfin-osvobozhdenie-sdelok-s-usdt-ot-nds?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "All Together: управляемый контур для агентской разработки за 16 недель",
+          "url": "https://habr.com/ru/articles/1120612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120612"
+        },
+        {
+          "title": "Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов",
+          "url": "https://habr.com/ru/articles/1120604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120604"
+        },
+        {
+          "title": "Коробка переключения передач",
+          "url": "https://habr.com/ru/articles/1119604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119604"
+        },
+        {
+          "title": "[Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9",
+          "url": "https://habr.com/ru/companies/otus/articles/1116058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116058"
+        },
+        {
+          "title": "Salaat Time Engine для Salaat Time 3.0 на C и ITL",
+          "url": "https://habr.com/ru/articles/1120592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120592"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Почему порядок циклов меняет скорость программы: кэш процессора на примерах",
+          "url": "https://tproger.ru/articles/pochemu-poryadok-ciklov-menyaet-skorost-programmy-kew-processora"
+        },
+        {
+          "title": "Пишем базу данных на Python, которая переживёт остановку процесса",
+          "url": "https://tproger.ru/articles/piwem-bazu-dannyh-na-python-kotoraya-perezhivyot-ostanovku-process"
+        },
+        {
+          "title": "Как устроен контейнер Docker: собираем свой вручную в Linux",
+          "url": "https://tproger.ru/articles/kak-ustroen-kontejner-docker-sobiraem-svoj-vruchnuyu-v-linux"
+        },
+        {
+          "title": "Как Git хранит код: делаем коммит вручную без git add и git commit",
+          "url": "https://tproger.ru/articles/kak-git-hranit-kod-delaem-kommit-vruchnuyu-bez-git-add-i-git-comm"
+        },
+        {
+          "title": "Как собрать бота для расшифровки длинных записей в MAX на Python",
+          "url": "https://tproger.ru/articles/kak-sobrat-bota-dlya-raswifrovki-dlinnyh-zapisej-v-max-na-python"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261216-0151: Самара -9.2°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

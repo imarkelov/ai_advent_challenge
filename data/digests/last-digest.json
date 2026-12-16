@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261215-0024",
-  "generated_at": "2026-12-15T00:24:26Z",
+  "id": "digest-20261216-0151",
+  "generated_at": "2026-12-16T01:51:55Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -10.4,
-    "feels_like_c": -15.4,
+    "temp_c": -9.2,
+    "feels_like_c": -14.3,
     "description": "Небольшой снег",
-    "wind_ms": 10.7
+    "wind_ms": 12.0
   },
   "news": {
     "vc.ru": [
       {
-        "title": "«Цель — не допустить, чтобы из-за небольшой группы пользователей стоимость услуг поднялась для всех абонентов»: в Минцифры объяснили планы ограничить зарубежный интернет-трафик",
-        "url": "https://vc.ru/services/3320830-mintsifry-ogranichit-mezhdunarodnyy-trafik?from=rss"
+        "title": "В России открыли движение по обновлённому участку трассы М-12 «Восток» от Екатеринбурга до Тюмени",
+        "url": "https://vc.ru/transport/3324488-otkrytie-obnovlennogo-uchastka-trassy-m-12-ot-ekaterinburga-do-tyumeni?from=rss"
       },
       {
-        "title": "ФАС предупредила, что с 1 января 2027 года начнёт штрафовать за рекламу в Telegram и YouTube",
-        "url": "https://vc.ru/legal/3319984-fas-zapret-reklamy-v-telegram-i-youtube?from=rss"
+        "title": "Российская «Айдол», чей человекоподобный робот упал на презентации в 2025 году, представила «Айдол 2.0 OEM»",
+        "url": "https://vc.ru/tech/3324652-aidol-2-0-oem-platforma-dlya-robotov?from=rss"
       },
       {
-        "title": "«Альфа-банк» выпустил новое приложение для iOS под названием «Life Compass: цели и баланс»",
-        "url": "https://vc.ru/money/3321356-alfa-bank-prilozhenie-life-compass-ios?from=rss"
+        "title": "ЕЦБ представил первый с 2002 года масштабный редизайн банкнот евро",
+        "url": "https://vc.ru/money/3323057-ecb-reddizajn-banknot-evro-s-simvolikoj-prirody?from=rss"
       },
       {
-        "title": "Мессенджер Max выпустил новое приложение для iPhone",
-        "url": "https://vc.ru/services/3319802-messendzher-max-novoe-prilozhenie-dlya-iphone?from=rss"
+        "title": "Уоррен Баффетт завещал «примерно двум десяткам» сотрудников штаб-квартиры Berkshire Hathaway по $100 тысяч",
+        "url": "https://vc.ru/money/3323221-uorren-baffett-zaveshal-sotrudnikam-berkshire-hathaway?from=rss"
       },
       {
-        "title": "Четырёхчасовая съёмка ради одной секунды видео и «процессуальное порно» в придачу: рукотворная реклама в эпоху нейросетей",
-        "url": "https://vc.ru/marketing/3313690-reklama-ruchnoj-rabotyi-v-epohu-ii?from=rss"
+        "title": "День 1756: Минфин внёс в Госдуму поправки об освобождении сделок с USDT от НДС",
+        "url": "https://vc.ru/money/3322447-minfin-osvobozhdenie-sdelok-s-usdt-ot-nds?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Своя ОС миф или реальность",
-        "url": "https://habr.com/ru/articles/1120134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120134"
+        "title": "All Together: управляемый контур для агентской разработки за 16 недель",
+        "url": "https://habr.com/ru/articles/1120612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120612"
       },
       {
-        "title": "Обход белых списков через Яндекс станцию",
-        "url": "https://habr.com/ru/articles/1119602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119602"
+        "title": "Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов",
+        "url": "https://habr.com/ru/articles/1120604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120604"
       },
       {
-        "title": "Побыл техножрецом: собрал с Астрой терминал из Warhammer 40k, не заглядывая в код",
-        "url": "https://habr.com/ru/articles/1120114/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120114"
+        "title": "Коробка переключения передач",
+        "url": "https://habr.com/ru/articles/1119604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119604"
       },
       {
-        "title": "Как нефтесервисный холдинг взял под контроль тысячу ИТ-активов с помощью Solar LightHouse",
-        "url": "https://habr.com/ru/companies/solarsecurity/articles/1120110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120110"
+        "title": "[Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9",
+        "url": "https://habr.com/ru/companies/otus/articles/1116058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116058"
       },
       {
-        "title": "Самое неоднозначное «Спасибо»",
-        "url": "https://habr.com/ru/articles/1120104/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120104"
+        "title": "Salaat Time Engine для Salaat Time 3.0 на C и ITL",
+        "url": "https://habr.com/ru/articles/1120592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120592"
       }
     ],
     "tproger": [
       {
-        "title": "DeepSeek выпустила Flash 1214 и переключила на неё API deepseek-flash",
-        "url": "https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek"
+        "title": "Почему порядок циклов меняет скорость программы: кэш процессора на примерах",
+        "url": "https://tproger.ru/articles/pochemu-poryadok-ciklov-menyaet-skorost-programmy-kew-processora"
       },
       {
-        "title": "GitHub package firewall начал проверять Python-пакеты до установки",
-        "url": "https://tproger.ru/news/github-package-firewall-nachal-proveryat-python-pakety-do-ustanov"
+        "title": "Пишем базу данных на Python, которая переживёт остановку процесса",
+        "url": "https://tproger.ru/articles/piwem-bazu-dannyh-na-python-kotoraya-perezhivyot-ostanovku-process"
       },
       {
-        "title": "Google разрабатывает apksim для запуска Android-приложений без эмулятора",
-        "url": "https://tproger.ru/news/google-razrabatyvaet-apksim-dlya-zapuska-android-prilozhenij-bez-e"
+        "title": "Как устроен контейнер Docker: собираем свой вручную в Linux",
+        "url": "https://tproger.ru/articles/kak-ustroen-kontejner-docker-sobiraem-svoj-vruchnuyu-v-linux"
       },
       {
-        "title": "Python 3.15 получил стабильный ABI для расширений без GIL",
-        "url": "https://tproger.ru/news/python-3-15-poluchil-stabilnyj-abi-dlya-raswirenij-bez-gil"
+        "title": "Как Git хранит код: делаем коммит вручную без git add и git commit",
+        "url": "https://tproger.ru/articles/kak-git-hranit-kod-delaem-kommit-vruchnuyu-bez-git-add-i-git-comm"
       },
       {
-        "title": "Собеседование на английском в IT: как пройти HR, техническую часть и system design",
-        "url": "https://tproger.ru/articles/sobesedovanie-na-anglijskom-v-it-kak-projti-hr-tehnicheskuyu-chas"
+        "title": "Как собрать бота для расшифровки длинных записей в MAX на Python",
+        "url": "https://tproger.ru/articles/kak-sobrat-bota-dlya-raswifrovki-dlinnyh-zapisej-v-max-na-python"
       }
     ]
   },
-  "summary": "Сводка digest-20261215-0024: Самара -10.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261216-0151: Самара -9.2°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
