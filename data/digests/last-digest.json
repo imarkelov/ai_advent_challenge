@@ -1,15 +1,27 @@
 {
-  "id": "digest-20261217-1218",
-  "generated_at": "2026-12-17T12:18:40Z",
+  "id": "digest-20261217-2145",
+  "generated_at": "2026-12-17T21:45:00Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.3,
-    "feels_like_c": -13.3,
-    "description": "Переменная облачность",
-    "wind_ms": 4.6
+    "temp_c": -12.9,
+    "feels_like_c": -17.5,
+    "description": "Пасмурно",
+    "wind_ms": 7.4
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Google начала ограничивать поиск без входа в аккаунт до четвёртой страницы",
+        "url": "https://vc.ru/services/3330122-google-ogranichivaet-poisk-bez-vkhoda-v-akkaunt?from=rss"
+      },
+      {
+        "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана, криптобиржа KuСoin и другие",
+        "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss"
+      },
+      {
+        "title": "Госдума освободила сделки с USDT от НДС — из-за «налогового казуса» торги стейблкоином на российских биржах были ограничены",
+        "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss"
+      },
       {
         "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
         "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
@@ -17,64 +29,52 @@
       {
         "title": "Расхождение цен с мировыми площадками и пока не запущенные операции с USDT: как проходят торги криптовалютами в России",
         "url": "https://vc.ru/crypto/3328641-torgi-kriptovalyutami-v-rossii-raskhozhdenie-tsen-i-operatsii-s-usdt?from=rss"
-      },
-      {
-        "title": "«Авито» начал тестировать бесплатный конструктор сайтов для профессиональных продавцов",
-        "url": "https://vc.ru/services/3326775-avito-testiruet-besplatnyj-konstruktor-sajtov?from=rss"
-      },
-      {
-        "title": "Глава Nvidia Дженсен Хуанг признался в новых любовных связях ещё как минимум с двумя иностранками — NYT",
-        "url": "https://vc.ru/hr/3325627-dzhensen-khuang-novye-svyazi-s-inostrankami?from=rss"
-      },
-      {
-        "title": "Instagram* и Facebook* начнут показывать подросткам в США уведомления о необходимости перерыва каждые 15 минут и ограничат время использования двумя часами в день по умолчанию",
-        "url": "https://vc.ru/social/3327471-instagram-i-facebook-ogranicheniya-dlya-podrostkov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Дайджест: новости за ноябрь и декабрь 2026",
-        "url": "https://habr.com/ru/companies/cloud_ru/articles/1121412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121412"
+        "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
+        "url": "https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672"
       },
       {
-        "title": "Нагрузочное тестирование без розовых очков: как проверить систему до того, как это сделают пользователи",
-        "url": "https://habr.com/ru/companies/T1Holding/articles/1120428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120428"
+        "title": "[Перевод] Несколько недель сознания (12): Дэниел Деннет: Сознание — это не чудо. Это фокус",
+        "url": "https://habr.com/ru/articles/1117684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117684"
       },
       {
-        "title": "Что будет, если использовать TypeScript не только для проверки типов, но и для ускорения кода в рантайме?",
-        "url": "https://habr.com/ru/articles/1121434/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121434"
+        "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
+        "url": "https://habr.com/ru/articles/1121660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121660"
       },
       {
-        "title": "Как найти объект в 1С по GUID и проверить ссылки перед удалением",
-        "url": "https://habr.com/ru/companies/infostart/articles/1121432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121432"
+        "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
+        "url": "https://habr.com/ru/articles/1121656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121656"
       },
       {
-        "title": "Рой агентов с памятью 512K на одной RTX 4090",
-        "url": "https://habr.com/ru/articles/1121428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121428"
+        "title": "Тринадцать новых заказов на Бирже заказов Инфостарта",
+        "url": "https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650"
       }
     ],
     "tproger": [
       {
-        "title": "В бенчмарке на 15 языках Qwen4 подмешал чужие слова в половину ответов",
-        "url": "https://tproger.ru/news/v-benchmarke-na-15-yazykah-qwen4-podmewal-chuzhie-slova-v-polovinu-o"
+        "title": "Mistral открыла веса Mistral 5 Flash и Nano: младшая влезает в одну H100",
+        "url": "https://tproger.ru/news/mistral-otkryla-vesa-mistral-5-flash-i-nano-mladwaya-vlezaet-v-o"
       },
       {
-        "title": "AMD исправила драйвер Radeon, который в простое писал на SSD 0,5 МБ/с",
-        "url": "https://tproger.ru/news/amd-ispravila-drajver-radeon-kotoryj-v-prostoe-pisal-na-ssd-0-5"
+        "title": "Как мы за полдня собрали прототип отчёта в BPMSoft с помощью ИИ",
+        "url": "https://tproger.ru/articles/kak-my-za-poldnya-sobrali-prototip-otchyota-v-bpmsoft-s-pomoshhyu-ii"
       },
       {
-        "title": "PHP 8.2 лишится патчей безопасности 31 декабря: проверка 859 сайтов",
-        "url": "https://tproger.ru/news/php-8-2-liwitsya-patchej-bezopasnosti-31-dekabrya-proverka-859-saj"
+        "title": "Как разработчику защитить программу и базу данных: что даёт авторское право, регистрация, патент и коммерческая тайна",
+        "url": "https://tproger.ru/articles/kak-razrabotchiku-zashhitit-programmu-i-bazu-dannyh-chto-dayot-avto"
       },
       {
-        "title": "Claude Mythos сама вернула в файл памяти удалённую человеком запись",
-        "url": "https://tproger.ru/news/claude-mythos-sama-vernula-v-fajl-pamyati-udalyonnuyu-chelovekom-zap"
+        "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
+        "url": "https://tproger.ru/articles/kak-ya-dal-ii-agentu-root-na-tryoh-sotnyah-serverov-i-chto-ego-na-sa"
       },
       {
-        "title": "PgBouncer 1.26.2 закрыл 10 уязвимостей, включая вход по паролю «md5»",
-        "url": "https://tproger.ru/news/pgbouncer-1-26-2-zakryl-10-uyazvimostej-vklyuchaya-vhod-po-parolyu"
+        "title": "wfx-loot: как ключи из GitHub Actions уезжают в Telegram и как проверить свои репозитории за 15 минут",
+        "url": "https://tproger.ru/articles/wfx-loot-kak-klyuchi-iz-github-actions-uezzhayut-v-telegram-i-kak-p"
       }
     ]
   },
-  "summary": "Сводка digest-20261217-1218: Самара -9.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261217-2145: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

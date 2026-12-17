@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261104-1343",
-    "generated_at": "2026-11-04T13:43:24Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 8.2,
-      "feels_like_c": 5.7,
-      "description": "Пасмурно",
-      "wind_ms": 7.6
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Россияне в Сербии столкнулись с заморозкой личных и бизнес-счетов из-за отзыва лицензии Alta Banka",
-          "url": "https://vc.ru/migration/3233612-rossiyane-v-serbii-poteryali-dostup-k-schetam-v-alta-banka?from=rss"
-        },
-        {
-          "title": "Несколько месяцев подготовки и фиктивные собеседования: Binance рассказала детали «многоэтапной» кибератаки на $6,34 млрд",
-          "url": "https://vc.ru/crypto/3233813-kiberataka-na-binance-podrobnosti-vzloma?from=rss"
-        },
-        {
-          "title": "«Это займёт существенное время»: российский хостинг-провайдер Beget рассказал о промежуточных итогах восстановления работы после кибератаки",
-          "url": "https://vc.ru/services/3233359-beget-o-vosstanovlenii-posle-kiberataki?from=rss"
-        },
-        {
-          "title": "День 1715: Superjob назвал Java-программистов самыми высокооплачиваемыми специалистами в Москве по итогам октября",
-          "url": "https://vc.ru/money/3234940-java-programmisty-samye-vysokooplachivaemye-spetsialisty-v-moskve?from=rss"
-        },
-        {
-          "title": "Клиенты аргентинского банка Galicia из России и Беларуси, которым без предупреждения закрыли счета, собираются подать коллективный иск",
-          "url": "https://vc.ru/money/3235046-klienty-banka-galicia-isk?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Дата‑центры в США начали использовать старые авиационные двигатели на фоне растущих задержек с подключением к энергосети",
-          "url": "https://habr.com/ru/news/1103532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103532"
-        },
-        {
-          "title": "Valve увеличила сроки одобрения игр для публикации в Steam до 12 рабочих дней",
-          "url": "https://habr.com/ru/news/1103500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103500"
-        },
-        {
-          "title": "По прогнозам, телескоп Swift от НАСА упадёт на Землю в ближайшие часы",
-          "url": "https://habr.com/ru/news/1103486/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103486"
-        },
-        {
-          "title": "Sega сообщила о хакерской атаке на свои серверы",
-          "url": "https://habr.com/ru/news/1103476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103476"
-        },
-        {
-          "title": "OpenAI представила Pando — бэкенд на основе Git для разработки с ИИ",
-          "url": "https://habr.com/ru/companies/selectel/news/1103348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103348"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenAI ускорила push в монорепо почти в 5 раз, не отказавшись от Git",
-          "url": "https://tproger.ru/news/openai-uskorila-push-v-monorepo-pochti-v-5-raz-ne-otkazavwis-ot"
-        },
-        {
-          "title": "Обзор ITSM-систем 2026-27",
-          "url": "https://tproger.ru/articles/obzor-itsm-sistem-2026-27"
-        },
-        {
-          "title": "Собрал ПК, разобрался в BMW, выучил основы Python — всё с помощью ИИ",
-          "url": "https://tproger.ru/articles/osobogo-momenta-ne-bylo"
-        },
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        },
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261104-1343: Самара 8.2°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261104-2309",
     "generated_at": "2026-11-04T23:09:55Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261217-1218: Самара -9.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261217-2145",
+    "generated_at": "2026-12-17T21:45:00Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.9,
+      "feels_like_c": -17.5,
+      "description": "Пасмурно",
+      "wind_ms": 7.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Google начала ограничивать поиск без входа в аккаунт до четвёртой страницы",
+          "url": "https://vc.ru/services/3330122-google-ogranichivaet-poisk-bez-vkhoda-v-akkaunt?from=rss"
+        },
+        {
+          "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана, криптобиржа KuСoin и другие",
+          "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss"
+        },
+        {
+          "title": "Госдума освободила сделки с USDT от НДС — из-за «налогового казуса» торги стейблкоином на российских биржах были ограничены",
+          "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss"
+        },
+        {
+          "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
+          "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
+        },
+        {
+          "title": "Расхождение цен с мировыми площадками и пока не запущенные операции с USDT: как проходят торги криптовалютами в России",
+          "url": "https://vc.ru/crypto/3328641-torgi-kriptovalyutami-v-rossii-raskhozhdenie-tsen-i-operatsii-s-usdt?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
+          "url": "https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672"
+        },
+        {
+          "title": "[Перевод] Несколько недель сознания (12): Дэниел Деннет: Сознание — это не чудо. Это фокус",
+          "url": "https://habr.com/ru/articles/1117684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117684"
+        },
+        {
+          "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
+          "url": "https://habr.com/ru/articles/1121660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121660"
+        },
+        {
+          "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
+          "url": "https://habr.com/ru/articles/1121656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121656"
+        },
+        {
+          "title": "Тринадцать новых заказов на Бирже заказов Инфостарта",
+          "url": "https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Mistral открыла веса Mistral 5 Flash и Nano: младшая влезает в одну H100",
+          "url": "https://tproger.ru/news/mistral-otkryla-vesa-mistral-5-flash-i-nano-mladwaya-vlezaet-v-o"
+        },
+        {
+          "title": "Как мы за полдня собрали прототип отчёта в BPMSoft с помощью ИИ",
+          "url": "https://tproger.ru/articles/kak-my-za-poldnya-sobrali-prototip-otchyota-v-bpmsoft-s-pomoshhyu-ii"
+        },
+        {
+          "title": "Как разработчику защитить программу и базу данных: что даёт авторское право, регистрация, патент и коммерческая тайна",
+          "url": "https://tproger.ru/articles/kak-razrabotchiku-zashhitit-programmu-i-bazu-dannyh-chto-dayot-avto"
+        },
+        {
+          "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
+          "url": "https://tproger.ru/articles/kak-ya-dal-ii-agentu-root-na-tryoh-sotnyah-serverov-i-chto-ego-na-sa"
+        },
+        {
+          "title": "wfx-loot: как ключи из GitHub Actions уезжают в Telegram и как проверить свои репозитории за 15 минут",
+          "url": "https://tproger.ru/articles/wfx-loot-kak-klyuchi-iz-github-actions-uezzhayut-v-telegram-i-kak-p"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261217-2145: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
