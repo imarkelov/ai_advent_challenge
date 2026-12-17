@@ -1,15 +1,23 @@
 {
-  "id": "digest-20261217-0432",
-  "generated_at": "2026-12-17T04:32:41Z",
+  "id": "digest-20261217-1218",
+  "generated_at": "2026-12-17T12:18:40Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.5,
-    "feels_like_c": -13.4,
-    "description": "Пасмурно",
-    "wind_ms": 4.0
+    "temp_c": -9.3,
+    "feels_like_c": -13.3,
+    "description": "Переменная облачность",
+    "wind_ms": 4.6
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
+        "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
+      },
+      {
+        "title": "Расхождение цен с мировыми площадками и пока не запущенные операции с USDT: как проходят торги криптовалютами в России",
+        "url": "https://vc.ru/crypto/3328641-torgi-kriptovalyutami-v-rossii-raskhozhdenie-tsen-i-operatsii-s-usdt?from=rss"
+      },
       {
         "title": "«Авито» начал тестировать бесплатный конструктор сайтов для профессиональных продавцов",
         "url": "https://vc.ru/services/3326775-avito-testiruet-besplatnyj-konstruktor-sajtov?from=rss"
@@ -21,60 +29,52 @@
       {
         "title": "Instagram* и Facebook* начнут показывать подросткам в США уведомления о необходимости перерыва каждые 15 минут и ограничат время использования двумя часами в день по умолчанию",
         "url": "https://vc.ru/social/3327471-instagram-i-facebook-ogranicheniya-dlya-podrostkov?from=rss"
-      },
-      {
-        "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
-        "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
-      },
-      {
-        "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
-        "url": "https://vc.ru/hr/3325978-vinchenzo-trani-pokinul-post-gendirektora-delimobilya?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Я написал мини-курс для молодых ученых и собрал личный кабинет с доступом после оплаты, и это не GetCourse",
-        "url": "https://habr.com/ru/articles/1120764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120764"
+        "title": "Дайджест: новости за ноябрь и декабрь 2026",
+        "url": "https://habr.com/ru/companies/cloud_ru/articles/1121412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121412"
       },
       {
-        "title": "Мультифизическое моделирование МРТ в единой среде: как мы объединили расчеты в REPEAT VISION",
-        "url": "https://habr.com/ru/companies/rosatom/articles/1075222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1075222"
+        "title": "Нагрузочное тестирование без розовых очков: как проверить систему до того, как это сделают пользователи",
+        "url": "https://habr.com/ru/companies/T1Holding/articles/1120428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120428"
       },
       {
-        "title": "Анти-AI ОПГ: почему нейросети обманываются и как жить в мире, где всё генерируется",
-        "url": "https://habr.com/ru/articles/1121020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121020"
+        "title": "Что будет, если использовать TypeScript не только для проверки типов, но и для ускорения кода в рантайме?",
+        "url": "https://habr.com/ru/articles/1121434/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121434"
       },
       {
-        "title": "Мою биометрию украл Альфа банк, проверьте вашу",
-        "url": "https://habr.com/ru/articles/1121030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121030"
+        "title": "Как найти объект в 1С по GUID и проверить ссылки перед удалением",
+        "url": "https://habr.com/ru/companies/infostart/articles/1121432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121432"
       },
       {
-        "title": "Представлен открытый проект «Луч» (Luch) — система показа экрана, видео с ПК или смартфона на ТВ, проекторе, планшете",
-        "url": "https://habr.com/ru/articles/1120774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120774"
+        "title": "Рой агентов с памятью 512K на одной RTX 4090",
+        "url": "https://habr.com/ru/articles/1121428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121428"
       }
     ],
     "tproger": [
       {
-        "title": "Google DeepMind выпустила Gemini Titanium для поиска уязвимостей",
-        "url": "https://tproger.ru/news/google-deepmind-vypustila-gemini-titanium-dlya-poiska-uyazvimostej"
+        "title": "В бенчмарке на 15 языках Qwen4 подмешал чужие слова в половину ответов",
+        "url": "https://tproger.ru/news/v-benchmarke-na-15-yazykah-qwen4-podmewal-chuzhie-slova-v-polovinu-o"
       },
       {
-        "title": "GitHub Copilot заработал во встроенном ассистенте стабильного Xcode 27.3",
-        "url": "https://tproger.ru/news/github-copilot-zarabotal-vo-vstroennom-assistente-stabilnogo-xc"
+        "title": "AMD исправила драйвер Radeon, который в простое писал на SSD 0,5 МБ/с",
+        "url": "https://tproger.ru/news/amd-ispravila-drajver-radeon-kotoryj-v-prostoe-pisal-na-ssd-0-5"
       },
       {
-        "title": "Google выпустила бесплатный Gemini agent, который сам пишет первым",
-        "url": "https://tproger.ru/news/google-vypustila-gemini-agent-vhod-bez-parolya-no-s-podtverzhden"
+        "title": "PHP 8.2 лишится патчей безопасности 31 декабря: проверка 859 сайтов",
+        "url": "https://tproger.ru/news/php-8-2-liwitsya-patchej-bezopasnosti-31-dekabrya-proverka-859-saj"
       },
       {
-        "title": "Не размер имеет значение, а битность: сравнил 4 локальные LLM на ноутбуке с 32 ГБ RAM в задачах на Rust",
-        "url": "https://tproger.ru/articles/ne-razmer-imeet-znachenie-a-bitnost-sravnil-4-lokalnye-llm-na"
+        "title": "Claude Mythos сама вернула в файл памяти удалённую человеком запись",
+        "url": "https://tproger.ru/news/claude-mythos-sama-vernula-v-fajl-pamyati-udalyonnuyu-chelovekom-zap"
       },
       {
-        "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
-        "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s"
+        "title": "PgBouncer 1.26.2 закрыл 10 уязвимостей, включая вход по паролю «md5»",
+        "url": "https://tproger.ru/news/pgbouncer-1-26-2-zakryl-10-uyazvimostej-vklyuchaya-vhod-po-parolyu"
       }
     ]
   },
-  "summary": "Сводка digest-20261217-0432: Самара -9.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261217-1218: Самара -9.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
