@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261216-2343",
-  "generated_at": "2026-12-16T23:43:58Z",
+  "id": "digest-20261217-0432",
+  "generated_at": "2026-12-17T04:32:41Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.4,
-    "feels_like_c": -13.6,
-    "description": "Небольшой снег",
-    "wind_ms": 6.2
+    "temp_c": -9.5,
+    "feels_like_c": -13.4,
+    "description": "Пасмурно",
+    "wind_ms": 4.0
   },
   "news": {
     "vc.ru": [
@@ -19,12 +19,12 @@
         "url": "https://vc.ru/hr/3325627-dzhensen-khuang-novye-svyazi-s-inostrankami?from=rss"
       },
       {
-        "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
-        "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
-      },
-      {
         "title": "Instagram* и Facebook* начнут показывать подросткам в США уведомления о необходимости перерыва каждые 15 минут и ограничат время использования двумя часами в день по умолчанию",
         "url": "https://vc.ru/social/3327471-instagram-i-facebook-ogranicheniya-dlya-podrostkov?from=rss"
+      },
+      {
+        "title": "Минцифры предложило сохранить ИТ-ипотеку только в регионах и финансировать её за счёт местных бюджетов — РБК",
+        "url": "https://vc.ru/money/3325487-mincifry-predlagaet-sokhranit-it-ipoteku-v-regionakh?from=rss"
       },
       {
         "title": "Основатель «Делимобиля» Винченцо Трани ушёл с поста гендиректора компании",
@@ -33,27 +33,35 @@
     ],
     "habr": [
       {
-        "title": "CVE-2026-145930 (Dirty Wrap)",
-        "url": "https://habr.com/ru/articles/1121022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121022"
+        "title": "Я написал мини-курс для молодых ученых и собрал личный кабинет с доступом после оплаты, и это не GetCourse",
+        "url": "https://habr.com/ru/articles/1120764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120764"
       },
       {
-        "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
-        "url": "https://habr.com/ru/articles/1121014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121014"
+        "title": "Мультифизическое моделирование МРТ в единой среде: как мы объединили расчеты в REPEAT VISION",
+        "url": "https://habr.com/ru/companies/rosatom/articles/1075222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1075222"
       },
       {
-        "title": "Как найти компромисс при настройке сетки в DCA-стратегии",
-        "url": "https://habr.com/ru/articles/1121012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121012"
+        "title": "Анти-AI ОПГ: почему нейросети обманываются и как жить в мире, где всё генерируется",
+        "url": "https://habr.com/ru/articles/1121020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121020"
       },
       {
-        "title": "Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA",
-        "url": "https://habr.com/ru/articles/1121010/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121010"
+        "title": "Мою биометрию украл Альфа банк, проверьте вашу",
+        "url": "https://habr.com/ru/articles/1121030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121030"
       },
       {
-        "title": "Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера",
-        "url": "https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121008"
+        "title": "Представлен открытый проект «Луч» (Luch) — система показа экрана, видео с ПК или смартфона на ТВ, проекторе, планшете",
+        "url": "https://habr.com/ru/articles/1120774/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120774"
       }
     ],
     "tproger": [
+      {
+        "title": "Google DeepMind выпустила Gemini Titanium для поиска уязвимостей",
+        "url": "https://tproger.ru/news/google-deepmind-vypustila-gemini-titanium-dlya-poiska-uyazvimostej"
+      },
+      {
+        "title": "GitHub Copilot заработал во встроенном ассистенте стабильного Xcode 27.3",
+        "url": "https://tproger.ru/news/github-copilot-zarabotal-vo-vstroennom-assistente-stabilnogo-xc"
+      },
       {
         "title": "Google выпустила бесплатный Gemini agent, который сам пишет первым",
         "url": "https://tproger.ru/news/google-vypustila-gemini-agent-vhod-bez-parolya-no-s-podtverzhden"
@@ -65,16 +73,8 @@
       {
         "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
         "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s"
-      },
-      {
-        "title": "В 389 Directory Server нашли уязвимость с CVSS 9,8: утечка шла через VLV",
-        "url": "https://tproger.ru/news/v-389-directory-server-nawli-uyazvimost-s-cvss-9-8-utechka-wla-ch"
-      },
-      {
-        "title": "Свежие обновления Windows 11 грузят CPU на машинах без TPM",
-        "url": "https://tproger.ru/news/svezhie-obnovleniya-windows-11-gruzyat-cpu-na-mawinah-bez-tpm"
       }
     ]
   },
-  "summary": "Сводка digest-20261216-2343: Самара -9.4°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261217-0432: Самара -9.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
