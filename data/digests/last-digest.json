@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261217-2145",
-  "generated_at": "2026-12-17T21:45:00Z",
+  "id": "digest-20261218-0349",
+  "generated_at": "2026-12-18T03:49:41Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.9,
-    "feels_like_c": -17.5,
+    "temp_c": -9.4,
+    "feels_like_c": -14.6,
     "description": "Пасмурно",
-    "wind_ms": 7.4
+    "wind_ms": 12.7
   },
   "news": {
     "vc.ru": [
@@ -23,58 +23,58 @@
         "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss"
       },
       {
-        "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
-        "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
+        "title": "Spotify разрешил загружать собственные файлы в «облако» и слушать с любого устройства",
+        "url": "https://vc.ru/services/3330123-spotify-razreshil-zagruzhat-audio-v-oblako?from=rss"
       },
       {
-        "title": "Расхождение цен с мировыми площадками и пока не запущенные операции с USDT: как проходят торги криптовалютами в России",
-        "url": "https://vc.ru/crypto/3328641-torgi-kriptovalyutami-v-rossii-raskhozhdenie-tsen-i-operatsii-s-usdt?from=rss"
+        "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
+        "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
-        "url": "https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672"
+        "title": "Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI",
+        "url": "https://habr.com/ru/articles/1121718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121718"
       },
       {
-        "title": "[Перевод] Несколько недель сознания (12): Дэниел Деннет: Сознание — это не чудо. Это фокус",
-        "url": "https://habr.com/ru/articles/1117684/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117684"
+        "title": "Релиз Memtest86+ v9.20",
+        "url": "https://habr.com/ru/articles/1121568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121568"
       },
       {
-        "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
-        "url": "https://habr.com/ru/articles/1121660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121660"
+        "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
+        "url": "https://habr.com/ru/articles/1121714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121714"
       },
       {
-        "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
-        "url": "https://habr.com/ru/articles/1121656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121656"
+        "title": "Вышел Wireshark 5.0.1",
+        "url": "https://habr.com/ru/articles/1121426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121426"
       },
       {
-        "title": "Тринадцать новых заказов на Бирже заказов Инфостарта",
-        "url": "https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650"
+        "title": "Релиз Clonezilla Live 3.3.5-11",
+        "url": "https://habr.com/ru/articles/1121440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121440"
       }
     ],
     "tproger": [
       {
+        "title": "Пользователи проверили, что GPT-6.3 Astra извлекает из видео и сканов",
+        "url": "https://tproger.ru/news/polzovateli-proverili-chto-gpt-6-3-astra-izvlekaet-iz-video-i-s"
+      },
+      {
+        "title": "Модель решений Koa от Salesforce возглавила рейтинг, превью бесплатное",
+        "url": "https://tproger.ru/news/model-rewenij-koa-ot-salesforce-vozglavila-rejting-prevyu-besp"
+      },
+      {
+        "title": "Энтузиасты встроили языковую модель на 36 КБ в клавиатуру Keychron V1",
+        "url": "https://tproger.ru/news/entuziasty-vstroili-yazykovuyu-model-na-36-kb-v-klaviaturu-keychr"
+      },
+      {
+        "title": "Anthropic перенесла лучшие практики Claude Code из промпта в настройки",
+        "url": "https://tproger.ru/news/anthropic-perenesla-luchwie-praktiki-claude-code-iz-prompta-v-nas"
+      },
+      {
         "title": "Mistral открыла веса Mistral 5 Flash и Nano: младшая влезает в одну H100",
         "url": "https://tproger.ru/news/mistral-otkryla-vesa-mistral-5-flash-i-nano-mladwaya-vlezaet-v-o"
-      },
-      {
-        "title": "Как мы за полдня собрали прототип отчёта в BPMSoft с помощью ИИ",
-        "url": "https://tproger.ru/articles/kak-my-za-poldnya-sobrali-prototip-otchyota-v-bpmsoft-s-pomoshhyu-ii"
-      },
-      {
-        "title": "Как разработчику защитить программу и базу данных: что даёт авторское право, регистрация, патент и коммерческая тайна",
-        "url": "https://tproger.ru/articles/kak-razrabotchiku-zashhitit-programmu-i-bazu-dannyh-chto-dayot-avto"
-      },
-      {
-        "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
-        "url": "https://tproger.ru/articles/kak-ya-dal-ii-agentu-root-na-tryoh-sotnyah-serverov-i-chto-ego-na-sa"
-      },
-      {
-        "title": "wfx-loot: как ключи из GitHub Actions уезжают в Telegram и как проверить свои репозитории за 15 минут",
-        "url": "https://tproger.ru/articles/wfx-loot-kak-klyuchi-iz-github-actions-uezzhayut-v-telegram-i-kak-p"
       }
     ]
   },
-  "summary": "Сводка digest-20261217-2145: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261218-0349: Самара -9.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

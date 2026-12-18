@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261104-2309",
-    "generated_at": "2026-11-04T23:09:55Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.3,
-      "feels_like_c": -1.4,
-      "description": "Небольшой дождь",
-      "wind_ms": 12.0
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Клиенты аргентинского банка Galicia из России и Беларуси, которым без предупреждения закрыли счета, собираются подать коллективный иск",
-          "url": "https://vc.ru/money/3235046-klienty-banka-galicia-isk?from=rss"
-        },
-        {
-          "title": "Россияне в Сербии столкнулись с заморозкой личных и бизнес-счетов из-за отзыва лицензии Alta Banka",
-          "url": "https://vc.ru/migration/3233612-rossiyane-v-serbii-poteryali-dostup-k-schetam-v-alta-banka?from=rss"
-        },
-        {
-          "title": "«Технологии меняют представление о том, что и как люди могут создавать и чего ждут от продуктов»: Canva объявила о сокращении штата, не упомянув ИИ напрямую",
-          "url": "https://vc.ru/money/3235619-canva-sokrashchaet-shtat-i-menyayet-organizatsionnuyu-strukturu?from=rss"
-        },
-        {
-          "title": "День 1715: Superjob назвал Java-программистов самыми высокооплачиваемыми специалистами в Москве по итогам октября",
-          "url": "https://vc.ru/money/3234940-java-programmisty-samye-vysokooplachivaemye-spetsialisty-v-moskve?from=rss"
-        },
-        {
-          "title": "Несколько месяцев подготовки и фиктивные собеседования: Binance рассказала детали «многоэтапной» кибератаки на $6,34 млрд",
-          "url": "https://vc.ru/crypto/3233813-kiberataka-na-binance-podrobnosti-vzloma?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Claude помог получить первую 3D-структуру загадочной белковой частицы",
-          "url": "https://habr.com/ru/companies/bothub/news/1103658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103658"
-        },
-        {
-          "title": "Компания Canonical сообщила об исправлении уязвимости с максимальным рейтингом опасности в двух своих продуктах",
-          "url": "https://habr.com/ru/companies/codescoring/news/1103608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103608"
-        },
-        {
-          "title": "Beget: виртуальный хостинг запущен у 35% серверов, выделенные серверы частью доступны, домены работают, бэкапы в работе",
-          "url": "https://habr.com/ru/news/1103590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103590"
-        },
-        {
-          "title": "Контрактное программирование и C++26 все :-(",
-          "url": "https://habr.com/ru/news/1103576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103576"
-        },
-        {
-          "title": "Reddit начал тестировать рекламу в результатах поиска на фоне снижения трафика и опасений по поводу темпов роста",
-          "url": "https://habr.com/ru/news/1103548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103548"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenAI ускорила push в монорепо почти в 5 раз, не отказавшись от Git",
-          "url": "https://tproger.ru/news/openai-uskorila-push-v-monorepo-pochti-v-5-raz-ne-otkazavwis-ot"
-        },
-        {
-          "title": "Обзор ITSM-систем 2026-27",
-          "url": "https://tproger.ru/articles/obzor-itsm-sistem-2026-27"
-        },
-        {
-          "title": "Собрал ПК, разобрался в BMW, выучил основы Python — всё с помощью ИИ",
-          "url": "https://tproger.ru/articles/osobogo-momenta-ne-bylo"
-        },
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        },
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261104-2309: Самара 2.3°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261105-0457",
     "generated_at": "2026-11-05T04:57:01Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261217-2145: Самара -12.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261218-0349",
+    "generated_at": "2026-12-18T03:49:41Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.4,
+      "feels_like_c": -14.6,
+      "description": "Пасмурно",
+      "wind_ms": 12.7
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Google начала ограничивать поиск без входа в аккаунт до четвёртой страницы",
+          "url": "https://vc.ru/services/3330122-google-ogranichivaet-poisk-bez-vkhoda-v-akkaunt?from=rss"
+        },
+        {
+          "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана, криптобиржа KuСoin и другие",
+          "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss"
+        },
+        {
+          "title": "Госдума освободила сделки с USDT от НДС — из-за «налогового казуса» торги стейблкоином на российских биржах были ограничены",
+          "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss"
+        },
+        {
+          "title": "Spotify разрешил загружать собственные файлы в «облако» и слушать с любого устройства",
+          "url": "https://vc.ru/services/3330123-spotify-razreshil-zagruzhat-audio-v-oblako?from=rss"
+        },
+        {
+          "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
+          "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI",
+          "url": "https://habr.com/ru/articles/1121718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121718"
+        },
+        {
+          "title": "Релиз Memtest86+ v9.20",
+          "url": "https://habr.com/ru/articles/1121568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121568"
+        },
+        {
+          "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
+          "url": "https://habr.com/ru/articles/1121714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121714"
+        },
+        {
+          "title": "Вышел Wireshark 5.0.1",
+          "url": "https://habr.com/ru/articles/1121426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121426"
+        },
+        {
+          "title": "Релиз Clonezilla Live 3.3.5-11",
+          "url": "https://habr.com/ru/articles/1121440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121440"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Пользователи проверили, что GPT-6.3 Astra извлекает из видео и сканов",
+          "url": "https://tproger.ru/news/polzovateli-proverili-chto-gpt-6-3-astra-izvlekaet-iz-video-i-s"
+        },
+        {
+          "title": "Модель решений Koa от Salesforce возглавила рейтинг, превью бесплатное",
+          "url": "https://tproger.ru/news/model-rewenij-koa-ot-salesforce-vozglavila-rejting-prevyu-besp"
+        },
+        {
+          "title": "Энтузиасты встроили языковую модель на 36 КБ в клавиатуру Keychron V1",
+          "url": "https://tproger.ru/news/entuziasty-vstroili-yazykovuyu-model-na-36-kb-v-klaviaturu-keychr"
+        },
+        {
+          "title": "Anthropic перенесла лучшие практики Claude Code из промпта в настройки",
+          "url": "https://tproger.ru/news/anthropic-perenesla-luchwie-praktiki-claude-code-iz-prompta-v-nas"
+        },
+        {
+          "title": "Mistral открыла веса Mistral 5 Flash и Nano: младшая влезает в одну H100",
+          "url": "https://tproger.ru/news/mistral-otkryla-vesa-mistral-5-flash-i-nano-mladwaya-vlezaet-v-o"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261218-0349: Самара -9.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
