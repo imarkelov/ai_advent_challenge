@@ -1,59 +1,71 @@
 {
-  "id": "digest-20261218-1156",
-  "generated_at": "2026-12-18T11:56:40Z",
+  "id": "digest-20261218-1726",
+  "generated_at": "2026-12-18T17:26:49Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -7.5,
-    "feels_like_c": -12.8,
-    "description": "Небольшой снег",
-    "wind_ms": 14.3
+    "temp_c": -6.4,
+    "feels_like_c": -11.5,
+    "description": "Пасмурно",
+    "wind_ms": 13.8
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
-        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
-      },
-      {
-        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
-        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+        "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
       },
       {
         "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
         "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
       },
       {
-        "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
-        "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
+        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
       },
       {
-        "title": "Business Insider: стартап Foundation с оценкой больше $1 млрд обещал выпустить больше 10 тысяч роботов, но собрал лишь «несколько десятков» и столкнулся с уходом сотрудников",
-        "url": "https://vc.ru/money/3332336-startap-foundation-problemy-uvolneniya?from=rss"
+        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+      },
+      {
+        "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
+        "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "M5Stack представила Cardputer UNO Q — карманный Linux‑компьютер на базе Arduino UNO Q с клавиатурой и камерой",
-        "url": "https://habr.com/ru/articles/1121964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121964"
+        "title": "Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста (Telegram + MAX)",
+        "url": "https://habr.com/ru/articles/1122168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122168"
       },
       {
-        "title": "Исследование: некоторые шрифты в мультимедийных системах автомобилей могут замедлять реакцию водителя",
-        "url": "https://habr.com/ru/articles/1121962/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121962"
+        "title": "Где брать новые слова, когда учишь язык?",
+        "url": "https://habr.com/ru/articles/1120120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120120"
       },
       {
-        "title": "Узкое горлышко стало уже: что исследования 2026 года говорят о продуктивности разработчиков с ИИ",
-        "url": "https://habr.com/ru/companies/ibs/articles/1121954/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121954"
+        "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
+        "url": "https://habr.com/ru/articles/1122162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122162"
       },
       {
-        "title": "Андервольт двух ПК под CI и локальную модель: Ryzen 9 9950X, RTX 5060 Ti и Ryzen 9 5950X замерами из Linux",
-        "url": "https://habr.com/ru/articles/1121952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121952"
+        "title": "Как же всё-таки хорошо быть безработным, когда у тебя есть Codex",
+        "url": "https://habr.com/ru/articles/1122160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122160"
       },
       {
-        "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
-        "url": "https://habr.com/ru/specials/1121838/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121838"
+        "title": "[Перевод] Усиление защиты процессов VirtualBox в Windows: версия 2026 года, или что значит один бит между друзьями?",
+        "url": "https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118066"
       }
     ],
     "tproger": [
+      {
+        "title": "Google выпустила Gemini Helium с бесплатным доступом и ценой Hydrogen",
+        "url": "https://tproger.ru/news/google-vypustila-gemini-helium-s-besplatnym-dostupom-i-cenoj-hyd"
+      },
+      {
+        "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
+        "url": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono"
+      },
+      {
+        "title": "Российские облачные платформы для бизнеса: сравнение на 2027 год",
+        "url": "https://tproger.ru/articles/rossijskie-oblachnye-platformy-dlya-biznesa-sravnenie-na-2027-god"
+      },
       {
         "title": "Bluetooth на хакинтоше: что купить и как подключить",
         "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
@@ -61,20 +73,8 @@
       {
         "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
         "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
-      },
-      {
-        "title": "Три повтора за 12 минут: ключ идемпотентности против двойных списаний",
-        "url": "https://tproger.ru/articles/tri-povtora-za-12-minut-klyuch-idempotentnosti-protiv-dvojnyh-spi"
-      },
-      {
-        "title": "Как написать регламенты, которые будут соблюдать люди и ИИ-агенты",
-        "url": "https://tproger.ru/articles/kak-napisat-reglamenty-kotorye-budut-soblyudat-lyudi-i-ii-agent"
-      },
-      {
-        "title": "РФРИТ поддержал идею выдавать разработчикам ИИ гранты до 100 млн рублей",
-        "url": "https://tproger.ru/news/rfrit-podderzhal-ideyu-vydavat-razrabotchikam-ii-granty-do-100-mln"
       }
     ]
   },
-  "summary": "Сводка digest-20261218-1156: Самара -7.5°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261218-1726: Самара -6.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

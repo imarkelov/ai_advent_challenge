@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261105-1356",
-    "generated_at": "2026-11-05T13:56:11Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 0.5,
-      "feels_like_c": -3.7,
-      "description": "Небольшой снег",
-      "wind_ms": 13.3
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Участники рынка микромобильности и доставки попросили Минтранс смягчить поправки к ПДД, которые приравняют мощные электровелосипеды и самокаты к мопедам и запретят курьерам выезжать на тротуары",
-          "url": "https://vc.ru/transport/3236346-mintrans-i-popravki-k-pdd-dlya-elektrosamokatov-i-kuryerov?from=rss"
-        },
-        {
-          "title": "«Технологии меняют представление о том, что и как люди могут создавать и чего ждут от продуктов»: Canva объявила о сокращении штата, не упомянув ИИ напрямую",
-          "url": "https://vc.ru/money/3235619-canva-sokrashchaet-shtat-i-menyayet-organizatsionnuyu-strukturu?from=rss"
-        },
-        {
-          "title": "Клиенты аргентинского банка Galicia из России и Беларуси, которым без предупреждения закрыли счета, собираются подать коллективный иск",
-          "url": "https://vc.ru/money/3235046-klienty-banka-galicia-isk?from=rss"
-        },
-        {
-          "title": "День 1716: продажи новых легковых машин в октябре 2026 года выросли на 8,2% по сравнению с сентябрём, но год к году сократились почти на 20%",
-          "url": "https://vc.ru/money/3236294-prodazhi-novykh-legkovykh-mashin-v-rossii-v-oktyabre-uvelichilis?from=rss"
-        },
-        {
-          "title": "Акции Toyota выросли на 16% после публикации квартальной отчётности — это крупнейший внутридневной рост бумаг компании с 1987 года",
-          "url": "https://vc.ru/transport/3237347-aktsii-toyota-vyrosli-posle-silnoj-kvartalnoj-otchetnosti?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Axion 1.0 — новый открытый агент на 35B с тремя миллиардами активных параметров",
-          "url": "https://habr.com/ru/companies/selectel/news/1103984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103984"
-        },
-        {
-          "title": "Агенты OpenAI нашли 948 уязвимостей повышения привилегий в Linux",
-          "url": "https://habr.com/ru/companies/bothub/news/1104034/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104034"
-        },
-        {
-          "title": "Раскрыта уязвимость sshhole в OpenSSH на базе musl Linux — доступ к учётным записям, не защищённым паролем",
-          "url": "https://habr.com/ru/news/1104006/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104006"
-        },
-        {
-          "title": "Глагол mogging стал словом 2026 года по версии словаря Collins English Dictionary",
-          "url": "https://habr.com/ru/news/1104002/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104002"
-        },
-        {
-          "title": "В 2027 год без старых ошибок: пять мероприятий click.ru",
-          "url": "https://habr.com/ru/companies/click/news/1103962/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103962"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как упростить GitLab CI: семь приёмов для настройки пайплайна",
-          "url": "https://tproger.ru/articles/kak-uprostit-gitlab-ci-sem-priyomov-dlya-nastrojki-pajplajna-2"
-        },
-        {
-          "title": "OpenAI ускорила push в монорепо почти в 5 раз, не отказавшись от Git",
-          "url": "https://tproger.ru/news/openai-uskorila-push-v-monorepo-pochti-v-5-raz-ne-otkazavwis-ot"
-        },
-        {
-          "title": "Обзор ITSM-систем 2026-27",
-          "url": "https://tproger.ru/articles/obzor-itsm-sistem-2026-27"
-        },
-        {
-          "title": "Собрал ПК, разобрался в BMW, выучил основы Python — всё с помощью ИИ",
-          "url": "https://tproger.ru/articles/osobogo-momenta-ne-bylo"
-        },
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261105-1356: Самара 0.5°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261105-2314",
     "generated_at": "2026-11-05T23:14:41Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261218-1156: Самара -7.5°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261218-1726",
+    "generated_at": "2026-12-18T17:26:49Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -6.4,
+      "feels_like_c": -11.5,
+      "description": "Пасмурно",
+      "wind_ms": 13.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+          "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        },
+        {
+          "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+          "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        },
+        {
+          "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
+          "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста (Telegram + MAX)",
+          "url": "https://habr.com/ru/articles/1122168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122168"
+        },
+        {
+          "title": "Где брать новые слова, когда учишь язык?",
+          "url": "https://habr.com/ru/articles/1120120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120120"
+        },
+        {
+          "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
+          "url": "https://habr.com/ru/articles/1122162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122162"
+        },
+        {
+          "title": "Как же всё-таки хорошо быть безработным, когда у тебя есть Codex",
+          "url": "https://habr.com/ru/articles/1122160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122160"
+        },
+        {
+          "title": "[Перевод] Усиление защиты процессов VirtualBox в Windows: версия 2026 года, или что значит один бит между друзьями?",
+          "url": "https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118066"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Google выпустила Gemini Helium с бесплатным доступом и ценой Hydrogen",
+          "url": "https://tproger.ru/news/google-vypustila-gemini-helium-s-besplatnym-dostupom-i-cenoj-hyd"
+        },
+        {
+          "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
+          "url": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono"
+        },
+        {
+          "title": "Российские облачные платформы для бизнеса: сравнение на 2027 год",
+          "url": "https://tproger.ru/articles/rossijskie-oblachnye-platformy-dlya-biznesa-sravnenie-na-2027-god"
+        },
+        {
+          "title": "Bluetooth на хакинтоше: что купить и как подключить",
+          "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
+        },
+        {
+          "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
+          "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261218-1726: Самара -6.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
