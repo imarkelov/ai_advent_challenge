@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261105-0457",
-    "generated_at": "2026-11-05T04:57:01Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 1.2,
-      "feels_like_c": -2.9,
-      "description": "Небольшой дождь",
-      "wind_ms": 14.1
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Клиенты аргентинского банка Galicia из России и Беларуси, которым без предупреждения закрыли счета, собираются подать коллективный иск",
-          "url": "https://vc.ru/money/3235046-klienty-banka-galicia-isk?from=rss"
-        },
-        {
-          "title": "Россияне в Сербии столкнулись с заморозкой личных и бизнес-счетов из-за отзыва лицензии Alta Banka",
-          "url": "https://vc.ru/migration/3233612-rossiyane-v-serbii-poteryali-dostup-k-schetam-v-alta-banka?from=rss"
-        },
-        {
-          "title": "«Технологии меняют представление о том, что и как люди могут создавать и чего ждут от продуктов»: Canva объявила о сокращении штата, не упомянув ИИ напрямую",
-          "url": "https://vc.ru/money/3235619-canva-sokrashchaet-shtat-i-menyayet-organizatsionnuyu-strukturu?from=rss"
-        },
-        {
-          "title": "День 1715: Superjob назвал Java-программистов самыми высокооплачиваемыми специалистами в Москве по итогам октября",
-          "url": "https://vc.ru/money/3234940-java-programmisty-samye-vysokooplachivaemye-spetsialisty-v-moskve?from=rss"
-        },
-        {
-          "title": "Несколько месяцев подготовки и фиктивные собеседования: Binance рассказала детали «многоэтапной» кибератаки на $6,34 млрд",
-          "url": "https://vc.ru/crypto/3233813-kiberataka-na-binance-podrobnosti-vzloma?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "«Сбер» открыл код и веса модели Kandinsky Avatar 1.0 для генерации анимированных аватаров",
-          "url": "https://habr.com/ru/news/1103678/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103678"
-        },
-        {
-          "title": "Выпуск Qmmp 2.4.3 — открытого мультимедийного проигрывателя на базе Qt для Windows и Linux",
-          "url": "https://habr.com/ru/news/1103600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103600"
-        },
-        {
-          "title": "Релиз NWinfo 1.6.7 — открытого портативного инструмента для быстрого просмотра ключевых характеристик ПК на Windows",
-          "url": "https://habr.com/ru/news/1103444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103444"
-        },
-        {
-          "title": "Вышел GIMP 3.2.8",
-          "url": "https://habr.com/ru/news/1103314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103314"
-        },
-        {
-          "title": "Claude помог получить первую 3D-структуру загадочной белковой частицы",
-          "url": "https://habr.com/ru/companies/bothub/news/1103658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103658"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenAI ускорила push в монорепо почти в 5 раз, не отказавшись от Git",
-          "url": "https://tproger.ru/news/openai-uskorila-push-v-monorepo-pochti-v-5-raz-ne-otkazavwis-ot"
-        },
-        {
-          "title": "Обзор ITSM-систем 2026-27",
-          "url": "https://tproger.ru/articles/obzor-itsm-sistem-2026-27"
-        },
-        {
-          "title": "Собрал ПК, разобрался в BMW, выучил основы Python — всё с помощью ИИ",
-          "url": "https://tproger.ru/articles/osobogo-momenta-ne-bylo"
-        },
-        {
-          "title": "Как сделать презентацию с помощью нейросети: пошаговая инструкция",
-          "url": "https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-pomoshhyu-nejroseti-powagovaya-instrukci"
-        },
-        {
-          "title": "Open-source LLM против юридических документов: эксперимент Рег.облака и Raft",
-          "url": "https://tproger.ru/articles/open-source-llm-protiv-yuridicheskih-dokumentov-eksperiment-reg-o"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261105-0457: Самара 1.2°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261105-1356",
     "generated_at": "2026-11-05T13:56:11Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261218-0349: Самара -9.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261218-1156",
+    "generated_at": "2026-12-18T11:56:40Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -7.5,
+      "feels_like_c": -12.8,
+      "description": "Небольшой снег",
+      "wind_ms": 14.3
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+          "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        },
+        {
+          "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+          "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
+          "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
+        },
+        {
+          "title": "Business Insider: стартап Foundation с оценкой больше $1 млрд обещал выпустить больше 10 тысяч роботов, но собрал лишь «несколько десятков» и столкнулся с уходом сотрудников",
+          "url": "https://vc.ru/money/3332336-startap-foundation-problemy-uvolneniya?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "M5Stack представила Cardputer UNO Q — карманный Linux‑компьютер на базе Arduino UNO Q с клавиатурой и камерой",
+          "url": "https://habr.com/ru/articles/1121964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121964"
+        },
+        {
+          "title": "Исследование: некоторые шрифты в мультимедийных системах автомобилей могут замедлять реакцию водителя",
+          "url": "https://habr.com/ru/articles/1121962/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121962"
+        },
+        {
+          "title": "Узкое горлышко стало уже: что исследования 2026 года говорят о продуктивности разработчиков с ИИ",
+          "url": "https://habr.com/ru/companies/ibs/articles/1121954/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121954"
+        },
+        {
+          "title": "Андервольт двух ПК под CI и локальную модель: Ryzen 9 9950X, RTX 5060 Ti и Ryzen 9 5950X замерами из Linux",
+          "url": "https://habr.com/ru/articles/1121952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121952"
+        },
+        {
+          "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
+          "url": "https://habr.com/ru/specials/1121838/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121838"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Bluetooth на хакинтоше: что купить и как подключить",
+          "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
+        },
+        {
+          "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
+          "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
+        },
+        {
+          "title": "Три повтора за 12 минут: ключ идемпотентности против двойных списаний",
+          "url": "https://tproger.ru/articles/tri-povtora-za-12-minut-klyuch-idempotentnosti-protiv-dvojnyh-spi"
+        },
+        {
+          "title": "Как написать регламенты, которые будут соблюдать люди и ИИ-агенты",
+          "url": "https://tproger.ru/articles/kak-napisat-reglamenty-kotorye-budut-soblyudat-lyudi-i-ii-agent"
+        },
+        {
+          "title": "РФРИТ поддержал идею выдавать разработчикам ИИ гранты до 100 млн рублей",
+          "url": "https://tproger.ru/news/rfrit-podderzhal-ideyu-vydavat-razrabotchikam-ii-granty-do-100-mln"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261218-1156: Самара -7.5°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

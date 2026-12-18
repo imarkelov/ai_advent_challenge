@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261218-0349",
-  "generated_at": "2026-12-18T03:49:41Z",
+  "id": "digest-20261218-1156",
+  "generated_at": "2026-12-18T11:56:40Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.4,
-    "feels_like_c": -14.6,
-    "description": "Пасмурно",
-    "wind_ms": 12.7
+    "temp_c": -7.5,
+    "feels_like_c": -12.8,
+    "description": "Небольшой снег",
+    "wind_ms": 14.3
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Google начала ограничивать поиск без входа в аккаунт до четвёртой страницы",
-        "url": "https://vc.ru/services/3330122-google-ogranichivaet-poisk-bez-vkhoda-v-akkaunt?from=rss"
+        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
       },
       {
-        "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана, криптобиржа KuСoin и другие",
-        "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss"
+        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
       },
       {
-        "title": "Госдума освободила сделки с USDT от НДС — из-за «налогового казуса» торги стейблкоином на российских биржах были ограничены",
-        "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss"
+        "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+        "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
       },
       {
-        "title": "Spotify разрешил загружать собственные файлы в «облако» и слушать с любого устройства",
-        "url": "https://vc.ru/services/3330123-spotify-razreshil-zagruzhat-audio-v-oblako?from=rss"
+        "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
+        "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
       },
       {
-        "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
-        "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss"
+        "title": "Business Insider: стартап Foundation с оценкой больше $1 млрд обещал выпустить больше 10 тысяч роботов, но собрал лишь «несколько десятков» и столкнулся с уходом сотрудников",
+        "url": "https://vc.ru/money/3332336-startap-foundation-problemy-uvolneniya?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI",
-        "url": "https://habr.com/ru/articles/1121718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121718"
+        "title": "M5Stack представила Cardputer UNO Q — карманный Linux‑компьютер на базе Arduino UNO Q с клавиатурой и камерой",
+        "url": "https://habr.com/ru/articles/1121964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121964"
       },
       {
-        "title": "Релиз Memtest86+ v9.20",
-        "url": "https://habr.com/ru/articles/1121568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121568"
+        "title": "Исследование: некоторые шрифты в мультимедийных системах автомобилей могут замедлять реакцию водителя",
+        "url": "https://habr.com/ru/articles/1121962/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121962"
       },
       {
-        "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
-        "url": "https://habr.com/ru/articles/1121714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121714"
+        "title": "Узкое горлышко стало уже: что исследования 2026 года говорят о продуктивности разработчиков с ИИ",
+        "url": "https://habr.com/ru/companies/ibs/articles/1121954/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121954"
       },
       {
-        "title": "Вышел Wireshark 5.0.1",
-        "url": "https://habr.com/ru/articles/1121426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121426"
+        "title": "Андервольт двух ПК под CI и локальную модель: Ryzen 9 9950X, RTX 5060 Ti и Ryzen 9 5950X замерами из Linux",
+        "url": "https://habr.com/ru/articles/1121952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121952"
       },
       {
-        "title": "Релиз Clonezilla Live 3.3.5-11",
-        "url": "https://habr.com/ru/articles/1121440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121440"
+        "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
+        "url": "https://habr.com/ru/specials/1121838/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121838"
       }
     ],
     "tproger": [
       {
-        "title": "Пользователи проверили, что GPT-6.3 Astra извлекает из видео и сканов",
-        "url": "https://tproger.ru/news/polzovateli-proverili-chto-gpt-6-3-astra-izvlekaet-iz-video-i-s"
+        "title": "Bluetooth на хакинтоше: что купить и как подключить",
+        "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
       },
       {
-        "title": "Модель решений Koa от Salesforce возглавила рейтинг, превью бесплатное",
-        "url": "https://tproger.ru/news/model-rewenij-koa-ot-salesforce-vozglavila-rejting-prevyu-besp"
+        "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
+        "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
       },
       {
-        "title": "Энтузиасты встроили языковую модель на 36 КБ в клавиатуру Keychron V1",
-        "url": "https://tproger.ru/news/entuziasty-vstroili-yazykovuyu-model-na-36-kb-v-klaviaturu-keychr"
+        "title": "Три повтора за 12 минут: ключ идемпотентности против двойных списаний",
+        "url": "https://tproger.ru/articles/tri-povtora-za-12-minut-klyuch-idempotentnosti-protiv-dvojnyh-spi"
       },
       {
-        "title": "Anthropic перенесла лучшие практики Claude Code из промпта в настройки",
-        "url": "https://tproger.ru/news/anthropic-perenesla-luchwie-praktiki-claude-code-iz-prompta-v-nas"
+        "title": "Как написать регламенты, которые будут соблюдать люди и ИИ-агенты",
+        "url": "https://tproger.ru/articles/kak-napisat-reglamenty-kotorye-budut-soblyudat-lyudi-i-ii-agent"
       },
       {
-        "title": "Mistral открыла веса Mistral 5 Flash и Nano: младшая влезает в одну H100",
-        "url": "https://tproger.ru/news/mistral-otkryla-vesa-mistral-5-flash-i-nano-mladwaya-vlezaet-v-o"
+        "title": "РФРИТ поддержал идею выдавать разработчикам ИИ гранты до 100 млн рублей",
+        "url": "https://tproger.ru/news/rfrit-podderzhal-ideyu-vydavat-razrabotchikam-ii-granty-do-100-mln"
       }
     ]
   },
-  "summary": "Сводка digest-20261218-0349: Самара -9.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261218-1156: Самара -7.5°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
