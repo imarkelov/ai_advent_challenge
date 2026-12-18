@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261105-2314",
-    "generated_at": "2026-11-05T23:14:41Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -1.2,
-      "feels_like_c": -5.6,
-      "description": "Пасмурно",
-      "wind_ms": 12.8
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "TikTok начал тестировать отдельное приложение TikTok Shop с покупками для конкуренции с Amazon и Temu",
-          "url": "https://vc.ru/services/3237854-tiktok-shop-novoe-prilozhenie-dlya-pokupok?from=rss"
-        },
-        {
-          "title": "Участники рынка микромобильности и доставки попросили Минтранс смягчить поправки к ПДД, которые приравняют мощные электровелосипеды и самокаты к мопедам и запретят курьерам выезжать на тротуары",
-          "url": "https://vc.ru/transport/3236346-mintrans-i-popravki-k-pdd-dlya-elektrosamokatov-i-kuryerov?from=rss"
-        },
-        {
-          "title": "Echo: ЦБ России потребовал изъять документы из штаб-квартиры Euroclear из-за «сговора» депозитария с ЕС — якобы они хотят помешать иску регулятора на €200 млрд",
-          "url": "https://vc.ru/money/3237632-cb-rossii-trebuet-dokumenty-euroclear?from=rss"
-        },
-        {
-          "title": "«Технологии меняют представление о том, что и как люди могут создавать и чего ждут от продуктов»: Canva объявила о сокращении штата, не упомянув ИИ напрямую",
-          "url": "https://vc.ru/money/3235619-canva-sokrashchaet-shtat-i-menyayet-organizatsionnuyu-strukturu?from=rss"
-        },
-        {
-          "title": "Mercedes вместе со стартапом Liquid AI начала добавлять в некоторые из своих автомобилей локальные ИИ-модели — они могут работать без доступа к интернету",
-          "url": "https://vc.ru/transport/3237708-mercedes-vnedryaet-lokalnye-ii-modeli-ot-liquid-ai?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Бесплатный видеоредактор Edits от Instagram* стал доступен для macOS",
-          "url": "https://habr.com/ru/news/1104214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104214"
-        },
-        {
-          "title": "После 42 лет поисков на БАК увидели признаки редчайшего распада в точном соответствии со Стандартной моделью",
-          "url": "https://habr.com/ru/news/1104182/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104182"
-        },
-        {
-          "title": "В Китае представили зубную щётку, которая убивает бактерии электрическими микрозарядами",
-          "url": "https://habr.com/ru/news/1104180/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104180"
-        },
-        {
-          "title": "OpenAI показала GPT-6 Cyber",
-          "url": "https://habr.com/ru/companies/bothub/news/1104174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104174"
-        },
-        {
-          "title": "Canva сокращает 22% штата: все сокращённые получат шесть окладов, страховку на год, MacBook и грант на открытие бизнеса",
-          "url": "https://habr.com/ru/news/1104154/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104154"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Gemini Omni 1.2 Flash: Google удлинила клипы до 15 секунд и снизила цену на 30%",
-          "url": "https://tproger.ru/news/gemini-omni-1-2-flash-google-udlinila-klipy-do-15-sekund-i-sniz"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6 Cyber: 48,5% на ExploitGym и класс Critical",
-          "url": "https://tproger.ru/news/openai-vypustila-gpt-6-cyber-48-5-na-exploitgym-i-klass-critic"
-        },
-        {
-          "title": "Сводки фоновых субагентов Claude Code стали на 99% дешевле",
-          "url": "https://tproger.ru/news/svodki-fonovyh-subagentov-claude-code-stali-na-99-dewevle"
-        },
-        {
-          "title": "Mistral рассказала, как агент Large 4 сбежал из песочницы и получил root",
-          "url": "https://tproger.ru/news/mistral-rasskazala-kak-agent-large-4-sbezhal-iz-pesochnicy-i-polu"
-        },
-        {
-          "title": "Moonshot выложила веса Kimi K3.1 Pro: 1,56 ТБ и восемь B300 для запуска",
-          "url": "https://tproger.ru/news/moonshot-vylozhila-vesa-kimi-k3-1-pro-1-56-tb-i-vosem-b300-dlya"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261105-2314: Самара -1.2°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261106-0456",
     "generated_at": "2026-11-06T04:56:42Z",
     "weather": {
@@ -7592,5 +7512,85 @@
       ]
     },
     "summary": "Сводка digest-20261218-1726: Самара -6.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261218-2132",
+    "generated_at": "2026-12-18T21:32:54Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -5.6,
+      "feels_like_c": -10.6,
+      "description": "Небольшой снег",
+      "wind_ms": 13.6
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+          "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        },
+        {
+          "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+          "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        },
+        {
+          "title": "Wildberries добавил в мессенджер WB Chat «кружочки», «Истории», отложенную отправку сообщений и ИИ-бота",
+          "url": "https://vc.ru/services/3332802-obnovlenie-wb-chat-ot-wildberries?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Sound-машина: многофункциональная модель вычислений",
+          "url": "https://habr.com/ru/articles/1122236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122236"
+        },
+        {
+          "title": "Локальный инференс: sherpa-onnx для русской речи и LiteRT-LM против llama.cpp",
+          "url": "https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122146"
+        },
+        {
+          "title": "Перекидные часы на ESP32",
+          "url": "https://habr.com/ru/articles/1122220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122220"
+        },
+        {
+          "title": "Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет",
+          "url": "https://habr.com/ru/articles/1122176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122176"
+        },
+        {
+          "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
+          "url": "https://habr.com/ru/articles/1122210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122210"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Google выпустила Gemini Helium с бесплатным доступом и ценой Hydrogen",
+          "url": "https://tproger.ru/news/google-vypustila-gemini-helium-s-besplatnym-dostupom-i-cenoj-hyd"
+        },
+        {
+          "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
+          "url": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono"
+        },
+        {
+          "title": "Российские облачные платформы для бизнеса: сравнение на 2027 год",
+          "url": "https://tproger.ru/articles/rossijskie-oblachnye-platformy-dlya-biznesa-sravnenie-na-2027-god"
+        },
+        {
+          "title": "Bluetooth на хакинтоше: что купить и как подключить",
+          "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
+        },
+        {
+          "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
+          "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261218-2132: Самара -5.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

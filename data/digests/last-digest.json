@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261218-1726",
-  "generated_at": "2026-12-18T17:26:49Z",
+  "id": "digest-20261218-2132",
+  "generated_at": "2026-12-18T21:32:54Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -6.4,
-    "feels_like_c": -11.5,
-    "description": "Пасмурно",
-    "wind_ms": 13.8
+    "temp_c": -5.6,
+    "feels_like_c": -10.6,
+    "description": "Небольшой снег",
+    "wind_ms": 13.6
   },
   "news": {
     "vc.ru": [
@@ -19,38 +19,38 @@
         "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
       },
       {
-        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
-        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
-      },
-      {
         "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
         "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
       },
       {
-        "title": "Галерея: для продвижения ИИ-агента Dots OpenAI открыла первый поп-ап в Южной Корее с мерчем и интерактивными экранами",
-        "url": "https://vc.ru/marketing/3332305-openai-pop-ap-seul-ii-agent-dots?from=rss"
+        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+      },
+      {
+        "title": "Wildberries добавил в мессенджер WB Chat «кружочки», «Истории», отложенную отправку сообщений и ИИ-бота",
+        "url": "https://vc.ru/services/3332802-obnovlenie-wb-chat-ot-wildberries?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста (Telegram + MAX)",
-        "url": "https://habr.com/ru/articles/1122168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122168"
+        "title": "Sound-машина: многофункциональная модель вычислений",
+        "url": "https://habr.com/ru/articles/1122236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122236"
       },
       {
-        "title": "Где брать новые слова, когда учишь язык?",
-        "url": "https://habr.com/ru/articles/1120120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120120"
+        "title": "Локальный инференс: sherpa-onnx для русской речи и LiteRT-LM против llama.cpp",
+        "url": "https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122146"
       },
       {
-        "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
-        "url": "https://habr.com/ru/articles/1122162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122162"
+        "title": "Перекидные часы на ESP32",
+        "url": "https://habr.com/ru/articles/1122220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122220"
       },
       {
-        "title": "Как же всё-таки хорошо быть безработным, когда у тебя есть Codex",
-        "url": "https://habr.com/ru/articles/1122160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122160"
+        "title": "Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет",
+        "url": "https://habr.com/ru/articles/1122176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122176"
       },
       {
-        "title": "[Перевод] Усиление защиты процессов VirtualBox в Windows: версия 2026 года, или что значит один бит между друзьями?",
-        "url": "https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118066"
+        "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
+        "url": "https://habr.com/ru/articles/1122210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122210"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261218-1726: Самара -6.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261218-2132: Самара -5.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
