@@ -1,22 +1,26 @@
 {
-  "id": "digest-20261219-1628",
-  "generated_at": "2026-12-19T16:28:36Z",
+  "id": "digest-20261219-2050",
+  "generated_at": "2026-12-19T20:50:52Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -2.2,
-    "feels_like_c": -5.6,
-    "description": "Пасмурно",
-    "wind_ms": 5.1
+    "temp_c": -3.1,
+    "feels_like_c": -6.6,
+    "description": "Переменная облачность",
+    "wind_ms": 4.6
   },
   "news": {
     "vc.ru": [
       {
-        "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
-        "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
-      },
-      {
         "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
         "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+      },
+      {
+        "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
+        "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
+      },
+      {
+        "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+        "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
       },
       {
         "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
@@ -25,56 +29,52 @@
       {
         "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
         "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
-      },
-      {
-        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
-        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Как мне сорвало башню от вайбкодинга",
-        "url": "https://habr.com/ru/articles/1122414/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122414"
+        "title": "Эталон один, вариантов много",
+        "url": "https://habr.com/ru/articles/1122484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122484"
       },
       {
-        "title": "Записки нейроманта №02. Насколько же проще стали SEO и GEO",
-        "url": "https://habr.com/ru/articles/1122406/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122406"
+        "title": "Хотел просто посмотреть кино, а написал свой плеер",
+        "url": "https://habr.com/ru/articles/1122482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122482"
       },
       {
-        "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
-        "url": "https://habr.com/ru/articles/1122402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122402"
+        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+        "url": "https://habr.com/ru/articles/1122478/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122478"
       },
       {
-        "title": "Фронтенд жив или некорректные поведения в Angular",
-        "url": "https://habr.com/ru/articles/1122396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122396"
+        "title": "Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust",
+        "url": "https://habr.com/ru/articles/1122474/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122474"
       },
       {
-        "title": "Синдром незаменимости",
-        "url": "https://habr.com/ru/articles/1122400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122400"
+        "title": "Решение сложных задач доступными локальными моделями (возможно?)",
+        "url": "https://habr.com/ru/articles/1122472/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122472"
       }
     ],
     "tproger": [
       {
+        "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
+        "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
+      },
+      {
+        "title": "Opus 5.5 отказывается работать с ML-кодом для биологии, жалуется учёный",
+        "url": "https://tproger.ru/news/opus-5-5-otkazyvaetsya-rabotat-s-ml-kodom-dlya-biologii-zhaluetsya"
+      },
+      {
+        "title": "Команда из России подтвердила домен в ChatGPT, но застряла на Persona",
+        "url": "https://tproger.ru/news/komanda-iz-rossii-podtverdila-domen-v-chatgpt-no-zastryala-na-pe"
+      },
+      {
+        "title": "Google добавила в Googlebook режим Apps Lab для запуска Linux-программ",
+        "url": "https://tproger.ru/news/google-dobavila-v-googlebook-rezhim-apps-lab-dlya-zapuska-linux-pr"
+      },
+      {
         "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
         "url": "https://tproger.ru/news/eks-sotrudniki-openai-i-anthropic-zayavili-chto-bezopasnost-ustu"
-      },
-      {
-        "title": "Systemd 263 вышел с первым компонентом на Rust, код на Си остаётся",
-        "url": "https://tproger.ru/news/systemd-263-vywel-s-pervym-komponentom-na-rust-kod-na-si-ostayot"
-      },
-      {
-        "title": "Фейковое собеседование разработчика привело к утечке данных 1Password",
-        "url": "https://tproger.ru/news/fejkovoe-sobesedovanie-razrabotchika-privelo-k-utechke-dannyh-1pas"
-      },
-      {
-        "title": "GitLab.com начал принимать постквантовые SSH-ключи для работы с Git",
-        "url": "https://tproger.ru/news/gitlab-com-nachal-prinimat-postkvantovye-ssh-klyuchi-dlya-raboty-s"
-      },
-      {
-        "title": "Трекеры остались на 42% сайтов, где сработала кнопка «Reject all»",
-        "url": "https://tproger.ru/news/trekery-ostalis-na-42-sajtov-gde-srabotala-knopka-reject-all"
       }
     ]
   },
-  "summary": "Сводка digest-20261219-1628: Самара -2.2°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261219-2050: Самара -3.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
