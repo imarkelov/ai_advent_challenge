@@ -1,66 +1,5 @@
 [
   {
-    "id": "digest-20261106-1341",
-    "generated_at": "2026-11-06T13:41:29Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.0,
-      "feels_like_c": -1.1,
-      "description": "Пасмурно",
-      "wind_ms": 6.9
-    },
-    "news": {
-      "vc.ru": {
-        "error": "The read operation timed out"
-      },
-      "habr": [
-        {
-          "title": "Perfscale news #18. CLI Агенты, thresholds с остановкой и OTEL метрики",
-          "url": "https://habr.com/ru/news/1104124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104124"
-        },
-        {
-          "title": "Le GPT Fat, 10 000 агентов и задача Навье — Стокса",
-          "url": "https://habr.com/ru/companies/cloud4y/news/1104610/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104610"
-        },
-        {
-          "title": "Кибербезопасность как стратегия: строим киберустойчивость с топ-экспертами",
-          "url": "https://habr.com/ru/companies/infowatch/news/1104608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104608"
-        },
-        {
-          "title": "Tencent выпустила Hy4 — модель научили управлять компьютером через GUI и CLI",
-          "url": "https://habr.com/ru/companies/selectel/news/1104466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104466"
-        },
-        {
-          "title": "[45.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах",
-          "url": "https://habr.com/ru/companies/codescoring/news/1104596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104596"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как я, незрячий разработчик, организовал работу с ИИ-агентом: от задачи до проверенного результата",
-          "url": "https://tproger.ru/articles/kak-ya-nezryachij-razrabotchik-organizoval-rabotu-s-ii-agentom-ot"
-        },
-        {
-          "title": "Продукт в prod за 16 дней без строчки своего кода: как я вёл AI-агента в связке OpenSpec + Superpowers",
-          "url": "https://tproger.ru/articles/produkt-v-prod-za-16-dnej-bez-strochki-svoego-koda-kak-ya-vyol-ai"
-        },
-        {
-          "title": "Как научить HAProxy снижать на проблемный backend",
-          "url": "https://tproger.ru/articles/kak-nauchit-haproxy-snizhat-na-problemnyj-backend"
-        },
-        {
-          "title": "OSINT на минималках, или Как подружить ClickHouse, Neo4j, Qdrant и локальную LLM без штата дата-сайентистов",
-          "url": "https://tproger.ru/articles/osint-na-minimalkah-ili-kak-podruzhit-clickhouse-neo4j-qdrant"
-        },
-        {
-          "title": "Gemini Omni 1.2 Flash: Google удлинила клипы до 15 секунд и снизила цену на 30%",
-          "url": "https://tproger.ru/news/gemini-omni-1-2-flash-google-udlinila-klipy-do-15-sekund-i-sniz"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261106-1341: Самара 2.0°C, Пасмурно; новостей: 10 (vc.ru error, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261106-2240",
     "generated_at": "2026-11-06T22:40:25Z",
     "weather": {
@@ -7592,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261219-0345: Самара -4.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261219-1126",
+    "generated_at": "2026-12-19T11:26:55Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -1.9,
+      "feels_like_c": -5.6,
+      "description": "Пасмурно",
+      "wind_ms": 7.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
+          "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+          "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        },
+        {
+          "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+          "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Надёжность PS5 проверяют в испытаниях на экстремальные температуры, загрязнение пылью и воздействие сигаретного дыма",
+          "url": "https://habr.com/ru/articles/1122360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122360"
+        },
+        {
+          "title": "Kora v2: как я научил русскоязычную модель ловить RVC и flow-matching дипфейки в условиях плохой связи",
+          "url": "https://habr.com/ru/articles/1122358/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122358"
+        },
+        {
+          "title": "Блюда из Италии, ставшие визитными карточками страны и защищенные с помощью географических указаний",
+          "url": "https://habr.com/ru/companies/onlinepatent/articles/1122354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122354"
+        },
+        {
+          "title": "До свидания, пластик: исследователи вырастили суперматериал, сравнимый по прочности с металлами",
+          "url": "https://habr.com/ru/articles/1122244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122244"
+        },
+        {
+          "title": "Plasm с Qwen4 на Radeon 8060S. Сколько времени сэкономят 95 токенов в секунду?",
+          "url": "https://habr.com/ru/articles/1122336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122336"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Фейковое собеседование разработчика привело к утечке данных 1Password",
+          "url": "https://tproger.ru/news/fejkovoe-sobesedovanie-razrabotchika-privelo-k-utechke-dannyh-1pas"
+        },
+        {
+          "title": "GitLab.com начал принимать постквантовые SSH-ключи для работы с Git",
+          "url": "https://tproger.ru/news/gitlab-com-nachal-prinimat-postkvantovye-ssh-klyuchi-dlya-raboty-s"
+        },
+        {
+          "title": "Трекеры остались на 42% сайтов, где сработала кнопка «Reject all»",
+          "url": "https://tproger.ru/news/trekery-ostalis-na-42-sajtov-gde-srabotala-knopka-reject-all"
+        },
+        {
+          "title": "Нил Нанда ушёл из Google и призвал замедлить разработку ИИ",
+          "url": "https://tproger.ru/news/nil-nanda-uwyol-iz-google-i-prizval-zamedlit-razrabotku-ii"
+        },
+        {
+          "title": "Geomys строит Magnolia: бесплатный УЦ для постквантовых TLS-сертификатов",
+          "url": "https://tproger.ru/news/geomys-stroit-magnolia-besplatnyj-uc-dlya-postkvantovyh-tls-sert"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261219-1126: Самара -1.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

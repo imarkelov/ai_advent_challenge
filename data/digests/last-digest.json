@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261219-0345",
-  "generated_at": "2026-12-19T03:45:12Z",
+  "id": "digest-20261219-1126",
+  "generated_at": "2026-12-19T11:26:55Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -4.7,
-    "feels_like_c": -9.0,
+    "temp_c": -1.9,
+    "feels_like_c": -5.6,
     "description": "Пасмурно",
-    "wind_ms": 10.0
+    "wind_ms": 7.4
   },
   "news": {
     "vc.ru": [
@@ -15,66 +15,66 @@
         "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
       },
       {
-        "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
-        "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
+        "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
       },
       {
-        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
-        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+        "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
       },
       {
         "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
         "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
       },
       {
-        "title": "Wildberries добавил в мессенджер WB Chat «кружочки», «Истории», отложенную отправку сообщений и ИИ-бота",
-        "url": "https://vc.ru/services/3332802-obnovlenie-wb-chat-ot-wildberries?from=rss"
+        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
+        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Хаос в «железной» логике",
-        "url": "https://habr.com/ru/articles/1121482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121482"
+        "title": "Надёжность PS5 проверяют в испытаниях на экстремальные температуры, загрязнение пылью и воздействие сигаретного дыма",
+        "url": "https://habr.com/ru/articles/1122360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122360"
       },
       {
-        "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
-        "url": "https://habr.com/ru/articles/1121674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121674"
+        "title": "Kora v2: как я научил русскоязычную модель ловить RVC и flow-matching дипфейки в условиях плохой связи",
+        "url": "https://habr.com/ru/articles/1122358/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122358"
       },
       {
-        "title": "АИ: конец математики, программирования, науки: и о сингулярности",
-        "url": "https://habr.com/ru/articles/1122260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122260"
+        "title": "Блюда из Италии, ставшие визитными карточками страны и защищенные с помощью географических указаний",
+        "url": "https://habr.com/ru/companies/onlinepatent/articles/1122354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122354"
       },
       {
-        "title": "Операционная система — от начала до конца",
-        "url": "https://habr.com/ru/articles/1122258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122258"
+        "title": "До свидания, пластик: исследователи вырастили суперматериал, сравнимый по прочности с металлами",
+        "url": "https://habr.com/ru/articles/1122244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122244"
       },
       {
-        "title": "Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет",
-        "url": "https://habr.com/ru/articles/1122256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122256"
+        "title": "Plasm с Qwen4 на Radeon 8060S. Сколько времени сэкономят 95 токенов в секунду?",
+        "url": "https://habr.com/ru/articles/1122336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122336"
       }
     ],
     "tproger": [
       {
-        "title": "Anthropic научила Claude Code разговаривать, а Opus 5.6 остаётся слухом",
-        "url": "https://tproger.ru/news/anthropic-nauchila-claude-code-razgovarivat-a-opus-5-6-ostayotsya"
+        "title": "Фейковое собеседование разработчика привело к утечке данных 1Password",
+        "url": "https://tproger.ru/news/fejkovoe-sobesedovanie-razrabotchika-privelo-k-utechke-dannyh-1pas"
       },
       {
-        "title": "Вышла открытая Muse Glimmer 1.5 для кодинг-агентов на одной видеокарте",
-        "url": "https://tproger.ru/news/vywla-otkrytaya-muse-glimmer-1-5-dlya-koding-agentov-na-odnoj-vide"
+        "title": "GitLab.com начал принимать постквантовые SSH-ключи для работы с Git",
+        "url": "https://tproger.ru/news/gitlab-com-nachal-prinimat-postkvantovye-ssh-klyuchi-dlya-raboty-s"
       },
       {
-        "title": "OpenAI выпустила Skydive для Windows и дала Plus до часа в неделю бесплатно",
-        "url": "https://tproger.ru/news/openai-vypustila-skydive-dlya-windows-i-dala-plus-do-chasa-v-nedel"
+        "title": "Трекеры остались на 42% сайтов, где сработала кнопка «Reject all»",
+        "url": "https://tproger.ru/news/trekery-ostalis-na-42-sajtov-gde-srabotala-knopka-reject-all"
       },
       {
-        "title": "Google выпустила Gemini Helium с бесплатным доступом и ценой Hydrogen",
-        "url": "https://tproger.ru/news/google-vypustila-gemini-helium-s-besplatnym-dostupom-i-cenoj-hyd"
+        "title": "Нил Нанда ушёл из Google и призвал замедлить разработку ИИ",
+        "url": "https://tproger.ru/news/nil-nanda-uwyol-iz-google-i-prizval-zamedlit-razrabotku-ii"
       },
       {
-        "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
-        "url": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono"
+        "title": "Geomys строит Magnolia: бесплатный УЦ для постквантовых TLS-сертификатов",
+        "url": "https://tproger.ru/news/geomys-stroit-magnolia-besplatnyj-uc-dlya-postkvantovyh-tls-sert"
       }
     ]
   },
-  "summary": "Сводка digest-20261219-0345: Самара -4.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261219-1126: Самара -1.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
