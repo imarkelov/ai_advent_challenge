@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261218-2132",
-  "generated_at": "2026-12-18T21:32:54Z",
+  "id": "digest-20261219-0345",
+  "generated_at": "2026-12-19T03:45:12Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.6,
-    "feels_like_c": -10.6,
-    "description": "Небольшой снег",
-    "wind_ms": 13.6
+    "temp_c": -4.7,
+    "feels_like_c": -9.0,
+    "description": "Пасмурно",
+    "wind_ms": 10.0
   },
   "news": {
     "vc.ru": [
@@ -33,27 +33,39 @@
     ],
     "habr": [
       {
-        "title": "Sound-машина: многофункциональная модель вычислений",
-        "url": "https://habr.com/ru/articles/1122236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122236"
+        "title": "Хаос в «железной» логике",
+        "url": "https://habr.com/ru/articles/1121482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121482"
       },
       {
-        "title": "Локальный инференс: sherpa-onnx для русской речи и LiteRT-LM против llama.cpp",
-        "url": "https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122146"
+        "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
+        "url": "https://habr.com/ru/articles/1121674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121674"
       },
       {
-        "title": "Перекидные часы на ESP32",
-        "url": "https://habr.com/ru/articles/1122220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122220"
+        "title": "АИ: конец математики, программирования, науки: и о сингулярности",
+        "url": "https://habr.com/ru/articles/1122260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122260"
       },
       {
-        "title": "Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет",
-        "url": "https://habr.com/ru/articles/1122176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122176"
+        "title": "Операционная система — от начала до конца",
+        "url": "https://habr.com/ru/articles/1122258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122258"
       },
       {
-        "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
-        "url": "https://habr.com/ru/articles/1122210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122210"
+        "title": "Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет",
+        "url": "https://habr.com/ru/articles/1122256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122256"
       }
     ],
     "tproger": [
+      {
+        "title": "Anthropic научила Claude Code разговаривать, а Opus 5.6 остаётся слухом",
+        "url": "https://tproger.ru/news/anthropic-nauchila-claude-code-razgovarivat-a-opus-5-6-ostayotsya"
+      },
+      {
+        "title": "Вышла открытая Muse Glimmer 1.5 для кодинг-агентов на одной видеокарте",
+        "url": "https://tproger.ru/news/vywla-otkrytaya-muse-glimmer-1-5-dlya-koding-agentov-na-odnoj-vide"
+      },
+      {
+        "title": "OpenAI выпустила Skydive для Windows и дала Plus до часа в неделю бесплатно",
+        "url": "https://tproger.ru/news/openai-vypustila-skydive-dlya-windows-i-dala-plus-do-chasa-v-nedel"
+      },
       {
         "title": "Google выпустила Gemini Helium с бесплатным доступом и ценой Hydrogen",
         "url": "https://tproger.ru/news/google-vypustila-gemini-helium-s-besplatnym-dostupom-i-cenoj-hyd"
@@ -61,20 +73,8 @@
       {
         "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
         "url": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono"
-      },
-      {
-        "title": "Российские облачные платформы для бизнеса: сравнение на 2027 год",
-        "url": "https://tproger.ru/articles/rossijskie-oblachnye-platformy-dlya-biznesa-sravnenie-na-2027-god"
-      },
-      {
-        "title": "Bluetooth на хакинтоше: что купить и как подключить",
-        "url": "https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit"
-      },
-      {
-        "title": "Форму заполнил ИИ-агент: пустое имя его остановило, согласие с офертой — нет",
-        "url": "https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o"
       }
     ]
   },
-  "summary": "Сводка digest-20261218-2132: Самара -5.6°C, Небольшой снег; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261219-0345: Самара -4.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
