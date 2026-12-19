@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261106-2240",
-    "generated_at": "2026-11-06T22:40:25Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 1.9,
-      "feels_like_c": -0.9,
-      "description": "Пасмурно",
-      "wind_ms": 6.1
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«К сожалению, облачная инфраструктура уничтожена, строим заново»: хостинг-провайдер Beget рассказал о восстановлении работы после кибератаки",
-          "url": "https://vc.ru/services/3240059-vosstanovlenie-hostinga-beget-posle-kiberataki?from=rss"
-        },
-        {
-          "title": "WP: после победы на промежуточных выборах в Конгресс США демократы готовят волну расследований против ИТ-компаний — первыми под удар попадут Apple, Meta* и SpaceXAI",
-          "url": "https://vc.ru/legal/3239709-demokraty-ssha-rassledovaniya-protiv-apple-meta-i-spacexai?from=rss"
-        },
-        {
-          "title": "ЦБ разрешит российским биржам торговать биткоином, Ethereum и USDT с 17 ноября 2026 года",
-          "url": "https://vc.ru/crypto/3239814-cb-razreshit-torgovlyu-bitkoinom-ethereum-i-usdt?from=rss"
-        },
-        {
-          "title": "Sony выпустила проводные ретронаушники MDR-3R за $60",
-          "url": "https://vc.ru/tech/3239028-sony-vypustila-retro-naushniki-mdr-3r?from=rss"
-        },
-        {
-          "title": "В соцсетях раскритиковали рекламу Dior за «ИИ-артефакты» в мультфильме, «нарисованном от руки» французскими художниками",
-          "url": "https://vc.ru/marketing/3238963-reklama-dior-podverglas-kritike-za-ii-artefakty-v-multfilme?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "OpenAI сбрасывает режим «размышлений» ChatGPT с High на Medium",
-          "url": "https://habr.com/ru/news/1104738/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104738"
-        },
-        {
-          "title": "Beget: восстановили всё, что можно было вернуть быстро, запущено более 60% хостинга, облачная инфраструктура уничтожена",
-          "url": "https://habr.com/ru/news/1104698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104698"
-        },
-        {
-          "title": "METR: ИИ ускорил разработку моделей Anthropic почти вдвое",
-          "url": "https://habr.com/ru/companies/bothub/news/1104694/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104694"
-        },
-        {
-          "title": "Максимальная скидка года на курсы Яндекс Практикума",
-          "url": "https://habr.com/ru/companies/yandex_praktikum/news/1104680/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104680"
-        },
-        {
-          "title": "Обновление FurMark 2.11 расширило базу графических чипов и улучшило мониторинг температур",
-          "url": "https://habr.com/ru/companies/selectel/news/1104530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104530"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Кодинг-агенты научились переносить сессии и работать в фоне",
-          "url": "https://tproger.ru/news/koding-agenty-nauchilis-perenosit-sessii-i-rabotat-v-fone"
-        },
-        {
-          "title": "Cursor научил агента публиковать веб-приложения с базой и входом",
-          "url": "https://tproger.ru/news/cursor-nauchil-agenta-publikovat-veb-prilozheniya-s-bazoj-i-vhodom"
-        },
-        {
-          "title": "Как я, незрячий разработчик, организовал работу с ИИ-агентом: от задачи до проверенного результата",
-          "url": "https://tproger.ru/articles/kak-ya-nezryachij-razrabotchik-organizoval-rabotu-s-ii-agentom-ot"
-        },
-        {
-          "title": "Продукт в prod за 16 дней без строчки своего кода: как я вёл AI-агента в связке OpenSpec + Superpowers",
-          "url": "https://tproger.ru/articles/produkt-v-prod-za-16-dnej-bez-strochki-svoego-koda-kak-ya-vyol-ai"
-        },
-        {
-          "title": "Как научить HAProxy снижать на проблемный backend",
-          "url": "https://tproger.ru/articles/kak-nauchit-haproxy-snizhat-na-problemnyj-backend"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261106-2240: Самара 1.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261107-0429",
     "generated_at": "2026-11-07T04:29:02Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261219-1126: Самара -1.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261219-1628",
+    "generated_at": "2026-12-19T16:28:36Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -2.2,
+      "feels_like_c": -5.6,
+      "description": "Пасмурно",
+      "wind_ms": 5.1
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
+          "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
+          "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
+        },
+        {
+          "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+          "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Как мне сорвало башню от вайбкодинга",
+          "url": "https://habr.com/ru/articles/1122414/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122414"
+        },
+        {
+          "title": "Записки нейроманта №02. Насколько же проще стали SEO и GEO",
+          "url": "https://habr.com/ru/articles/1122406/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122406"
+        },
+        {
+          "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
+          "url": "https://habr.com/ru/articles/1122402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122402"
+        },
+        {
+          "title": "Фронтенд жив или некорректные поведения в Angular",
+          "url": "https://habr.com/ru/articles/1122396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122396"
+        },
+        {
+          "title": "Синдром незаменимости",
+          "url": "https://habr.com/ru/articles/1122400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122400"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
+          "url": "https://tproger.ru/news/eks-sotrudniki-openai-i-anthropic-zayavili-chto-bezopasnost-ustu"
+        },
+        {
+          "title": "Systemd 263 вышел с первым компонентом на Rust, код на Си остаётся",
+          "url": "https://tproger.ru/news/systemd-263-vywel-s-pervym-komponentom-na-rust-kod-na-si-ostayot"
+        },
+        {
+          "title": "Фейковое собеседование разработчика привело к утечке данных 1Password",
+          "url": "https://tproger.ru/news/fejkovoe-sobesedovanie-razrabotchika-privelo-k-utechke-dannyh-1pas"
+        },
+        {
+          "title": "GitLab.com начал принимать постквантовые SSH-ключи для работы с Git",
+          "url": "https://tproger.ru/news/gitlab-com-nachal-prinimat-postkvantovye-ssh-klyuchi-dlya-raboty-s"
+        },
+        {
+          "title": "Трекеры остались на 42% сайтов, где сработала кнопка «Reject all»",
+          "url": "https://tproger.ru/news/trekery-ostalis-na-42-sajtov-gde-srabotala-knopka-reject-all"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261219-1628: Самара -2.2°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

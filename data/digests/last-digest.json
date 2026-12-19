@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261219-1126",
-  "generated_at": "2026-12-19T11:26:55Z",
+  "id": "digest-20261219-1628",
+  "generated_at": "2026-12-19T16:28:36Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -1.9,
+    "temp_c": -2.2,
     "feels_like_c": -5.6,
     "description": "Пасмурно",
-    "wind_ms": 7.4
+    "wind_ms": 5.1
   },
   "news": {
     "vc.ru": [
@@ -15,45 +15,53 @@
         "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
       },
       {
-        "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
-        "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
+        "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
+        "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
       },
       {
         "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
         "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
       },
       {
-        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
-        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
+        "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
+        "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
       },
       {
-        "title": "Forbes: по мнению юристов, недавние списания за подписки «Яндекса», которые пользователи не оформляли, могут нарушать законы о персональных данных и защите прав потребителей",
-        "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss"
+        "title": "«ВКонтакте»: выручка авторов от монетизации через «VK Донат» составила 3,6 млрд рублей по итогам 2026 года — в полтора раза больше год к году",
+        "url": "https://vc.ru/social/3332298-monetizaciya-avtorov-vkontakte-vk-donat?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Надёжность PS5 проверяют в испытаниях на экстремальные температуры, загрязнение пылью и воздействие сигаретного дыма",
-        "url": "https://habr.com/ru/articles/1122360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122360"
+        "title": "Как мне сорвало башню от вайбкодинга",
+        "url": "https://habr.com/ru/articles/1122414/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122414"
       },
       {
-        "title": "Kora v2: как я научил русскоязычную модель ловить RVC и flow-matching дипфейки в условиях плохой связи",
-        "url": "https://habr.com/ru/articles/1122358/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122358"
+        "title": "Записки нейроманта №02. Насколько же проще стали SEO и GEO",
+        "url": "https://habr.com/ru/articles/1122406/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122406"
       },
       {
-        "title": "Блюда из Италии, ставшие визитными карточками страны и защищенные с помощью географических указаний",
-        "url": "https://habr.com/ru/companies/onlinepatent/articles/1122354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122354"
+        "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
+        "url": "https://habr.com/ru/articles/1122402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122402"
       },
       {
-        "title": "До свидания, пластик: исследователи вырастили суперматериал, сравнимый по прочности с металлами",
-        "url": "https://habr.com/ru/articles/1122244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122244"
+        "title": "Фронтенд жив или некорректные поведения в Angular",
+        "url": "https://habr.com/ru/articles/1122396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122396"
       },
       {
-        "title": "Plasm с Qwen4 на Radeon 8060S. Сколько времени сэкономят 95 токенов в секунду?",
-        "url": "https://habr.com/ru/articles/1122336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122336"
+        "title": "Синдром незаменимости",
+        "url": "https://habr.com/ru/articles/1122400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122400"
       }
     ],
     "tproger": [
+      {
+        "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
+        "url": "https://tproger.ru/news/eks-sotrudniki-openai-i-anthropic-zayavili-chto-bezopasnost-ustu"
+      },
+      {
+        "title": "Systemd 263 вышел с первым компонентом на Rust, код на Си остаётся",
+        "url": "https://tproger.ru/news/systemd-263-vywel-s-pervym-komponentom-na-rust-kod-na-si-ostayot"
+      },
       {
         "title": "Фейковое собеседование разработчика привело к утечке данных 1Password",
         "url": "https://tproger.ru/news/fejkovoe-sobesedovanie-razrabotchika-privelo-k-utechke-dannyh-1pas"
@@ -65,16 +73,8 @@
       {
         "title": "Трекеры остались на 42% сайтов, где сработала кнопка «Reject all»",
         "url": "https://tproger.ru/news/trekery-ostalis-na-42-sajtov-gde-srabotala-knopka-reject-all"
-      },
-      {
-        "title": "Нил Нанда ушёл из Google и призвал замедлить разработку ИИ",
-        "url": "https://tproger.ru/news/nil-nanda-uwyol-iz-google-i-prizval-zamedlit-razrabotku-ii"
-      },
-      {
-        "title": "Geomys строит Magnolia: бесплатный УЦ для постквантовых TLS-сертификатов",
-        "url": "https://tproger.ru/news/geomys-stroit-magnolia-besplatnyj-uc-dlya-postkvantovyh-tls-sert"
       }
     ]
   },
-  "summary": "Сводка digest-20261219-1126: Самара -1.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261219-1628: Самара -2.2°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
