@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261107-1223",
-    "generated_at": "2026-11-07T12:23:14Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.3,
-      "feels_like_c": -0.9,
-      "description": "Преимущественно ясно",
-      "wind_ms": 6.2
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«К сожалению, облачная инфраструктура уничтожена, строим заново»: хостинг-провайдер Beget рассказал о восстановлении работы после кибератаки",
-          "url": "https://vc.ru/services/3240059-vosstanovlenie-hostinga-beget-posle-kiberataki?from=rss"
-        },
-        {
-          "title": "День 1718: на бывшем заводе Huyndai начали сборку автомобилей российского бренда Votour, Путин передал во временное управление ещё три компании японской JTI",
-          "url": "https://vc.ru/money/3240901-sborka-avtomobiley-votour-na-zavode-hyundai?from=rss"
-        },
-        {
-          "title": "WP: после победы на промежуточных выборах в Конгресс США демократы готовят волну расследований против ИТ-компаний — первыми под удар попадут Apple, Meta* и SpaceXAI",
-          "url": "https://vc.ru/legal/3239709-demokraty-ssha-rassledovaniya-protiv-apple-meta-i-spacexai?from=rss"
-        },
-        {
-          "title": "ЦБ разрешит российским биржам торговать биткоином, Ethereum и USDT с 17 ноября 2026 года",
-          "url": "https://vc.ru/crypto/3239814-cb-razreshit-torgovlyu-bitkoinom-ethereum-i-usdt?from=rss"
-        },
-        {
-          "title": "Сбой у «Ozon Банка»: не работает приложение, пользователи жалуются на проблемы с оплатой покупок",
-          "url": "https://vc.ru/money/3239046-sboj-ozon-banka-problemy-s-prilozheniem?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Исследование: компании массово запускают процесс «ИИ‑рикошета»",
-          "url": "https://habr.com/ru/news/1104866/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104866"
-        },
-        {
-          "title": "Альтман опроверг свои слова о необходимости отбирания оперативной памяти у пользователей",
-          "url": "https://habr.com/ru/news/1104860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104860"
-        },
-        {
-          "title": "В приложении Nvidia App появилась настройка приоритета GPU",
-          "url": "https://habr.com/ru/news/1104856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104856"
-        },
-        {
-          "title": "Проблему Microsoft с изменением часовых поясов в Канаде можно решить только вручную",
-          "url": "https://habr.com/ru/news/1104850/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104850"
-        },
-        {
-          "title": "Разработчик отозвал лицензию на заставку с аквариумом для Roku OS после её продажи Fox",
-          "url": "https://habr.com/ru/news/1104842/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104842"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Кодинг-агенты научились переносить сессии и работать в фоне",
-          "url": "https://tproger.ru/news/koding-agenty-nauchilis-perenosit-sessii-i-rabotat-v-fone"
-        },
-        {
-          "title": "Cursor научил агента публиковать веб-приложения с базой и входом",
-          "url": "https://tproger.ru/news/cursor-nauchil-agenta-publikovat-veb-prilozheniya-s-bazoj-i-vhodom"
-        },
-        {
-          "title": "Как я, незрячий разработчик, организовал работу с ИИ-агентом: от задачи до проверенного результата",
-          "url": "https://tproger.ru/articles/kak-ya-nezryachij-razrabotchik-organizoval-rabotu-s-ii-agentom-ot"
-        },
-        {
-          "title": "Продукт в prod за 16 дней без строчки своего кода: как я вёл AI-агента в связке OpenSpec + Superpowers",
-          "url": "https://tproger.ru/articles/produkt-v-prod-za-16-dnej-bez-strochki-svoego-koda-kak-ya-vyol-ai"
-        },
-        {
-          "title": "Как научить HAProxy снижать на проблемный backend",
-          "url": "https://tproger.ru/articles/kak-nauchit-haproxy-snizhat-na-problemnyj-backend"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261107-1223: Самара 2.3°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261107-2124",
     "generated_at": "2026-11-07T21:24:20Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261219-2050: Самара -3.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261220-0331",
+    "generated_at": "2026-12-20T03:31:25Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -8.4,
+      "feels_like_c": -12.3,
+      "description": "Переменная облачность",
+      "wind_ms": 4.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
+          "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+        },
+        {
+          "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
+          "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
+        },
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        },
+        {
+          "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
+          "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "[Перевод] Карты Уордли. Глава 4 «Доктрина»",
+          "url": "https://habr.com/ru/articles/1122540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122540"
+        },
+        {
+          "title": "Кедр 2.0: Как я перестал бояться нажать «Старт»",
+          "url": "https://habr.com/ru/articles/1122536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122536"
+        },
+        {
+          "title": "Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку",
+          "url": "https://habr.com/ru/articles/1122534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122534"
+        },
+        {
+          "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+          "url": "https://habr.com/ru/articles/1122532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122532"
+        },
+        {
+          "title": "Что именно мы посчитали, когда получили 100 кВт",
+          "url": "https://habr.com/ru/articles/1122530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122530"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
+          "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
+        },
+        {
+          "title": "Opus 5.5 отказывается работать с ML-кодом для биологии, жалуется учёный",
+          "url": "https://tproger.ru/news/opus-5-5-otkazyvaetsya-rabotat-s-ml-kodom-dlya-biologii-zhaluetsya"
+        },
+        {
+          "title": "Команда из России подтвердила домен в ChatGPT, но застряла на Persona",
+          "url": "https://tproger.ru/news/komanda-iz-rossii-podtverdila-domen-v-chatgpt-no-zastryala-na-pe"
+        },
+        {
+          "title": "Google добавила в Googlebook режим Apps Lab для запуска Linux-программ",
+          "url": "https://tproger.ru/news/google-dobavila-v-googlebook-rezhim-apps-lab-dlya-zapuska-linux-pr"
+        },
+        {
+          "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
+          "url": "https://tproger.ru/news/eks-sotrudniki-openai-i-anthropic-zayavili-chto-bezopasnost-ustu"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261220-0331: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

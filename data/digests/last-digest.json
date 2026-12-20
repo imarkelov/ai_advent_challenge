@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261219-2050",
-  "generated_at": "2026-12-19T20:50:52Z",
+  "id": "digest-20261220-0331",
+  "generated_at": "2026-12-20T03:31:25Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -3.1,
-    "feels_like_c": -6.6,
+    "temp_c": -8.4,
+    "feels_like_c": -12.3,
     "description": "Переменная облачность",
-    "wind_ms": 4.6
+    "wind_ms": 4.0
   },
   "news": {
     "vc.ru": [
@@ -33,24 +33,24 @@
     ],
     "habr": [
       {
-        "title": "Эталон один, вариантов много",
-        "url": "https://habr.com/ru/articles/1122484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122484"
+        "title": "[Перевод] Карты Уордли. Глава 4 «Доктрина»",
+        "url": "https://habr.com/ru/articles/1122540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122540"
       },
       {
-        "title": "Хотел просто посмотреть кино, а написал свой плеер",
-        "url": "https://habr.com/ru/articles/1122482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122482"
+        "title": "Кедр 2.0: Как я перестал бояться нажать «Старт»",
+        "url": "https://habr.com/ru/articles/1122536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122536"
       },
       {
-        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
-        "url": "https://habr.com/ru/articles/1122478/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122478"
+        "title": "Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку",
+        "url": "https://habr.com/ru/articles/1122534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122534"
       },
       {
-        "title": "Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust",
-        "url": "https://habr.com/ru/articles/1122474/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122474"
+        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+        "url": "https://habr.com/ru/articles/1122532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122532"
       },
       {
-        "title": "Решение сложных задач доступными локальными моделями (возможно?)",
-        "url": "https://habr.com/ru/articles/1122472/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122472"
+        "title": "Что именно мы посчитали, когда получили 100 кВт",
+        "url": "https://habr.com/ru/articles/1122530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122530"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261219-2050: Самара -3.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261220-0331: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
