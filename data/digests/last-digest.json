@@ -1,22 +1,22 @@
 {
-  "id": "digest-20261220-1645",
-  "generated_at": "2026-12-20T16:45:53Z",
+  "id": "digest-20261220-2102",
+  "generated_at": "2026-12-20T21:02:34Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -9.9,
-    "feels_like_c": -14.1,
-    "description": "Ясно",
-    "wind_ms": 5.1
+    "temp_c": -10.6,
+    "feels_like_c": -14.5,
+    "description": "Переменная облачность",
+    "wind_ms": 2.9
   },
   "news": {
     "vc.ru": [
       {
-        "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
-        "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
-      },
-      {
         "title": "В Москве заработала оплата по биометрии в электробусах",
         "url": "https://vc.ru/transport/3338309-oplata-po-biometrii-v-elektrobusah-moskvy?from=rss"
+      },
+      {
+        "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
+        "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
       },
       {
         "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
@@ -33,27 +33,35 @@
     ],
     "habr": [
       {
-        "title": "Формальная верификация ПО стала почти автоматической",
-        "url": "https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122704"
+        "title": "От 1,28 квинтиллиона комбинаций к абсолютному нулю повторов: как я написал поэму из 1 198 слов и побил мировой рекорд",
+        "url": "https://habr.com/ru/articles/1122762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122762"
       },
       {
-        "title": "Осёл с ключом: как я доставал свой PPPoE-пароль из GPON-роутера и отлаживал чужой логин вслепую",
-        "url": "https://habr.com/ru/articles/1122702/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122702"
+        "title": "ИИ убивает рынок труда. Подебажим?",
+        "url": "https://habr.com/ru/articles/1122758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122758"
       },
       {
-        "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
-        "url": "https://habr.com/ru/articles/1122698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122698"
+        "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+        "url": "https://habr.com/ru/articles/1122756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122756"
       },
       {
-        "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
-        "url": "https://habr.com/ru/articles/1122692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122692"
+        "title": "8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX",
+        "url": "https://habr.com/ru/articles/1122314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122314"
       },
       {
-        "title": "Почему вы никогда не узнаете, что сверхразум уже здесь",
-        "url": "https://habr.com/ru/articles/1122678/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122678"
+        "title": "Президенту дадут право регулировать информацию и связь",
+        "url": "https://habr.com/ru/articles/1122750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122750"
       }
     ],
     "tproger": [
+      {
+        "title": "В топ Hugging Face вошла модель на 27 млрд параметров в файле на 6 ГБ",
+        "url": "https://tproger.ru/news/v-top-hugging-face-vowla-model-na-27-mlrd-parametrov-v-fajle-na"
+      },
+      {
+        "title": "Compiler Explorer взломали: GPU-нода атакующих стоила проекту $700",
+        "url": "https://tproger.ru/news/compiler-explorer-vzlomali-gpu-noda-atakuyushhih-stoila-proektu-7"
+      },
       {
         "title": "MAX просит отключить автоблокировку Samsung ради обновления",
         "url": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya"
@@ -65,16 +73,8 @@
       {
         "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
         "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
-      },
-      {
-        "title": "Opus 5.5 отказывается работать с ML-кодом для биологии, жалуется учёный",
-        "url": "https://tproger.ru/news/opus-5-5-otkazyvaetsya-rabotat-s-ml-kodom-dlya-biologii-zhaluetsya"
-      },
-      {
-        "title": "Команда из России подтвердила домен в ChatGPT, но застряла на Persona",
-        "url": "https://tproger.ru/news/komanda-iz-rossii-podtverdila-domen-v-chatgpt-no-zastryala-na-pe"
       }
     ]
   },
-  "summary": "Сводка digest-20261220-1645: Самара -9.9°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261220-2102: Самара -10.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
