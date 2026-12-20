@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261220-0331",
-  "generated_at": "2026-12-20T03:31:25Z",
+  "id": "digest-20261220-1135",
+  "generated_at": "2026-12-20T11:35:39Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.4,
-    "feels_like_c": -12.3,
+    "temp_c": -5.3,
+    "feels_like_c": -9.0,
     "description": "Переменная облачность",
-    "wind_ms": 4.0
+    "wind_ms": 4.1
   },
   "news": {
     "vc.ru": [
@@ -19,41 +19,49 @@
         "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
       },
       {
+        "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
+        "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
+      },
+      {
         "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
         "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
       },
       {
         "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
         "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
-      },
-      {
-        "title": "ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% годовых",
-        "url": "https://vc.ru/money/3332533-cb-sohranil-klyuchevuyu-stavku-14?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "[Перевод] Карты Уордли. Глава 4 «Доктрина»",
-        "url": "https://habr.com/ru/articles/1122540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122540"
+        "title": "Персональные данные и ВКонтакте: Хотите потерять?",
+        "url": "https://habr.com/ru/articles/1122606/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122606"
       },
       {
-        "title": "Кедр 2.0: Как я перестал бояться нажать «Старт»",
-        "url": "https://habr.com/ru/articles/1122536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122536"
+        "title": "Не ешьте розовый снег",
+        "url": "https://habr.com/ru/articles/1122542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122542"
       },
       {
-        "title": "Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку",
-        "url": "https://habr.com/ru/articles/1122534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122534"
+        "title": "Один бинарник, два ответа. Изобретаем бинарный формат",
+        "url": "https://habr.com/ru/articles/1122604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122604"
       },
       {
-        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
-        "url": "https://habr.com/ru/articles/1122532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122532"
+        "title": "Луна, вампиры и их фамильяры, или волшебная таблетка ИИ",
+        "url": "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600"
       },
       {
-        "title": "Что именно мы посчитали, когда получили 100 кВт",
-        "url": "https://habr.com/ru/articles/1122530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122530"
+        "title": "AnalystDays: ИИ для аналитиков уже повседневная технология",
+        "url": "https://habr.com/ru/articles/1122598/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122598"
       }
     ],
     "tproger": [
+      {
+        "title": "MAX просит отключить автоблокировку Samsung ради обновления",
+        "url": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya"
+      },
+      {
+        "title": "OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах",
+        "url": "https://tproger.ru/news/openai-zayavila-o-dokazatelstve-zadachi-tysyacheletiya-na-896-strani"
+      },
       {
         "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
         "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
@@ -65,16 +73,8 @@
       {
         "title": "Команда из России подтвердила домен в ChatGPT, но застряла на Persona",
         "url": "https://tproger.ru/news/komanda-iz-rossii-podtverdila-domen-v-chatgpt-no-zastryala-na-pe"
-      },
-      {
-        "title": "Google добавила в Googlebook режим Apps Lab для запуска Linux-программ",
-        "url": "https://tproger.ru/news/google-dobavila-v-googlebook-rezhim-apps-lab-dlya-zapuska-linux-pr"
-      },
-      {
-        "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
-        "url": "https://tproger.ru/news/eks-sotrudniki-openai-i-anthropic-zayavili-chto-bezopasnost-ustu"
       }
     ]
   },
-  "summary": "Сводка digest-20261220-0331: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261220-1135: Самара -5.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

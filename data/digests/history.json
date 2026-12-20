@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261107-2124",
-    "generated_at": "2026-11-07T21:24:20Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -0.1,
-      "feels_like_c": -2.8,
-      "description": "Преимущественно ясно",
-      "wind_ms": 3.2
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Медиахолдинг Fox закрыл сделку по покупке за $22 млрд производителя ТВ-приставок Roku",
-          "url": "https://vc.ru/media/3241222-fox-zavershil-pokupku-roku?from=rss"
-        },
-        {
-          "title": "«К сожалению, облачная инфраструктура уничтожена, строим заново»: хостинг-провайдер Beget рассказал о восстановлении работы после кибератаки",
-          "url": "https://vc.ru/services/3240059-vosstanovlenie-hostinga-beget-posle-kiberataki?from=rss"
-        },
-        {
-          "title": "День 1718: на бывшем заводе Huyndai начали сборку автомобилей российского бренда Votour, Путин передал во временное управление ещё три компании японской JTI",
-          "url": "https://vc.ru/money/3240901-sborka-avtomobiley-votour-na-zavode-hyundai?from=rss"
-        },
-        {
-          "title": "WP: после победы на промежуточных выборах в Конгресс США демократы готовят волну расследований против ИТ-компаний — первыми под удар попадут Apple, Meta* и SpaceXAI",
-          "url": "https://vc.ru/legal/3239709-demokraty-ssha-rassledovaniya-protiv-apple-meta-i-spacexai?from=rss"
-        },
-        {
-          "title": "ЦБ разрешит российским биржам торговать биткоином, Ethereum и USDT с 17 ноября 2026 года",
-          "url": "https://vc.ru/crypto/3239814-cb-razreshit-torgovlyu-bitkoinom-ethereum-i-usdt?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Вышла новая версия ShareX. Юзерам она не понравилась",
-          "url": "https://habr.com/ru/news/1104906/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104906"
-        },
-        {
-          "title": "Выпуск Sigil 2.8.5 — открытого мультиплатформенного редактора электронных книг в формате ePub",
-          "url": "https://habr.com/ru/news/1104246/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104246"
-        },
-        {
-          "title": "Исследование: компании массово запускают процесс «ИИ‑рикошета»",
-          "url": "https://habr.com/ru/news/1104866/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104866"
-        },
-        {
-          "title": "Альтман опроверг свои слова о необходимости отбирания оперативной памяти у пользователей",
-          "url": "https://habr.com/ru/news/1104860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104860"
-        },
-        {
-          "title": "В приложении Nvidia App появилась настройка приоритета GPU",
-          "url": "https://habr.com/ru/news/1104856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104856"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Claude Code в облаке научился сам настраивать окружение репозитория",
-          "url": "https://tproger.ru/news/claude-code-v-oblake-nauchilsya-sam-nastraivat-okruzhenie-repozito"
-        },
-        {
-          "title": "Memorilla заменяет документы в контексте LLM 16 векторами памяти",
-          "url": "https://tproger.ru/news/memorilla-zamenyaet-dokumenty-v-kontekste-llm-16-vektorami-pamyati"
-        },
-        {
-          "title": "Anthropic объяснила, из чего собрать память агента и зачем ему «сны»",
-          "url": "https://tproger.ru/news/anthropic-obyasnila-iz-chego-sobrat-pamyat-agenta-i-zachem-emu"
-        },
-        {
-          "title": "Cursor научил агентов разговаривать голосом: звонки на Grok Voice",
-          "url": "https://tproger.ru/news/cursor-nauchil-agentov-razgovarivat-golosom-zvonki-na-grok-voic"
-        },
-        {
-          "title": "Thinking Machines показала Inkling 2 Small и обещает открыть веса 594B",
-          "url": "https://tproger.ru/news/thinking-machines-pokazala-inkling-2-small-i-obeshhaet-otkryt-ves"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261107-2124: Самара -0.1°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261108-0414",
     "generated_at": "2026-11-08T04:14:14Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261220-0331: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261220-1135",
+    "generated_at": "2026-12-20T11:35:39Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -5.3,
+      "feels_like_c": -9.0,
+      "description": "Переменная облачность",
+      "wind_ms": 4.1
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
+          "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+        },
+        {
+          "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
+          "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
+        },
+        {
+          "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
+          "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
+        },
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        },
+        {
+          "title": "BBC: китайские компании начали нанимать африканцев для добычи внутриигровых предметов — в месяц им платят около $150",
+          "url": "https://vc.ru/money/3332042-kitayskie-kompanii-nanimayut-afrikantsev-dlya-dobychi-vnutriigrovykh-predmetov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Персональные данные и ВКонтакте: Хотите потерять?",
+          "url": "https://habr.com/ru/articles/1122606/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122606"
+        },
+        {
+          "title": "Не ешьте розовый снег",
+          "url": "https://habr.com/ru/articles/1122542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122542"
+        },
+        {
+          "title": "Один бинарник, два ответа. Изобретаем бинарный формат",
+          "url": "https://habr.com/ru/articles/1122604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122604"
+        },
+        {
+          "title": "Луна, вампиры и их фамильяры, или волшебная таблетка ИИ",
+          "url": "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600"
+        },
+        {
+          "title": "AnalystDays: ИИ для аналитиков уже повседневная технология",
+          "url": "https://habr.com/ru/articles/1122598/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122598"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "MAX просит отключить автоблокировку Samsung ради обновления",
+          "url": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya"
+        },
+        {
+          "title": "OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах",
+          "url": "https://tproger.ru/news/openai-zayavila-o-dokazatelstve-zadachi-tysyacheletiya-na-896-strani"
+        },
+        {
+          "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
+          "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
+        },
+        {
+          "title": "Opus 5.5 отказывается работать с ML-кодом для биологии, жалуется учёный",
+          "url": "https://tproger.ru/news/opus-5-5-otkazyvaetsya-rabotat-s-ml-kodom-dlya-biologii-zhaluetsya"
+        },
+        {
+          "title": "Команда из России подтвердила домен в ChatGPT, но застряла на Persona",
+          "url": "https://tproger.ru/news/komanda-iz-rossii-podtverdila-domen-v-chatgpt-no-zastryala-na-pe"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261220-1135: Самара -5.3°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
