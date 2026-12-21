@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261221-0350",
-  "generated_at": "2026-12-21T03:50:48Z",
+  "id": "digest-20261221-1408",
+  "generated_at": "2026-12-21T14:08:29Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.3,
-    "feels_like_c": -16.8,
-    "description": "Преимущественно ясно",
-    "wind_ms": 5.8
+    "temp_c": -12.7,
+    "feels_like_c": -17.1,
+    "description": "Пасмурно",
+    "wind_ms": 4.9
   },
   "news": {
     "vc.ru": [
       {
-        "title": "В Москве заработала оплата по биометрии в электробусах",
-        "url": "https://vc.ru/transport/3338309-oplata-po-biometrii-v-elektrobusah-moskvy?from=rss"
+        "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+        "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
       },
       {
-        "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
-        "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
+        "title": "Глава «Газпром-Медиа»: «Цензура — это когда приносишь сценарий, а тебе маркером вычёркивают, чего в нём не должно быть. Говорить можно про всё, но в правильном ключе»",
+        "url": "https://vc.ru/media/3340662-gazprom-media-o-tsenzure-i-podderzhke-rossiyskogo-kino?from=rss"
       },
       {
-        "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
-        "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
+        "title": "«Яндекс Go» добавил оплату проезда по Bluetooth в электробусах Москвы",
+        "url": "https://vc.ru/transport/3333774-oplata-proezda-po-bluetooth-v-elektrobusah-moskvy?from=rss"
       },
       {
-        "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
-        "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+        "title": "Кредиторы начали ужесточать условия финансирования для OpenAI на фоне сомнений в кредитоспособности компании — FT",
+        "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
       },
       {
-        "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
-        "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        "title": "«Правдивые» иконки Reddit, Figma, Airbnb, Tinder и других популярных приложений",
+        "url": "https://vc.ru/design/3341016-ikonk-populyarnykh-prilozheniy-reddit-figma-airbnb-tinder?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?",
-        "url": "https://habr.com/ru/articles/1122716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122716"
+        "title": "Безотказный Qwen4 35B на домашней RX 6800 XT: стал провайдером и случайно создал AGI 0.1",
+        "url": "https://habr.com/ru/articles/1123110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123110"
       },
       {
-        "title": "Как экономить токены в Codex с помощью AGENTS.md и ripgrep (−12,4% кредитов на одной задаче)",
-        "url": "https://habr.com/ru/articles/1122800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122800"
+        "title": "Глава «Газпром‑Медиа»: западные правообладатели не требуют от Rutube удалять пиратский контент",
+        "url": "https://habr.com/ru/articles/1123108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123108"
       },
       {
-        "title": "Релиз языка программирования Mojo 1.3",
-        "url": "https://habr.com/ru/articles/1122672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122672"
+        "title": "Функциональное программирование на JVM глазами C#-разработчика",
+        "url": "https://habr.com/ru/companies/naumen/articles/1123106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123106"
       },
       {
-        "title": "Выпуск обновления открытого проекта для создания и хранения в электронной библиотеке книг разного формата Calibre 9.21",
-        "url": "https://habr.com/ru/articles/1122180/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122180"
+        "title": "Чужой процесс, свой callback: разбираем инъекцию через IOCP",
+        "url": "https://habr.com/ru/companies/rvision/articles/1123030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123030"
       },
       {
-        "title": "Psi (Ψ) — язык конфигурации",
-        "url": "https://habr.com/ru/articles/1122806/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122806"
+        "title": "Как я переписывался с нейросетью через своих подчиненных",
+        "url": "https://habr.com/ru/articles/1123102/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123102"
       }
     ],
     "tproger": [
       {
-        "title": "В топ Hugging Face вошла модель на 27 млрд параметров в файле на 6 ГБ",
-        "url": "https://tproger.ru/news/v-top-hugging-face-vowla-model-na-27-mlrd-parametrov-v-fajle-na"
+        "title": "Как мы объединили Telegram, WhatsApp, MAX и Instagram в одном inbox: архитектура и восстановление соединений",
+        "url": "https://tproger.ru/articles/kak-my-obedinili-telegram-whatsapp-max-i-instagram-v-odnom-in"
       },
       {
-        "title": "Compiler Explorer взломали: GPU-нода атакующих стоила проекту $700",
-        "url": "https://tproger.ru/news/compiler-explorer-vzlomali-gpu-noda-atakuyushhih-stoila-proektu-7"
+        "title": "Личная бухгалтерия на LLM: парсим хаотичные сообщения из Telegram в строгую базу Notion через n8n и Structured Output Parser",
+        "url": "https://tproger.ru/articles/lichnaya-buhgalteriya-na-llm-parsim-haotichnye-soobshheniya-iz-telegra"
       },
       {
-        "title": "MAX просит отключить автоблокировку Samsung ради обновления",
-        "url": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya"
+        "title": "Пять кликов и один сигнал. Как проверить анализ видео в GPT-6.3 Astra",
+        "url": "https://tproger.ru/articles/pyat-klikov-i-odin-signal-kak-proverit-analiz-video-v-gpt-6-3"
       },
       {
-        "title": "OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах",
-        "url": "https://tproger.ru/news/openai-zayavila-o-dokazatelstve-zadachi-tysyacheletiya-na-896-strani"
+        "title": "Можно ли пользоваться Claude после переезда, если работодатель в России?",
+        "url": "https://tproger.ru/articles/mozhno-li-polzovatsya-claude-posle-pereezda-esli-rabotodatel-v"
       },
       {
-        "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
-        "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
+        "title": "Hero-Fit: как я превратил дневник тренировок в RPG — и что пришлось решать по дороге",
+        "url": "https://tproger.ru/articles/hero-fit-kak-ya-prevratil-dnevnik-trenirovok-v-rpg-i-chto-priwl"
       }
     ]
   },
-  "summary": "Сводка digest-20261221-0350: Самара -12.3°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261221-1408: Самара -12.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261109-0429",
-    "generated_at": "2026-11-09T04:29:00Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -1.0,
-      "feels_like_c": -5.0,
-      "description": "Пасмурно",
-      "wind_ms": 10.0
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Брак или возврат»: SCMP рассказала о китайском стартапе, который берёт 2000 юаней за подписку, сводит пару с помощью ИИ и обещает вернуть деньги, если она не поженится",
-          "url": "https://vc.ru/services/3242817-startup-liangpei-ii-dlya-znakomstv-s-garantiej-braka?from=rss"
-        },
-        {
-          "title": "Стартап Panthalassa запустил свою первую фабрику — он собирается наладить серийное производство плавучих дата-центров, которые будут обходиться дешевле ЦОДов на суше",
-          "url": "https://vc.ru/future/3242172-startup-panthalassa-fabrika-plavuchikh-data-tsentrov?from=rss"
-        },
-        {
-          "title": "От «мусорного бака» до «космического корабля»: в соцсетях и СМИ «хоронят» Cybertruck, производство которого прекратят в середине 2027 года",
-          "url": "https://vc.ru/transport/3241343-problemy-cybertruck?from=rss"
-        },
-        {
-          "title": "Принадлежащий китайскому BYD бренд Yangwang представил люксовый автомобиль Altior, который умеет удерживаться на поверхности воды",
-          "url": "https://vc.ru/transport/3242732-lyuksovyy-avtomobil-yangwang-altior-ot-byd?from=rss"
-        },
-        {
-          "title": "Медиахолдинг Fox закрыл сделку по покупке за $22 млрд производителя ТВ-приставок Roku",
-          "url": "https://vc.ru/media/3241222-fox-zavershil-pokupku-roku?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Вышло обновление 7-Zip 26.06",
-          "url": "https://habr.com/ru/news/1105062/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105062"
-        },
-        {
-          "title": "Релиз системы мониторинга Zabbix 8.0 LTS",
-          "url": "https://habr.com/ru/news/1105052/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105052"
-        },
-        {
-          "title": "Астрономы пытаются объяснить необычную орбиту загадочного астероида",
-          "url": "https://habr.com/ru/news/1105140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105140"
-        },
-        {
-          "title": "В проекте DosZone попросили у сообщества помощи в сохранении коллекции игр проекта из кэша браузеров",
-          "url": "https://habr.com/ru/news/1105136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105136"
-        },
-        {
-          "title": "Вышел открытый проект Ram Altman — скрипт, который отправляет главе OpenAI инфу, сколько памяти простаивает на ПК",
-          "url": "https://habr.com/ru/news/1105096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105096"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Claude Code в облаке научился сам настраивать окружение репозитория",
-          "url": "https://tproger.ru/news/claude-code-v-oblake-nauchilsya-sam-nastraivat-okruzhenie-repozito"
-        },
-        {
-          "title": "Memorilla заменяет документы в контексте LLM 16 векторами памяти",
-          "url": "https://tproger.ru/news/memorilla-zamenyaet-dokumenty-v-kontekste-llm-16-vektorami-pamyati"
-        },
-        {
-          "title": "Anthropic объяснила, из чего собрать память агента и зачем ему «сны»",
-          "url": "https://tproger.ru/news/anthropic-obyasnila-iz-chego-sobrat-pamyat-agenta-i-zachem-emu"
-        },
-        {
-          "title": "Cursor научил агентов разговаривать голосом: звонки на Grok Voice",
-          "url": "https://tproger.ru/news/cursor-nauchil-agentov-razgovarivat-golosom-zvonki-na-grok-voic"
-        },
-        {
-          "title": "Thinking Machines показала Inkling 2 Small и обещает открыть веса 594B",
-          "url": "https://tproger.ru/news/thinking-machines-pokazala-inkling-2-small-i-obeshhaet-otkryt-ves"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261109-0429: Самара -1.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261109-1503",
     "generated_at": "2026-11-09T15:03:45Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261221-0350: Самара -12.3°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261221-1408",
+    "generated_at": "2026-12-21T14:08:29Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.7,
+      "feels_like_c": -17.1,
+      "description": "Пасмурно",
+      "wind_ms": 4.9
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+          "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+        },
+        {
+          "title": "Глава «Газпром-Медиа»: «Цензура — это когда приносишь сценарий, а тебе маркером вычёркивают, чего в нём не должно быть. Говорить можно про всё, но в правильном ключе»",
+          "url": "https://vc.ru/media/3340662-gazprom-media-o-tsenzure-i-podderzhke-rossiyskogo-kino?from=rss"
+        },
+        {
+          "title": "«Яндекс Go» добавил оплату проезда по Bluetooth в электробусах Москвы",
+          "url": "https://vc.ru/transport/3333774-oplata-proezda-po-bluetooth-v-elektrobusah-moskvy?from=rss"
+        },
+        {
+          "title": "Кредиторы начали ужесточать условия финансирования для OpenAI на фоне сомнений в кредитоспособности компании — FT",
+          "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
+        },
+        {
+          "title": "«Правдивые» иконки Reddit, Figma, Airbnb, Tinder и других популярных приложений",
+          "url": "https://vc.ru/design/3341016-ikonk-populyarnykh-prilozheniy-reddit-figma-airbnb-tinder?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Безотказный Qwen4 35B на домашней RX 6800 XT: стал провайдером и случайно создал AGI 0.1",
+          "url": "https://habr.com/ru/articles/1123110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123110"
+        },
+        {
+          "title": "Глава «Газпром‑Медиа»: западные правообладатели не требуют от Rutube удалять пиратский контент",
+          "url": "https://habr.com/ru/articles/1123108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123108"
+        },
+        {
+          "title": "Функциональное программирование на JVM глазами C#-разработчика",
+          "url": "https://habr.com/ru/companies/naumen/articles/1123106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123106"
+        },
+        {
+          "title": "Чужой процесс, свой callback: разбираем инъекцию через IOCP",
+          "url": "https://habr.com/ru/companies/rvision/articles/1123030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123030"
+        },
+        {
+          "title": "Как я переписывался с нейросетью через своих подчиненных",
+          "url": "https://habr.com/ru/articles/1123102/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123102"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Как мы объединили Telegram, WhatsApp, MAX и Instagram в одном inbox: архитектура и восстановление соединений",
+          "url": "https://tproger.ru/articles/kak-my-obedinili-telegram-whatsapp-max-i-instagram-v-odnom-in"
+        },
+        {
+          "title": "Личная бухгалтерия на LLM: парсим хаотичные сообщения из Telegram в строгую базу Notion через n8n и Structured Output Parser",
+          "url": "https://tproger.ru/articles/lichnaya-buhgalteriya-na-llm-parsim-haotichnye-soobshheniya-iz-telegra"
+        },
+        {
+          "title": "Пять кликов и один сигнал. Как проверить анализ видео в GPT-6.3 Astra",
+          "url": "https://tproger.ru/articles/pyat-klikov-i-odin-signal-kak-proverit-analiz-video-v-gpt-6-3"
+        },
+        {
+          "title": "Можно ли пользоваться Claude после переезда, если работодатель в России?",
+          "url": "https://tproger.ru/articles/mozhno-li-polzovatsya-claude-posle-pereezda-esli-rabotodatel-v"
+        },
+        {
+          "title": "Hero-Fit: как я превратил дневник тренировок в RPG — и что пришлось решать по дороге",
+          "url": "https://tproger.ru/articles/hero-fit-kak-ya-prevratil-dnevnik-trenirovok-v-rpg-i-chto-priwl"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261221-1408: Самара -12.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
