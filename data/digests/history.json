@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261108-2138",
-    "generated_at": "2026-11-08T21:38:37Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": -0.8,
-      "feels_like_c": -4.6,
-      "description": "Пасмурно",
-      "wind_ms": 8.1
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Стартап Panthalassa запустил свою первую фабрику — он собирается наладить серийное производство плавучих дата-центров, которые будут обходиться дешевле ЦОДов на суше",
-          "url": "https://vc.ru/future/3242172-startup-panthalassa-fabrika-plavuchikh-data-tsentrov?from=rss"
-        },
-        {
-          "title": "От «мусорного бака» до «космического корабля»: в соцсетях и СМИ «хоронят» Cybertruck, производство которого прекратят в середине 2027 года",
-          "url": "https://vc.ru/transport/3241343-problemy-cybertruck?from=rss"
-        },
-        {
-          "title": "«Брак или возврат»: SCMP рассказала о китайском стартапе, который берёт 2000 юаней за подписку, сводит пару с помощью ИИ и обещает вернуть деньги, если она не поженится",
-          "url": "https://vc.ru/services/3242817-startup-liangpei-ii-dlya-znakomstv-s-garantiej-braka?from=rss"
-        },
-        {
-          "title": "Принадлежащий китайскому BYD бренд Yangwang представил люксовый автомобиль Altior, который умеет удерживаться на поверхности воды",
-          "url": "https://vc.ru/transport/3242732-lyuksovyy-avtomobil-yangwang-altior-ot-byd?from=rss"
-        },
-        {
-          "title": "Медиахолдинг Fox закрыл сделку по покупке за $22 млрд производителя ТВ-приставок Roku",
-          "url": "https://vc.ru/media/3241222-fox-zavershil-pokupku-roku?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Астрономы пытаются объяснить необычную орбиту загадочного астероида",
-          "url": "https://habr.com/ru/news/1105140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105140"
-        },
-        {
-          "title": "В проекте DosZone попросили у сообщества помощи в сохранении коллекции игр проекта из кэша браузеров",
-          "url": "https://habr.com/ru/news/1105136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105136"
-        },
-        {
-          "title": "Вышел открытый проект Ram Altman — скрипт, который отправляет главе OpenAI инфу, сколько памяти простаивает на ПК",
-          "url": "https://habr.com/ru/news/1105096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105096"
-        },
-        {
-          "title": "GPD готовит Win Mini Ultra — карманный игровой ПК с Intel Arc G3 Extreme",
-          "url": "https://habr.com/ru/companies/selectel/news/1105100/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105100"
-        },
-        {
-          "title": "Энтузиаст собрал карманную печатную машинку на Raspberry Pi Zero 2 W",
-          "url": "https://habr.com/ru/companies/selectel/news/1105092/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105092"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Claude Code в облаке научился сам настраивать окружение репозитория",
-          "url": "https://tproger.ru/news/claude-code-v-oblake-nauchilsya-sam-nastraivat-okruzhenie-repozito"
-        },
-        {
-          "title": "Memorilla заменяет документы в контексте LLM 16 векторами памяти",
-          "url": "https://tproger.ru/news/memorilla-zamenyaet-dokumenty-v-kontekste-llm-16-vektorami-pamyati"
-        },
-        {
-          "title": "Anthropic объяснила, из чего собрать память агента и зачем ему «сны»",
-          "url": "https://tproger.ru/news/anthropic-obyasnila-iz-chego-sobrat-pamyat-agenta-i-zachem-emu"
-        },
-        {
-          "title": "Cursor научил агентов разговаривать голосом: звонки на Grok Voice",
-          "url": "https://tproger.ru/news/cursor-nauchil-agentov-razgovarivat-golosom-zvonki-na-grok-voic"
-        },
-        {
-          "title": "Thinking Machines показала Inkling 2 Small и обещает открыть веса 594B",
-          "url": "https://tproger.ru/news/thinking-machines-pokazala-inkling-2-small-i-obeshhaet-otkryt-ves"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261108-2138: Самара -0.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261109-0429",
     "generated_at": "2026-11-09T04:29:00Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261220-2102: Самара -10.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261221-0350",
+    "generated_at": "2026-12-21T03:50:48Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.3,
+      "feels_like_c": -16.8,
+      "description": "Преимущественно ясно",
+      "wind_ms": 5.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Москве заработала оплата по биометрии в электробусах",
+          "url": "https://vc.ru/transport/3338309-oplata-po-biometrii-v-elektrobusah-moskvy?from=rss"
+        },
+        {
+          "title": "День 1761: Россия в ноябре 2026 года стала вторым по величине импортёром китайских легковых автомобилей",
+          "url": "https://vc.ru/money/3337700-rossiya-vtoroj-importyor-kitajskih-legkovyh-avtomobilej?from=rss"
+        },
+        {
+          "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
+          "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss"
+        },
+        {
+          "title": "День 1760: ЕК рекомендовала перепроверить выданные россиянам визы",
+          "url": "https://vc.ru/money/3335606-ek-rekomenduet-proverit-vizy-rossiyan?from=rss"
+        },
+        {
+          "title": "В Max начали тестировать бизнес-аккаунты для общения компаний с клиентами",
+          "url": "https://vc.ru/services/3333549-biznes-akkaunty-v-max-dlya-obshcheniya-kompanij-s-klientami?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?",
+          "url": "https://habr.com/ru/articles/1122716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122716"
+        },
+        {
+          "title": "Как экономить токены в Codex с помощью AGENTS.md и ripgrep (−12,4% кредитов на одной задаче)",
+          "url": "https://habr.com/ru/articles/1122800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122800"
+        },
+        {
+          "title": "Релиз языка программирования Mojo 1.3",
+          "url": "https://habr.com/ru/articles/1122672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122672"
+        },
+        {
+          "title": "Выпуск обновления открытого проекта для создания и хранения в электронной библиотеке книг разного формата Calibre 9.21",
+          "url": "https://habr.com/ru/articles/1122180/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122180"
+        },
+        {
+          "title": "Psi (Ψ) — язык конфигурации",
+          "url": "https://habr.com/ru/articles/1122806/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122806"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "В топ Hugging Face вошла модель на 27 млрд параметров в файле на 6 ГБ",
+          "url": "https://tproger.ru/news/v-top-hugging-face-vowla-model-na-27-mlrd-parametrov-v-fajle-na"
+        },
+        {
+          "title": "Compiler Explorer взломали: GPU-нода атакующих стоила проекту $700",
+          "url": "https://tproger.ru/news/compiler-explorer-vzlomali-gpu-noda-atakuyushhih-stoila-proektu-7"
+        },
+        {
+          "title": "MAX просит отключить автоблокировку Samsung ради обновления",
+          "url": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya"
+        },
+        {
+          "title": "OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах",
+          "url": "https://tproger.ru/news/openai-zayavila-o-dokazatelstve-zadachi-tysyacheletiya-na-896-strani"
+        },
+        {
+          "title": "Исследователь заявил, что Claude повторил неопубликованные результаты",
+          "url": "https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261221-0350: Самара -12.3°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
