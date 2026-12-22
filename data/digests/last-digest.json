@@ -1,18 +1,22 @@
 {
-  "id": "digest-20261222-0000",
-  "generated_at": "2026-12-22T00:00:00Z",
+  "id": "digest-20261222-0630",
+  "generated_at": "2026-12-22T06:30:51Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -14.8,
-    "feels_like_c": -19.7,
+    "temp_c": -13.1,
+    "feels_like_c": -18.5,
     "description": "Пасмурно",
-    "wind_ms": 7.6
+    "wind_ms": 11.9
   },
   "news": {
     "vc.ru": [
       {
         "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
         "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+      },
+      {
+        "title": "День 1763: «Ъ» узнал, что правительство и банки обсуждают мораторий на выплаты по кредитам и облигациям ГК «Самолёт»",
+        "url": "https://vc.ru/money/3343776-moratorij-na-vyplaty-po-kreditam-i-obligatsiyam-gk-samolet?from=rss"
       },
       {
         "title": "Глава «Газпром-Медиа»: «Цензура — это когда приносишь сценарий, а тебе маркером вычёркивают, чего в нём не должно быть. Говорить можно про всё, но в правильном ключе»",
@@ -25,56 +29,52 @@
       {
         "title": "Кредиторы начали ужесточать условия финансирования для OpenAI на фоне сомнений в кредитоспособности компании — FT",
         "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
-      },
-      {
-        "title": "Proton запустил ИИ-переводчик, который «не хранит данные пользователей» и поддерживает русский язык",
-        "url": "https://vc.ru/services/3341829-proton-zapustil-ii-perevodchik-s-aktsentom-na-konfidentsialnost?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "[Перевод] #День Энергетика (2): Правительство, военные, инженеры и изобретатели: электричество в царской России",
-        "url": "https://habr.com/ru/articles/1116656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116656"
+        "title": "Moonshot выпустила Kimi K3.2 Flash",
+        "url": "https://habr.com/ru/companies/bothub/articles/1123382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123382"
       },
       {
-        "title": "HeimdallOS v1.15.0-heimdall.3: перезагрузка с ограничением по времени и VEX в каждом релизе",
-        "url": "https://habr.com/ru/articles/1123334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123334"
+        "title": "СБП-перевод по реквизитам: от ИНН получателя до зачисления",
+        "url": "https://habr.com/ru/companies/psb/articles/1120128/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120128"
       },
       {
-        "title": "Как я всю ночь читерил в онлайн шахматы:‑)",
-        "url": "https://habr.com/ru/articles/1123330/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123330"
+        "title": "В Индии приложения для астрологии обошли сервисы для знакомств",
+        "url": "https://habr.com/ru/articles/1123372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123372"
       },
       {
-        "title": "Как проектор показывает чёрный на белом экране и при чём тут потолок?",
-        "url": "https://habr.com/ru/companies/hisense_tv/articles/1123320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123320"
+        "title": "Сын вайбкодер или дочь эйчар?",
+        "url": "https://habr.com/ru/articles/1123376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123376"
       },
       {
-        "title": "Реверс-инжиниринг китайского canbox, или как достать загрузчик, не снимая RDP1",
-        "url": "https://habr.com/ru/articles/1123318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123318"
+        "title": "Как я учил Telegram-бота чистить стикерпаки от мата и непристойных картинок",
+        "url": "https://habr.com/ru/articles/1123378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123378"
       }
     ],
     "tproger": [
       {
-        "title": "Voxtral 3.1 почти вдвое реже Scribe v3 ошибается в русской речи",
-        "url": "https://tproger.ru/news/voxtral-3-1-pochti-vdvoe-rezhe-scribe-v3-owibaetsya-v-russkoj-rechi"
+        "title": "Минцифры предложило правила статуса суверенных и национальных ИИ-моделей",
+        "url": "https://tproger.ru/news/mincifry-predlozhilo-pravila-statusa-suverennyh-i-nacionalnyh-ii"
       },
       {
-        "title": "OpenCode ушёл с Electron, а подписка ClinePass закончится 15 января",
-        "url": "https://tproger.ru/news/opencode-uwyol-s-electron-a-podpiska-clinepass-zakonchitsya-15-yanv"
+        "title": "Квантование LLM: чем Q4 отличается от Q8 и какой файл GGUF скачать",
+        "url": "https://tproger.ru/articles/kvantovanie-llm-chem-q4-otlichaetsya-ot-q8-i-kakoj-fajl-gguf-skacha"
       },
       {
-        "title": "Вредоносные скиллы для ИИ-агентов вышли в топ skills.sh",
-        "url": "https://tproger.ru/news/vredonosnye-skilly-dlya-ii-agentov-vywli-v-top-skills-sh"
+        "title": "Kimi выпустила K3.2 Flash с контекстом 1 млн токенов и вводом видео",
+        "url": "https://tproger.ru/news/kimi-vypustila-k3-2-flash-s-kontekstom-1-mln-tokenov-i-vvodom-vi"
       },
       {
-        "title": "Anthropic объяснила, как удержать Claude Opus 5.6 от лишних проверок",
-        "url": "https://tproger.ru/news/anthropic-obyasnila-kak-uderzhat-claude-opus-5-6-ot-liwnih-prov"
+        "title": "Сколько видеопамяти нужно локальной LLM: считаем до скачивания",
+        "url": "https://tproger.ru/articles/skolko-videopamyati-nuzhno-lokalnoj-llm-schitaem-do-skachivaniya"
       },
       {
-        "title": "SubQ Savant 1.5 обошла Claude Opus 5.5 в тесте на вопросы по коду",
-        "url": "https://tproger.ru/news/subq-savant-1-5-obowla-claude-opus-5-5-v-teste-na-voprosy-po-kod"
+        "title": "Почему тормозит программа в Linux: ищем узкое место по шагам",
+        "url": "https://tproger.ru/articles/pochemu-tormozit-programma-v-linux-ishhem-uzkoe-mesto-po-wagam"
       }
     ]
   },
-  "summary": "Сводка digest-20261222-0000: Самара -14.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261222-0630: Самара -13.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

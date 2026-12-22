@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261110-0108",
-    "generated_at": "2026-11-10T01:08:16Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 1.3,
-      "feels_like_c": -1.9,
-      "description": "Пасмурно",
-      "wind_ms": 8.2
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Российский хостинг-провайдер ESTT сообщил о «серьёзном техническом сбое»",
-          "url": "https://vc.ru/services/3243720-hosting-provoditel-estt-sboi?from=rss"
-        },
-        {
-          "title": "Совет директоров Nvidia начал расследование после того, как гендиректор Дженсен Хуанг признался в романе с китаянкой, которую подозревают в шпионаже",
-          "url": "https://vc.ru/hr/3243421-rassledovanie-nvidia-iz-za-romana-dzhensena-khuanga?from=rss"
-        },
-        {
-          "title": "«Яндекс» разрешил тратить баллы «Плюса» вне своих сервисов",
-          "url": "https://vc.ru/money/3243903-yandeks-plyus-trat-bally-partnerov-yandeks-pay?from=rss"
-        },
-        {
-          "title": "Российский бренд Votour объявил о начале продаж первой модели — кроссовера V5, который собирают на бывшем заводе Hyundai под Санкт-Петербургом",
-          "url": "https://vc.ru/transport/3244659-krossover-votour-v5-start-prodazh?from=rss"
-        },
-        {
-          "title": "Требование по резерву 10% мощностей будет распространяться на коммерческие дата-центры, а его неисполнение может стать основанием для введения временного управления — РБК",
-          "url": "https://vc.ru/services/3245311-trebovanie-o-rezervirovanii-moschnostei-dlya-kommercheskikh-data-tsentrov?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Движки e‑repa.ru. Часть 3. qt: вопрос к члену предложения и краткий ответ",
-          "url": "https://habr.com/ru/articles/1105732/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105732"
-        },
-        {
-          "title": "Пет‑проект за 6 недель: 490 игроков, 398 рублей и что на самом деле показала аналитика",
-          "url": "https://habr.com/ru/articles/1105724/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105724"
-        },
-        {
-          "title": "Почему Gmail опаздывает по IMAP IDLE и как я сократил задержку с 44 до 8 секунд",
-          "url": "https://habr.com/ru/articles/1105716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105716"
-        },
-        {
-          "title": "AI-агент в проде для тех, кто вкатывается: инструменты, RAG, надёжность и проверки",
-          "url": "https://habr.com/ru/articles/1105712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105712"
-        },
-        {
-          "title": "[Перевод] ИИ‑агенты оставили 1,4 млн файлов. Поможет ли лимит в пять агентов?",
-          "url": "https://habr.com/ru/articles/1105710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105710"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Anthropic объяснила, какую модель Claude и какой effort ставить на задачу",
-          "url": "https://tproger.ru/articles/anthropic-obyasnila-kakuyu-model-claude-i-kakoj-effort-stavit"
-        },
-        {
-          "title": "Claude Code сохраняет пароли из команд в файл — на GitHub таких 1 122",
-          "url": "https://tproger.ru/news/claude-code-sohranyaet-paroli-iz-komand-v-fajl-na-github-takih"
-        },
-        {
-          "title": "Открытые нейросети ноября 2026 запускаются на видеокарте от 8 ГБ",
-          "url": "https://tproger.ru/articles/otkrytye-nejroseti-noyabrya-2026-zapuskayutsya-na-videokarte-ot-8-gb"
-        },
-        {
-          "title": "Anthropic выпустила Claude Fable 5.2 и снизила цену на 20%",
-          "url": "https://tproger.ru/news/anthropic-vypustila-claude-fable-5-2-i-snizila-cenu-na-20"
-        },
-        {
-          "title": "Claude Code в облаке научился сам настраивать окружение репозитория",
-          "url": "https://tproger.ru/news/claude-code-v-oblake-nauchilsya-sam-nastraivat-okruzhenie-repozito"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261110-0108: Самара 1.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261110-1416",
     "generated_at": "2026-11-10T14:16:08Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261222-0000: Самара -14.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261222-0630",
+    "generated_at": "2026-12-22T06:30:51Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -13.1,
+      "feels_like_c": -18.5,
+      "description": "Пасмурно",
+      "wind_ms": 11.9
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+          "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+        },
+        {
+          "title": "День 1763: «Ъ» узнал, что правительство и банки обсуждают мораторий на выплаты по кредитам и облигациям ГК «Самолёт»",
+          "url": "https://vc.ru/money/3343776-moratorij-na-vyplaty-po-kreditam-i-obligatsiyam-gk-samolet?from=rss"
+        },
+        {
+          "title": "Глава «Газпром-Медиа»: «Цензура — это когда приносишь сценарий, а тебе маркером вычёркивают, чего в нём не должно быть. Говорить можно про всё, но в правильном ключе»",
+          "url": "https://vc.ru/media/3340662-gazprom-media-o-tsenzure-i-podderzhke-rossiyskogo-kino?from=rss"
+        },
+        {
+          "title": "«Яндекс Go» добавил оплату проезда по Bluetooth в электробусах Москвы",
+          "url": "https://vc.ru/transport/3333774-oplata-proezda-po-bluetooth-v-elektrobusah-moskvy?from=rss"
+        },
+        {
+          "title": "Кредиторы начали ужесточать условия финансирования для OpenAI на фоне сомнений в кредитоспособности компании — FT",
+          "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Moonshot выпустила Kimi K3.2 Flash",
+          "url": "https://habr.com/ru/companies/bothub/articles/1123382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123382"
+        },
+        {
+          "title": "СБП-перевод по реквизитам: от ИНН получателя до зачисления",
+          "url": "https://habr.com/ru/companies/psb/articles/1120128/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120128"
+        },
+        {
+          "title": "В Индии приложения для астрологии обошли сервисы для знакомств",
+          "url": "https://habr.com/ru/articles/1123372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123372"
+        },
+        {
+          "title": "Сын вайбкодер или дочь эйчар?",
+          "url": "https://habr.com/ru/articles/1123376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123376"
+        },
+        {
+          "title": "Как я учил Telegram-бота чистить стикерпаки от мата и непристойных картинок",
+          "url": "https://habr.com/ru/articles/1123378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123378"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Минцифры предложило правила статуса суверенных и национальных ИИ-моделей",
+          "url": "https://tproger.ru/news/mincifry-predlozhilo-pravila-statusa-suverennyh-i-nacionalnyh-ii"
+        },
+        {
+          "title": "Квантование LLM: чем Q4 отличается от Q8 и какой файл GGUF скачать",
+          "url": "https://tproger.ru/articles/kvantovanie-llm-chem-q4-otlichaetsya-ot-q8-i-kakoj-fajl-gguf-skacha"
+        },
+        {
+          "title": "Kimi выпустила K3.2 Flash с контекстом 1 млн токенов и вводом видео",
+          "url": "https://tproger.ru/news/kimi-vypustila-k3-2-flash-s-kontekstom-1-mln-tokenov-i-vvodom-vi"
+        },
+        {
+          "title": "Сколько видеопамяти нужно локальной LLM: считаем до скачивания",
+          "url": "https://tproger.ru/articles/skolko-videopamyati-nuzhno-lokalnoj-llm-schitaem-do-skachivaniya"
+        },
+        {
+          "title": "Почему тормозит программа в Linux: ищем узкое место по шагам",
+          "url": "https://tproger.ru/articles/pochemu-tormozit-programma-v-linux-ishhem-uzkoe-mesto-po-wagam"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261222-0630: Самара -13.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
