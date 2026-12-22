@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261221-1408",
-  "generated_at": "2026-12-21T14:08:29Z",
+  "id": "digest-20261222-0000",
+  "generated_at": "2026-12-22T00:00:00Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.7,
-    "feels_like_c": -17.1,
+    "temp_c": -14.8,
+    "feels_like_c": -19.7,
     "description": "Пасмурно",
-    "wind_ms": 4.9
+    "wind_ms": 7.6
   },
   "news": {
     "vc.ru": [
@@ -27,54 +27,54 @@
         "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
       },
       {
-        "title": "«Правдивые» иконки Reddit, Figma, Airbnb, Tinder и других популярных приложений",
-        "url": "https://vc.ru/design/3341016-ikonk-populyarnykh-prilozheniy-reddit-figma-airbnb-tinder?from=rss"
+        "title": "Proton запустил ИИ-переводчик, который «не хранит данные пользователей» и поддерживает русский язык",
+        "url": "https://vc.ru/services/3341829-proton-zapustil-ii-perevodchik-s-aktsentom-na-konfidentsialnost?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Безотказный Qwen4 35B на домашней RX 6800 XT: стал провайдером и случайно создал AGI 0.1",
-        "url": "https://habr.com/ru/articles/1123110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123110"
+        "title": "[Перевод] #День Энергетика (2): Правительство, военные, инженеры и изобретатели: электричество в царской России",
+        "url": "https://habr.com/ru/articles/1116656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116656"
       },
       {
-        "title": "Глава «Газпром‑Медиа»: западные правообладатели не требуют от Rutube удалять пиратский контент",
-        "url": "https://habr.com/ru/articles/1123108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123108"
+        "title": "HeimdallOS v1.15.0-heimdall.3: перезагрузка с ограничением по времени и VEX в каждом релизе",
+        "url": "https://habr.com/ru/articles/1123334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123334"
       },
       {
-        "title": "Функциональное программирование на JVM глазами C#-разработчика",
-        "url": "https://habr.com/ru/companies/naumen/articles/1123106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123106"
+        "title": "Как я всю ночь читерил в онлайн шахматы:‑)",
+        "url": "https://habr.com/ru/articles/1123330/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123330"
       },
       {
-        "title": "Чужой процесс, свой callback: разбираем инъекцию через IOCP",
-        "url": "https://habr.com/ru/companies/rvision/articles/1123030/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123030"
+        "title": "Как проектор показывает чёрный на белом экране и при чём тут потолок?",
+        "url": "https://habr.com/ru/companies/hisense_tv/articles/1123320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123320"
       },
       {
-        "title": "Как я переписывался с нейросетью через своих подчиненных",
-        "url": "https://habr.com/ru/articles/1123102/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123102"
+        "title": "Реверс-инжиниринг китайского canbox, или как достать загрузчик, не снимая RDP1",
+        "url": "https://habr.com/ru/articles/1123318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123318"
       }
     ],
     "tproger": [
       {
-        "title": "Как мы объединили Telegram, WhatsApp, MAX и Instagram в одном inbox: архитектура и восстановление соединений",
-        "url": "https://tproger.ru/articles/kak-my-obedinili-telegram-whatsapp-max-i-instagram-v-odnom-in"
+        "title": "Voxtral 3.1 почти вдвое реже Scribe v3 ошибается в русской речи",
+        "url": "https://tproger.ru/news/voxtral-3-1-pochti-vdvoe-rezhe-scribe-v3-owibaetsya-v-russkoj-rechi"
       },
       {
-        "title": "Личная бухгалтерия на LLM: парсим хаотичные сообщения из Telegram в строгую базу Notion через n8n и Structured Output Parser",
-        "url": "https://tproger.ru/articles/lichnaya-buhgalteriya-na-llm-parsim-haotichnye-soobshheniya-iz-telegra"
+        "title": "OpenCode ушёл с Electron, а подписка ClinePass закончится 15 января",
+        "url": "https://tproger.ru/news/opencode-uwyol-s-electron-a-podpiska-clinepass-zakonchitsya-15-yanv"
       },
       {
-        "title": "Пять кликов и один сигнал. Как проверить анализ видео в GPT-6.3 Astra",
-        "url": "https://tproger.ru/articles/pyat-klikov-i-odin-signal-kak-proverit-analiz-video-v-gpt-6-3"
+        "title": "Вредоносные скиллы для ИИ-агентов вышли в топ skills.sh",
+        "url": "https://tproger.ru/news/vredonosnye-skilly-dlya-ii-agentov-vywli-v-top-skills-sh"
       },
       {
-        "title": "Можно ли пользоваться Claude после переезда, если работодатель в России?",
-        "url": "https://tproger.ru/articles/mozhno-li-polzovatsya-claude-posle-pereezda-esli-rabotodatel-v"
+        "title": "Anthropic объяснила, как удержать Claude Opus 5.6 от лишних проверок",
+        "url": "https://tproger.ru/news/anthropic-obyasnila-kak-uderzhat-claude-opus-5-6-ot-liwnih-prov"
       },
       {
-        "title": "Hero-Fit: как я превратил дневник тренировок в RPG — и что пришлось решать по дороге",
-        "url": "https://tproger.ru/articles/hero-fit-kak-ya-prevratil-dnevnik-trenirovok-v-rpg-i-chto-priwl"
+        "title": "SubQ Savant 1.5 обошла Claude Opus 5.5 в тесте на вопросы по коду",
+        "url": "https://tproger.ru/news/subq-savant-1-5-obowla-claude-opus-5-5-v-teste-na-voprosy-po-kod"
       }
     ]
   },
-  "summary": "Сводка digest-20261221-1408: Самара -12.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261222-0000: Самара -14.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
