@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261222-0630",
-  "generated_at": "2026-12-22T06:30:51Z",
+  "id": "digest-20261222-1842",
+  "generated_at": "2026-12-22T18:42:43Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -13.1,
-    "feels_like_c": -18.5,
+    "temp_c": -7.9,
+    "feels_like_c": -12.9,
     "description": "Пасмурно",
     "wind_ms": 11.9
   },
   "news": {
     "vc.ru": [
       {
-        "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
-        "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+        "title": "Госдума приняла в третьем чтении закон об административной и уголовной ответственности за незаконный майнинг криптовалют",
+        "url": "https://vc.ru/crypto/3345269-gosduma-zakon-ob-otvetstvennosti-za-majning-kriptovaljut?from=rss"
+      },
+      {
+        "title": "Конгресс США одобрил законопроект о запрете ставок на терракты и смерть людей — он коснётся сервисов рынков предсказаний",
+        "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss"
+      },
+      {
+        "title": "Швейцария ввела санкции против основательницы Wildberries Татьяны Ким, инвестора Александра Чачавы, платёжной системы «ЮMoney» и банка «Юнистрим»",
+        "url": "https://vc.ru/legal/3345062-shveytsariya-vvela-sanktsii-protiv-tatyany-kim-i-aleksandra-chachavy?from=rss"
       },
       {
         "title": "День 1763: «Ъ» узнал, что правительство и банки обсуждают мораторий на выплаты по кредитам и облигациям ГК «Самолёт»",
         "url": "https://vc.ru/money/3343776-moratorij-na-vyplaty-po-kreditam-i-obligatsiyam-gk-samolet?from=rss"
       },
       {
-        "title": "Глава «Газпром-Медиа»: «Цензура — это когда приносишь сценарий, а тебе маркером вычёркивают, чего в нём не должно быть. Говорить можно про всё, но в правильном ключе»",
-        "url": "https://vc.ru/media/3340662-gazprom-media-o-tsenzure-i-podderzhke-rossiyskogo-kino?from=rss"
-      },
-      {
-        "title": "«Яндекс Go» добавил оплату проезда по Bluetooth в электробусах Москвы",
-        "url": "https://vc.ru/transport/3333774-oplata-proezda-po-bluetooth-v-elektrobusah-moskvy?from=rss"
-      },
-      {
-        "title": "Кредиторы начали ужесточать условия финансирования для OpenAI на фоне сомнений в кредитоспособности компании — FT",
-        "url": "https://vc.ru/money/3341120-uzhestochennye-usloviya-finansirovaniya-dlya-openai?from=rss"
+        "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+        "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Moonshot выпустила Kimi K3.2 Flash",
-        "url": "https://habr.com/ru/companies/bothub/articles/1123382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123382"
+        "title": "Домашний уют, мистика и конец света: фэнтези Полианеллы Светлой",
+        "url": "https://habr.com/ru/articles/1123804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123804"
       },
       {
-        "title": "СБП-перевод по реквизитам: от ИНН получателя до зачисления",
-        "url": "https://habr.com/ru/companies/psb/articles/1120128/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120128"
+        "title": "JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU",
+        "url": "https://habr.com/ru/articles/1123800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123800"
       },
       {
-        "title": "В Индии приложения для астрологии обошли сервисы для знакомств",
-        "url": "https://habr.com/ru/articles/1123372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123372"
+        "title": "Не пролистывай если ты только начал вайбкодить",
+        "url": "https://habr.com/ru/articles/1123798/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123798"
       },
       {
-        "title": "Сын вайбкодер или дочь эйчар?",
-        "url": "https://habr.com/ru/articles/1123376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123376"
+        "title": "Stripe, комиссии и немного занимательной арифметики",
+        "url": "https://habr.com/ru/articles/1123794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123794"
       },
       {
-        "title": "Как я учил Telegram-бота чистить стикерпаки от мата и непристойных картинок",
-        "url": "https://habr.com/ru/articles/1123378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123378"
+        "title": "Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор",
+        "url": "https://habr.com/ru/articles/1123786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123786"
       }
     ],
     "tproger": [
       {
-        "title": "Минцифры предложило правила статуса суверенных и национальных ИИ-моделей",
-        "url": "https://tproger.ru/news/mincifry-predlozhilo-pravila-statusa-suverennyh-i-nacionalnyh-ii"
+        "title": "GPT-6.3 Astra обошла Claude Opus 5.6 по стабильности работы с почтой",
+        "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-claude-opus-5-6-po-stabilnosti-raboty-s-po"
       },
       {
-        "title": "Квантование LLM: чем Q4 отличается от Q8 и какой файл GGUF скачать",
-        "url": "https://tproger.ru/articles/kvantovanie-llm-chem-q4-otlichaetsya-ot-q8-i-kakoj-fajl-gguf-skacha"
+        "title": "GPT-6.2 Cyber обошла Gemini Titanium в тесте на эксплойты для Chrome",
+        "url": "https://tproger.ru/news/gpt-6-2-cyber-obowla-gemini-titanium-v-teste-na-eksplojty-dlya-ch"
       },
       {
-        "title": "Kimi выпустила K3.2 Flash с контекстом 1 млн токенов и вводом видео",
-        "url": "https://tproger.ru/news/kimi-vypustila-k3-2-flash-s-kontekstom-1-mln-tokenov-i-vvodom-vi"
+        "title": "5 GPU Cloud-провайдеров в России в 2026 году: сравнение возможностей и условий",
+        "url": "https://tproger.ru/articles/5-gpu-cloud-provajderov-v-rossii-v-2026-godu-sravnenie-vozmozhno"
       },
       {
-        "title": "Сколько видеопамяти нужно локальной LLM: считаем до скачивания",
-        "url": "https://tproger.ru/articles/skolko-videopamyati-nuzhno-lokalnoj-llm-schitaem-do-skachivaniya"
+        "title": "Aurora Silicon открыла бету Linux для Mac с чипами от M1 до M6",
+        "url": "https://tproger.ru/news/aurora-silicon-otkryla-betu-linux-dlya-mac-s-chipami-ot-m1-do-m6"
       },
       {
-        "title": "Почему тормозит программа в Linux: ищем узкое место по шагам",
-        "url": "https://tproger.ru/articles/pochemu-tormozit-programma-v-linux-ishhem-uzkoe-mesto-po-wagam"
+        "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan",
+        "url": "https://tproger.ru/articles/bazovoe-vladenie-sanitajzerami-tsan-lsan-asan-2"
       }
     ]
   },
-  "summary": "Сводка digest-20261222-0630: Самара -13.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261222-1842: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

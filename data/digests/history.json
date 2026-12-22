@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261110-1416",
-    "generated_at": "2026-11-10T14:16:08Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 3.5,
-      "feels_like_c": 0.6,
-      "description": "Пасмурно",
-      "wind_ms": 7.9
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Хостинг-провайдер Beget запустил первые сайты виртуального хостинга из бэкапов и восстановил продление международных доменов",
-          "url": "https://vc.ru/services/3246839-hosting-beget-vosstanovlenie-saytov-iz-bekapov?from=rss"
-        },
-        {
-          "title": "«Яндекс» восстановил доступ к 97% данных в Yandex Cloud — остальное вернуть не получилось",
-          "url": "https://vc.ru/services/3246787-yandeks-vosstanovil-dostup-k-dannym-v-yandex-cloud?from=rss"
-        },
-        {
-          "title": "Требование по резерву 10% мощностей будет распространяться на коммерческие дата-центры, а его неисполнение может стать основанием для введения временного управления — РБК",
-          "url": "https://vc.ru/services/3245311-trebovanie-o-rezervirovanii-moschnostei-dlya-kommercheskikh-data-tsentrov?from=rss"
-        },
-        {
-          "title": "«Т-Банк» обновил корпоративный мессенджер Time — запустил ИИ-помощника и MCP-сервер для ИИ-агентов",
-          "url": "https://vc.ru/services/3246523-t-bank-obnovil-messendzher-time-s-ii-pomoshchnikom-i-mcp-serverom?from=rss"
-        },
-        {
-          "title": "Binance предупредила об уязвимости в iOS, которая может раскрыть seed-фразы и данные для входа в аккаунты",
-          "url": "https://vc.ru/crypto/3246683-binance-predupredila-ob-uyazvimosti-ios?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Google представила Gemini Omni 1.2 Flash: видео до 15 секунд и снижение цены на 30%",
-          "url": "https://habr.com/ru/companies/speshu_ai/articles/1106176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106176"
-        },
-        {
-          "title": "«Запретить копирование» в Telegram: что на самом деле защищает новая кнопка",
-          "url": "https://habr.com/ru/articles/1106170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106170"
-        },
-        {
-          "title": "Франция обвинила Иран в атаках на холодильники супермаркетов и службы крови",
-          "url": "https://habr.com/ru/articles/1106168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106168"
-        },
-        {
-          "title": "История становления современной экономики Вьетнама: реформы, бренды и компании",
-          "url": "https://habr.com/ru/companies/onlinepatent/articles/1106166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106166"
-        },
-        {
-          "title": "«Лествица» в Steam: Disco-like RPG о внутренней борьбе и тайнах Русского Севера",
-          "url": "https://habr.com/ru/articles/1106164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106164"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Продуктовая премия Тпрогер 2026: успейте подать заявку до 30 декабря",
-          "url": "https://tproger.ru/articles/produktovaya-premiya-tproger-2026-uspejte-podat-zayavku-do-30-dek-2"
-        },
-        {
-          "title": "Код из спецификации, а не из чата: инженерный разбор ИИ-конвейера AI-driven Digital Q",
-          "url": "https://tproger.ru/articles/kod-iz-specifikacii-a-ne-iz-chata-inzhenernyj-razbor-ii-konvejer"
-        },
-        {
-          "title": "Anthropic объяснила, какую модель Claude и какой effort ставить на задачу",
-          "url": "https://tproger.ru/articles/anthropic-obyasnila-kakuyu-model-claude-i-kakoj-effort-stavit"
-        },
-        {
-          "title": "Claude Code сохраняет пароли из команд в файл — на GitHub таких 1 122",
-          "url": "https://tproger.ru/news/claude-code-sohranyaet-paroli-iz-komand-v-fajl-na-github-takih"
-        },
-        {
-          "title": "Открытые нейросети ноября 2026 запускаются на видеокарте от 8 ГБ",
-          "url": "https://tproger.ru/articles/otkrytye-nejroseti-noyabrya-2026-zapuskayutsya-na-videokarte-ot-8-gb"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261110-1416: Самара 3.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261110-2246",
     "generated_at": "2026-11-10T22:46:58Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261222-0630: Самара -13.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261222-1842",
+    "generated_at": "2026-12-22T18:42:43Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -7.9,
+      "feels_like_c": -12.9,
+      "description": "Пасмурно",
+      "wind_ms": 11.9
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Госдума приняла в третьем чтении закон об административной и уголовной ответственности за незаконный майнинг криптовалют",
+          "url": "https://vc.ru/crypto/3345269-gosduma-zakon-ob-otvetstvennosti-za-majning-kriptovaljut?from=rss"
+        },
+        {
+          "title": "Конгресс США одобрил законопроект о запрете ставок на терракты и смерть людей — он коснётся сервисов рынков предсказаний",
+          "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss"
+        },
+        {
+          "title": "Швейцария ввела санкции против основательницы Wildberries Татьяны Ким, инвестора Александра Чачавы, платёжной системы «ЮMoney» и банка «Юнистрим»",
+          "url": "https://vc.ru/legal/3345062-shveytsariya-vvela-sanktsii-protiv-tatyany-kim-i-aleksandra-chachavy?from=rss"
+        },
+        {
+          "title": "День 1763: «Ъ» узнал, что правительство и банки обсуждают мораторий на выплаты по кредитам и облигациям ГК «Самолёт»",
+          "url": "https://vc.ru/money/3343776-moratorij-na-vyplaty-po-kreditam-i-obligatsiyam-gk-samolet?from=rss"
+        },
+        {
+          "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
+          "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Домашний уют, мистика и конец света: фэнтези Полианеллы Светлой",
+          "url": "https://habr.com/ru/articles/1123804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123804"
+        },
+        {
+          "title": "JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU",
+          "url": "https://habr.com/ru/articles/1123800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123800"
+        },
+        {
+          "title": "Не пролистывай если ты только начал вайбкодить",
+          "url": "https://habr.com/ru/articles/1123798/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123798"
+        },
+        {
+          "title": "Stripe, комиссии и немного занимательной арифметики",
+          "url": "https://habr.com/ru/articles/1123794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123794"
+        },
+        {
+          "title": "Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор",
+          "url": "https://habr.com/ru/articles/1123786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123786"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "GPT-6.3 Astra обошла Claude Opus 5.6 по стабильности работы с почтой",
+          "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-claude-opus-5-6-po-stabilnosti-raboty-s-po"
+        },
+        {
+          "title": "GPT-6.2 Cyber обошла Gemini Titanium в тесте на эксплойты для Chrome",
+          "url": "https://tproger.ru/news/gpt-6-2-cyber-obowla-gemini-titanium-v-teste-na-eksplojty-dlya-ch"
+        },
+        {
+          "title": "5 GPU Cloud-провайдеров в России в 2026 году: сравнение возможностей и условий",
+          "url": "https://tproger.ru/articles/5-gpu-cloud-provajderov-v-rossii-v-2026-godu-sravnenie-vozmozhno"
+        },
+        {
+          "title": "Aurora Silicon открыла бету Linux для Mac с чипами от M1 до M6",
+          "url": "https://tproger.ru/news/aurora-silicon-otkryla-betu-linux-dlya-mac-s-chipami-ot-m1-do-m6"
+        },
+        {
+          "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan",
+          "url": "https://tproger.ru/articles/bazovoe-vladenie-sanitajzerami-tsan-lsan-asan-2"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261222-1842: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
