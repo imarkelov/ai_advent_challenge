@@ -1,59 +1,71 @@
 {
-  "id": "digest-20261222-1842",
-  "generated_at": "2026-12-22T18:42:43Z",
+  "id": "digest-20261223-0440",
+  "generated_at": "2026-12-23T04:40:59Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -7.9,
-    "feels_like_c": -12.9,
+    "temp_c": -9.0,
+    "feels_like_c": -14.0,
     "description": "Пасмурно",
-    "wind_ms": 11.9
+    "wind_ms": 11.0
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Госдума приняла в третьем чтении закон об административной и уголовной ответственности за незаконный майнинг криптовалют",
-        "url": "https://vc.ru/crypto/3345269-gosduma-zakon-ob-otvetstvennosti-za-majning-kriptovaljut?from=rss"
+        "title": "«Святой Грааль ракетостроения»: SpaceX впервые поймала обе ступени Starship с помощью манипулятора Mechazilla — их попробуют использовать повторно",
+        "url": "https://vc.ru/future/3346409-spacex-uspeno-pojala-obie-stupeni-starship?from=rss"
       },
       {
-        "title": "Конгресс США одобрил законопроект о запрете ставок на терракты и смерть людей — он коснётся сервисов рынков предсказаний",
-        "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss"
+        "title": "Стартап Slate Auto с инвестициями Джеффа Безоса начал производство электропикапа по цене от $25 тысяч — его можно кастомизировать",
+        "url": "https://vc.ru/transport/3346042-startap-slate-auto-elektropikap?from=rss"
+      },
+      {
+        "title": "Госдума приняла в третьем чтении закон об административной и уголовной ответственности за незаконный майнинг криптовалют",
+        "url": "https://vc.ru/crypto/3345269-gosduma-zakon-ob-otvetstvennosti-za-majning-kriptovaljut?from=rss"
       },
       {
         "title": "Швейцария ввела санкции против основательницы Wildberries Татьяны Ким, инвестора Александра Чачавы, платёжной системы «ЮMoney» и банка «Юнистрим»",
         "url": "https://vc.ru/legal/3345062-shveytsariya-vvela-sanktsii-protiv-tatyany-kim-i-aleksandra-chachavy?from=rss"
       },
       {
-        "title": "День 1763: «Ъ» узнал, что правительство и банки обсуждают мораторий на выплаты по кредитам и облигациям ГК «Самолёт»",
-        "url": "https://vc.ru/money/3343776-moratorij-na-vyplaty-po-kreditam-i-obligatsiyam-gk-samolet?from=rss"
-      },
-      {
-        "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации водителей при сбоях GPS",
-        "url": "https://vc.ru/tech/3333550-yandeks-zapustil-prodazhi-ustroystva-mayak-dlya-navigatsii-voditeley?from=rss"
+        "title": "Конгресс США одобрил законопроект о запрете ставок на терракты и смерть людей — он коснётся сервисов рынков предсказаний",
+        "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Домашний уют, мистика и конец света: фэнтези Полианеллы Светлой",
-        "url": "https://habr.com/ru/articles/1123804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123804"
+        "title": "16-й испытательный полёт Starship: SpaceX поймала на Mechazilla обе ступени своей многоразовой космической системы",
+        "url": "https://habr.com/ru/articles/1123916/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123916"
       },
       {
-        "title": "JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU",
-        "url": "https://habr.com/ru/articles/1123800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123800"
+        "title": "[Перевод] Собрал коробку для D&amp;D, которая бьёт игроков током: чем тяжелее рана, тем дольше разряд",
+        "url": "https://habr.com/ru/articles/1123918/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123918"
       },
       {
-        "title": "Не пролистывай если ты только начал вайбкодить",
-        "url": "https://habr.com/ru/articles/1123798/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123798"
+        "title": "Signiff — приложение для просмотра изменений в коде, но только сделанными агентами",
+        "url": "https://habr.com/ru/articles/1123902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123902"
       },
       {
-        "title": "Stripe, комиссии и немного занимательной арифметики",
-        "url": "https://habr.com/ru/articles/1123794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123794"
+        "title": "axe не нашёл плохого контраста, потому что не смотрел: как overflow: hidden ослепляет проверку",
+        "url": "https://habr.com/ru/articles/1123814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123814"
       },
       {
-        "title": "Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор",
-        "url": "https://habr.com/ru/articles/1123786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123786"
+        "title": "Сколько запросов теряет сервер на Node.js при остановке: восемь пакетов и server.close() под нагрузкой",
+        "url": "https://habr.com/ru/articles/1123908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123908"
       }
     ],
     "tproger": [
+      {
+        "title": "Claude Opus 5.6 в API хранит запросы 30 дней, ZDR дают не всем компаниям",
+        "url": "https://tproger.ru/news/claude-opus-5-6-v-api-hranit-zaprosy-30-dnej-zdr-dayut-ne-vsem-k"
+      },
+      {
+        "title": "Mistral создала команду Discovery, чтобы дать учёным открытый ИИ",
+        "url": "https://tproger.ru/news/mistral-sozdala-komandu-discovery-chtoby-dat-uchyonym-otkrytyj-ii"
+      },
+      {
+        "title": "Делаем платформер на Godot 4: прыжок, уровень, враг и финиш",
+        "url": "https://tproger.ru/articles/delaem-platformer-na-godot-4-pryzhok-uroven-vrag-i-finiw"
+      },
       {
         "title": "GPT-6.3 Astra обошла Claude Opus 5.6 по стабильности работы с почтой",
         "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-claude-opus-5-6-po-stabilnosti-raboty-s-po"
@@ -61,20 +73,8 @@
       {
         "title": "GPT-6.2 Cyber обошла Gemini Titanium в тесте на эксплойты для Chrome",
         "url": "https://tproger.ru/news/gpt-6-2-cyber-obowla-gemini-titanium-v-teste-na-eksplojty-dlya-ch"
-      },
-      {
-        "title": "5 GPU Cloud-провайдеров в России в 2026 году: сравнение возможностей и условий",
-        "url": "https://tproger.ru/articles/5-gpu-cloud-provajderov-v-rossii-v-2026-godu-sravnenie-vozmozhno"
-      },
-      {
-        "title": "Aurora Silicon открыла бету Linux для Mac с чипами от M1 до M6",
-        "url": "https://tproger.ru/news/aurora-silicon-otkryla-betu-linux-dlya-mac-s-chipami-ot-m1-do-m6"
-      },
-      {
-        "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan",
-        "url": "https://tproger.ru/articles/bazovoe-vladenie-sanitajzerami-tsan-lsan-asan-2"
       }
     ]
   },
-  "summary": "Сводка digest-20261222-1842: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261223-0440: Самара -9.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

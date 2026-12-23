@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261110-2246",
-    "generated_at": "2026-11-10T22:46:58Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.6,
-      "feels_like_c": -0.3,
-      "description": "Пасмурно",
-      "wind_ms": 6.7
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Яндекс» восстановил доступ к 97% данных в Yandex Cloud — остальное вернуть не получилось",
-          "url": "https://vc.ru/services/3246787-yandeks-vosstanovil-dostup-k-dannym-v-yandex-cloud?from=rss"
-        },
-        {
-          "title": "Предлагавший «непрерывный» круиз лайнер Villa Vie Odyssey арестовали в Сингапуре по решению суда",
-          "url": "https://vc.ru/offline/3247215-lainer-villa-vie-odyssey-arestovan-v-singapure?from=rss"
-        },
-        {
-          "title": "Amazon представила дрон для видеонаблюдения и «патрулирования» дома за $250 и робота-охранника на колёсах за $1000",
-          "url": "https://vc.ru/tech/3247168-amazon-predstavila-dron-dlya-ohrany-doma-i-robota-ohrannika?from=rss"
-        },
-        {
-          "title": "«Т-Банк» обновил корпоративный мессенджер Time — запустил ИИ-помощника и MCP-сервер для ИИ-агентов",
-          "url": "https://vc.ru/services/3246523-t-bank-obnovil-messendzher-time-s-ii-pomoshchnikom-i-mcp-serverom?from=rss"
-        },
-        {
-          "title": "Требование по резерву 10% мощностей будет распространяться на коммерческие дата-центры, а его неисполнение может стать основанием для введения временного управления — РБК",
-          "url": "https://vc.ru/services/3245311-trebovanie-o-rezervirovanii-moschnostei-dlya-kommercheskikh-data-tsentrov?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Как агент улучшил себя, не тронув ни одного веса: разбираем The Trinity",
-          "url": "https://habr.com/ru/articles/1106306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106306"
-        },
-        {
-          "title": "Поймай меня, если с прокси",
-          "url": "https://habr.com/ru/articles/1106198/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106198"
-        },
-        {
-          "title": "Атаки на ИИ-агентов: разбираем проект таксономии NIST",
-          "url": "https://habr.com/ru/articles/1106012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106012"
-        },
-        {
-          "title": "Я написала промпт по-русски. Два агента перестали искать решение в интернете",
-          "url": "https://habr.com/ru/articles/1106298/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106298"
-        },
-        {
-          "title": "[Перевод] Что каждый программист должен знать о переполнении стекового буфера",
-          "url": "https://habr.com/ru/articles/1106296/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106296"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Продуктовая премия Тпрогер 2026: успейте подать заявку до 30 декабря",
-          "url": "https://tproger.ru/articles/produktovaya-premiya-tproger-2026-uspejte-podat-zayavku-do-30-dek-2"
-        },
-        {
-          "title": "Код из спецификации, а не из чата: инженерный разбор ИИ-конвейера AI-driven Digital Q",
-          "url": "https://tproger.ru/articles/kod-iz-specifikacii-a-ne-iz-chata-inzhenernyj-razbor-ii-konvejer"
-        },
-        {
-          "title": "Anthropic объяснила, какую модель Claude и какой effort ставить на задачу",
-          "url": "https://tproger.ru/articles/anthropic-obyasnila-kakuyu-model-claude-i-kakoj-effort-stavit"
-        },
-        {
-          "title": "Claude Code сохраняет пароли из команд в файл — на GitHub таких 1 122",
-          "url": "https://tproger.ru/news/claude-code-sohranyaet-paroli-iz-komand-v-fajl-na-github-takih"
-        },
-        {
-          "title": "Открытые нейросети ноября 2026 запускаются на видеокарте от 8 ГБ",
-          "url": "https://tproger.ru/articles/otkrytye-nejroseti-noyabrya-2026-zapuskayutsya-na-videokarte-ot-8-gb"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261110-2246: Самара 2.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261111-0432",
     "generated_at": "2026-11-11T04:32:50Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261222-1842: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261223-0440",
+    "generated_at": "2026-12-23T04:40:59Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -9.0,
+      "feels_like_c": -14.0,
+      "description": "Пасмурно",
+      "wind_ms": 11.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Святой Грааль ракетостроения»: SpaceX впервые поймала обе ступени Starship с помощью манипулятора Mechazilla — их попробуют использовать повторно",
+          "url": "https://vc.ru/future/3346409-spacex-uspeno-pojala-obie-stupeni-starship?from=rss"
+        },
+        {
+          "title": "Стартап Slate Auto с инвестициями Джеффа Безоса начал производство электропикапа по цене от $25 тысяч — его можно кастомизировать",
+          "url": "https://vc.ru/transport/3346042-startap-slate-auto-elektropikap?from=rss"
+        },
+        {
+          "title": "Госдума приняла в третьем чтении закон об административной и уголовной ответственности за незаконный майнинг криптовалют",
+          "url": "https://vc.ru/crypto/3345269-gosduma-zakon-ob-otvetstvennosti-za-majning-kriptovaljut?from=rss"
+        },
+        {
+          "title": "Швейцария ввела санкции против основательницы Wildberries Татьяны Ким, инвестора Александра Чачавы, платёжной системы «ЮMoney» и банка «Юнистрим»",
+          "url": "https://vc.ru/legal/3345062-shveytsariya-vvela-sanktsii-protiv-tatyany-kim-i-aleksandra-chachavy?from=rss"
+        },
+        {
+          "title": "Конгресс США одобрил законопроект о запрете ставок на терракты и смерть людей — он коснётся сервисов рынков предсказаний",
+          "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "16-й испытательный полёт Starship: SpaceX поймала на Mechazilla обе ступени своей многоразовой космической системы",
+          "url": "https://habr.com/ru/articles/1123916/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123916"
+        },
+        {
+          "title": "[Перевод] Собрал коробку для D&amp;D, которая бьёт игроков током: чем тяжелее рана, тем дольше разряд",
+          "url": "https://habr.com/ru/articles/1123918/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123918"
+        },
+        {
+          "title": "Signiff — приложение для просмотра изменений в коде, но только сделанными агентами",
+          "url": "https://habr.com/ru/articles/1123902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123902"
+        },
+        {
+          "title": "axe не нашёл плохого контраста, потому что не смотрел: как overflow: hidden ослепляет проверку",
+          "url": "https://habr.com/ru/articles/1123814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123814"
+        },
+        {
+          "title": "Сколько запросов теряет сервер на Node.js при остановке: восемь пакетов и server.close() под нагрузкой",
+          "url": "https://habr.com/ru/articles/1123908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123908"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Claude Opus 5.6 в API хранит запросы 30 дней, ZDR дают не всем компаниям",
+          "url": "https://tproger.ru/news/claude-opus-5-6-v-api-hranit-zaprosy-30-dnej-zdr-dayut-ne-vsem-k"
+        },
+        {
+          "title": "Mistral создала команду Discovery, чтобы дать учёным открытый ИИ",
+          "url": "https://tproger.ru/news/mistral-sozdala-komandu-discovery-chtoby-dat-uchyonym-otkrytyj-ii"
+        },
+        {
+          "title": "Делаем платформер на Godot 4: прыжок, уровень, враг и финиш",
+          "url": "https://tproger.ru/articles/delaem-platformer-na-godot-4-pryzhok-uroven-vrag-i-finiw"
+        },
+        {
+          "title": "GPT-6.3 Astra обошла Claude Opus 5.6 по стабильности работы с почтой",
+          "url": "https://tproger.ru/news/gpt-6-3-astra-obowla-claude-opus-5-6-po-stabilnosti-raboty-s-po"
+        },
+        {
+          "title": "GPT-6.2 Cyber обошла Gemini Titanium в тесте на эксплойты для Chrome",
+          "url": "https://tproger.ru/news/gpt-6-2-cyber-obowla-gemini-titanium-v-teste-na-eksplojty-dlya-ch"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261223-0440: Самара -9.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
