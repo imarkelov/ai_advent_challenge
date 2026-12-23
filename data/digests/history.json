@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261111-0432",
-    "generated_at": "2026-11-11T04:32:50Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.4,
-      "feels_like_c": -0.5,
-      "description": "Пасмурно",
-      "wind_ms": 6.6
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Предлагавший «непрерывный» круиз лайнер Villa Vie Odyssey арестовали в Сингапуре по решению суда",
-          "url": "https://vc.ru/offline/3247215-lainer-villa-vie-odyssey-arestovan-v-singapure?from=rss"
-        },
-        {
-          "title": "«Яндекс» восстановил доступ к 97% данных в Yandex Cloud — остальное вернуть не получилось",
-          "url": "https://vc.ru/services/3246787-yandeks-vosstanovil-dostup-k-dannym-v-yandex-cloud?from=rss"
-        },
-        {
-          "title": "Amazon представила дрон для видеонаблюдения и «патрулирования» дома за $250 и робота-охранника на колёсах за $1000",
-          "url": "https://vc.ru/tech/3247168-amazon-predstavila-dron-dlya-ohrany-doma-i-robota-ohrannika?from=rss"
-        },
-        {
-          "title": "«Т-Банк» обновил корпоративный мессенджер Time — запустил ИИ-помощника и MCP-сервер для ИИ-агентов",
-          "url": "https://vc.ru/services/3246523-t-bank-obnovil-messendzher-time-s-ii-pomoshchnikom-i-mcp-serverom?from=rss"
-        },
-        {
-          "title": "Требование по резерву 10% мощностей будет распространяться на коммерческие дата-центры, а его неисполнение может стать основанием для введения временного управления — РБК",
-          "url": "https://vc.ru/services/3245311-trebovanie-o-rezervirovanii-moschnostei-dlya-kommercheskikh-data-tsentrov?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Stackette: экспериментальная процессорная архитектура",
-          "url": "https://habr.com/ru/articles/1106328/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106328"
-        },
-        {
-          "title": "[Перевод] Почему клоны USB Blaster под Linux зависают на 30 секунд: две находки в jtagd из Quartus",
-          "url": "https://habr.com/ru/articles/1106326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106326"
-        },
-        {
-          "title": "Релиз Sigil 2.8.6 — открытого мультиплатформенного редактора электронных книг в формате ePub",
-          "url": "https://habr.com/ru/articles/1106222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106222"
-        },
-        {
-          "title": "Обновление открытого музыкального плеера fooyin 0.15.0 под Windows и Linux",
-          "url": "https://habr.com/ru/articles/1106234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106234"
-        },
-        {
-          "title": "Выпуск обновления Mesa 26.3",
-          "url": "https://habr.com/ru/articles/1105980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105980"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Продуктовая премия Тпрогер 2026: успейте подать заявку до 30 декабря",
-          "url": "https://tproger.ru/articles/produktovaya-premiya-tproger-2026-uspejte-podat-zayavku-do-30-dek-2"
-        },
-        {
-          "title": "Код из спецификации, а не из чата: инженерный разбор ИИ-конвейера AI-driven Digital Q",
-          "url": "https://tproger.ru/articles/kod-iz-specifikacii-a-ne-iz-chata-inzhenernyj-razbor-ii-konvejer"
-        },
-        {
-          "title": "Anthropic объяснила, какую модель Claude и какой effort ставить на задачу",
-          "url": "https://tproger.ru/articles/anthropic-obyasnila-kakuyu-model-claude-i-kakoj-effort-stavit"
-        },
-        {
-          "title": "Claude Code сохраняет пароли из команд в файл — на GitHub таких 1 122",
-          "url": "https://tproger.ru/news/claude-code-sohranyaet-paroli-iz-komand-v-fajl-na-github-takih"
-        },
-        {
-          "title": "Открытые нейросети ноября 2026 запускаются на видеокарте от 8 ГБ",
-          "url": "https://tproger.ru/articles/otkrytye-nejroseti-noyabrya-2026-zapuskayutsya-na-videokarte-ot-8-gb"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261111-0432: Самара 2.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261111-1329",
     "generated_at": "2026-11-11T13:29:27Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261223-0440: Самара -9.0°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261223-1303",
+    "generated_at": "2026-12-23T13:03:04Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -8.8,
+      "feels_like_c": -13.1,
+      "description": "Преимущественно ясно",
+      "wind_ms": 6.5
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Разработчик роботов Figure запустил исследовательский центр The Loop, в котором 400 человекоподобных роботов круглосуточно моют посуду — и учатся на ошибках друг друга",
+          "url": "https://vc.ru/future/3347246-issledovatelskiy-tsentr-the-loop-obucheniye-robotov-ot-figure?from=rss"
+        },
+        {
+          "title": "Парламент Казахстана одобрил законопроект о выдаче «золотых виз» инвесторам, предпринимателям и высококвалифицированным специалистам",
+          "url": "https://vc.ru/migration/3347475-zakonoproekt-o-zolotyh-vizah-dlya-investorov-i-specialistov-v-kazahstane?from=rss"
+        },
+        {
+          "title": "«Святой Грааль ракетостроения»: SpaceX впервые поймала обе ступени Starship с помощью манипулятора Mechazilla — их попробуют использовать повторно",
+          "url": "https://vc.ru/future/3346409-spacex-uspeno-pojala-obie-stupeni-starship?from=rss"
+        },
+        {
+          "title": "«Фонтанка»: «Яндекс» с осени 2026 года тестирует в Санкт-Петербурге одноразовые цифровые пропуска в парадные для курьеров — функция вызывает вопросы некоторых горожан и юристов",
+          "url": "https://vc.ru/services/3347586-yandeks-testiruet-odnorazovye-propuska-dlya-kuryerov-v-spb?from=rss"
+        },
+        {
+          "title": "День 1764: в Mediascope рассказали, что суточная аудитория Telegram за год упала в два раза, до 30,5 млн человек",
+          "url": "https://vc.ru/money/3346889-sutochnaya-auditoriya-telegram-sokratilas?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "SpaceX запатентовала технологию передачи мобильного трафика через другие спутники",
+          "url": "https://habr.com/ru/articles/1124208/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124208"
+        },
+        {
+          "title": "Дата-центры стоят так дорого, что в мире не хватает денег. Финансовые планы бигтехов на 2027-й. Чего ждать нам?",
+          "url": "https://habr.com/ru/companies/speshu_ai/articles/1124224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124224"
+        },
+        {
+          "title": "Откуда взялось сознание, как его отделить от тела и есть ли сознание у нейросетей",
+          "url": "https://habr.com/ru/articles/1124160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124160"
+        },
+        {
+          "title": "Доверие начинается с полного недоверия: наш управляющий партнёр в «Вечернем релизе» AM Live",
+          "url": "https://habr.com/ru/companies/clearway/articles/1124220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124220"
+        },
+        {
+          "title": "ИИ в техподдержке: как автоматизировать работу и не скомпрометировать данные клиентов",
+          "url": "https://habr.com/ru/companies/okdesk/articles/1124218/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124218"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Браузер Arc перестал работать на Windows и macOS, аккаунты отключены",
+          "url": "https://tproger.ru/news/brauzer-arc-perestal-rabotat-na-windows-i-macos-akkaunty-otklyu"
+        },
+        {
+          "title": "7392 репозитория за 72 часа перешли на лицензию с запретом для Anthropic",
+          "url": "https://tproger.ru/news/7392-repozitoriya-za-72-chasa-perewli-na-licenziyu-s-zapretom-dlya-a"
+        },
+        {
+          "title": "Проектируем базу данных интернет-магазина: от таблиц до заказа",
+          "url": "https://tproger.ru/articles/proektiruem-bazu-dannyh-internet-magazina-ot-tablic-do-zakaza"
+        },
+        {
+          "title": "Репозиторий Forgejo взломали через уязвимость в Actions, патча пока нет",
+          "url": "https://tproger.ru/news/repozitorij-forgejo-vzlomali-cherez-uyazvimost-v-actions-patcha-p"
+        },
+        {
+          "title": "В Госдуме подготовили законопроект о ЦОД с реестром и запретом майнинга",
+          "url": "https://tproger.ru/news/v-gosdume-podgotovili-zakonoproekt-o-cod-s-reestrom-i-zapretom-m"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261223-1303: Самара -8.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
