@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261111-1329",
-    "generated_at": "2026-11-11T13:29:27Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.6,
-      "feels_like_c": -0.6,
-      "description": "Пасмурно",
-      "wind_ms": 8.4
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Бывшая сотрудница Ethereum Foundation подала на компанию в суд — её уволили после отказа подписать документ с пунктом, который требовал от работников «совершить сэппуку» в случае нарушения обязательств",
-          "url": "https://vc.ru/hr/3248928-sud-ethereum-foundation-seppuku?from=rss"
-        },
-        {
-          "title": "Инвестор Александр Чачава, в 2022 году выкупивший у VK её игровое подразделение My.Games за $642 млн, продаст студию менеджменту",
-          "url": "https://vc.ru/services/3249253-prodazha-my-games-menedzhmentu?from=rss"
-        },
-        {
-          "title": "Выручка OpenAI за квартал выросла почти на 50% и достигла $10 млрд, но операционный убыток составил $10,9 млрд — Bloomberg",
-          "url": "https://vc.ru/money/3248637-vyruchka-openai-vyrosla-na-50-operatsionnyy-ubytok?from=rss"
-        },
-        {
-          "title": "Предлагавший «непрерывный» круиз лайнер Villa Vie Odyssey арестовали в Сингапуре по решению суда",
-          "url": "https://vc.ru/offline/3247215-lainer-villa-vie-odyssey-arestovan-v-singapure?from=rss"
-        },
-        {
-          "title": "«Яндекс» восстановил доступ к 97% данных в Yandex Cloud — остальное вернуть не получилось",
-          "url": "https://vc.ru/services/3246787-yandeks-vosstanovil-dostup-k-dannym-v-yandex-cloud?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Чего действительно стоит бояться в ИИ: пять экспертов о безопасности и будущем технологий",
-          "url": "https://habr.com/ru/companies/speshu_ai/articles/1106674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106674"
-        },
-        {
-          "title": "В России сохранят проводное радиовещание и продолжат его развивать",
-          "url": "https://habr.com/ru/articles/1106668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106668"
-        },
-        {
-          "title": "OpenAI откажется от режимов Advanced Voice и Standard Voice в ChatGPT",
-          "url": "https://habr.com/ru/articles/1106660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106660"
-        },
-        {
-          "title": "Как мы перешагнули через Раймона Кено: создание поэтической гипер‑матрицы на 1,28 квинтиллиона сонетов",
-          "url": "https://habr.com/ru/articles/1106666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106666"
-        },
-        {
-          "title": "AI, СХД, open source: разбираемся, как устроен аппаратный QA",
-          "url": "https://habr.com/ru/companies/yadro/articles/1105872/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105872"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Продуктовая премия Тпрогер 2026: успейте подать заявку до 30 декабря",
-          "url": "https://tproger.ru/articles/produktovaya-premiya-tproger-2026-uspejte-podat-zayavku-do-30-dek-2"
-        },
-        {
-          "title": "Код из спецификации, а не из чата: инженерный разбор ИИ-конвейера AI-driven Digital Q",
-          "url": "https://tproger.ru/articles/kod-iz-specifikacii-a-ne-iz-chata-inzhenernyj-razbor-ii-konvejer"
-        },
-        {
-          "title": "Anthropic объяснила, какую модель Claude и какой effort ставить на задачу",
-          "url": "https://tproger.ru/articles/anthropic-obyasnila-kakuyu-model-claude-i-kakoj-effort-stavit"
-        },
-        {
-          "title": "Claude Code сохраняет пароли из команд в файл — на GitHub таких 1 122",
-          "url": "https://tproger.ru/news/claude-code-sohranyaet-paroli-iz-komand-v-fajl-na-github-takih"
-        },
-        {
-          "title": "Открытые нейросети ноября 2026 запускаются на видеокарте от 8 ГБ",
-          "url": "https://tproger.ru/articles/otkrytye-nejroseti-noyabrya-2026-zapuskayutsya-na-videokarte-ot-8-gb"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261111-1329: Самара 2.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261111-2359",
     "generated_at": "2026-11-11T23:59:31Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261223-1303: Самара -8.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261223-2231",
+    "generated_at": "2026-12-23T22:31:55Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -13.2,
+      "feels_like_c": -17.7,
+      "description": "Ясно",
+      "wind_ms": 5.3
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "ФАС потребовала от «Билайна» объяснить повышение тарифов",
+          "url": "https://vc.ru/services/3348539-fas-zaprosila-u-bilayna-obyasnenie-povysheniya-tarifov?from=rss"
+        },
+        {
+          "title": "Разработчик роботов Figure запустил исследовательский центр The Loop, в котором 400 человекоподобных роботов круглосуточно моют посуду — и учатся на ошибках друг друга",
+          "url": "https://vc.ru/future/3347246-issledovatelskiy-tsentr-the-loop-obucheniye-robotov-ot-figure?from=rss"
+        },
+        {
+          "title": "Парламент Казахстана одобрил законопроект о выдаче «золотых виз» инвесторам, предпринимателям и высококвалифицированным специалистам",
+          "url": "https://vc.ru/migration/3347475-zakonoproekt-o-zolotyh-vizah-dlya-investorov-i-specialistov-v-kazahstane?from=rss"
+        },
+        {
+          "title": "В США подали иск против Tesla из-за смертельного ДТП — «автопилот» якобы заметил другой автомобиль за 11 секунд до столкновения, но не затормозил",
+          "url": "https://vc.ru/transport/3348410-isk-protiv-tesla-iz-za-dtp-s-avtopilotom?from=rss"
+        },
+        {
+          "title": "«Святой Грааль ракетостроения»: SpaceX впервые поймала обе ступени Starship с помощью манипулятора Mechazilla — их попробуют использовать повторно",
+          "url": "https://vc.ru/future/3346409-spacex-uspeno-pojala-obie-stupeni-starship?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года",
+          "url": "https://habr.com/ru/articles/1124446/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124446"
+        },
+        {
+          "title": "Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов",
+          "url": "https://habr.com/ru/articles/1124450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124450"
+        },
+        {
+          "title": "Закрытый туннель для Claude на Mac: не даёт случайно выйти мимо своих серверов",
+          "url": "https://habr.com/ru/articles/1124448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124448"
+        },
+        {
+          "title": "Тайна исчезнувшей цивилизации-2: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)",
+          "url": "https://habr.com/ru/articles/1124042/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124042"
+        },
+        {
+          "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
+          "url": "https://habr.com/ru/articles/1124436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124436"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Создатель Claude Code дал 12 советов по работе с агентом",
+          "url": "https://tproger.ru/news/sozdatel-claude-code-perevyol-95-raboty-v-projects-i-pochti-bros"
+        },
+        {
+          "title": "Google собрала 70 советов по ИИ: шесть для разработчиков",
+          "url": "https://tproger.ru/news/google-sobrala-70-sovetov-po-ii-west-dlya-razrabotchikov"
+        },
+        {
+          "title": "Z.ai открыла веса GLM-5.4: основная версия занимает 780 ГБ",
+          "url": "https://tproger.ru/news/z-ai-otkryla-vesa-glm-5-4-osnovnaya-versiya-zanimaet-780-gb"
+        },
+        {
+          "title": "IEEE ICDM 2026 глазами эксперта RWB: темы конференции и главные инсайты",
+          "url": "https://tproger.ru/articles/ieee-icdm-2026-glazami-eksperta-rwb-temy-konferencii-i-glavnye"
+        },
+        {
+          "title": "Что происходит, когда вы открываете сайт: путь запроса по шагам",
+          "url": "https://tproger.ru/articles/chto-proishodit-kogda-vy-otkryvaete-sajt-put-zaprosa-po-wagam"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261223-2231: Самара -13.2°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
