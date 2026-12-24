@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261112-1929",
-    "generated_at": "2026-11-12T19:29:22Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 1.8,
-      "feels_like_c": -2.9,
-      "description": "Небольшой дождь",
-      "wind_ms": 18.5
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Дженсен Хуанг покинул пост гендиректора Nvidia и вышел из совета директоров",
-          "url": "https://vc.ru/hr/3251770-nvidia-naznachila-kolett-kress-vremennym-gendirektorom?from=rss"
-        },
-        {
-          "title": "«Ветеран» Nvidia и любимица инвесторов: кто такая Колетт Кресс, которая временно возглавила компанию после ухода Дженсена Хуанга",
-          "url": "https://vc.ru/hr/3252071-kolet-kress-novaya-rukovoditelnitsa-nvidia?from=rss"
-        },
-        {
-          "title": "«Т-Банк» и «Т—Ж» запустили сервис для проверки скидок на технику в период распродаж — чтобы понять, действительно ли цена снизилась",
-          "url": "https://vc.ru/money/3251907-servis-chestnaya-pyatnitsa?from=rss"
-        },
-        {
-          "title": "Еврокомиссия разработала законопроект об ограничении манипулятивных и навязчивых механик в приложениях — он может затронуть Duolingo, Strava и Ticketmaster",
-          "url": "https://vc.ru/services/3251441-evrokomissiya-zapretit-manipulativnye-mehaniki?from=rss"
-        },
-        {
-          "title": "Google открыла предзаказ на «умные» очки с Gemini, созданные в коллаборации с Samsung, Gentle Monster и Warby Parker",
-          "url": "https://vc.ru/tech/3252297-google-zapustila-predzakaz-na-umnye-ochki-s-gemini?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Как работать с кодинг агентами (Claude Code, Codex, Gemini CLI, Antigravitu CLI) через Telegram",
-          "url": "https://habr.com/ru/articles/1107278/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107278"
-        },
-        {
-          "title": "Skills + Code Mode MCP: как я научил ИИ-агента пользоваться сотнями инструментов и не раздувать контекст",
-          "url": "https://habr.com/ru/articles/1107276/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107276"
-        },
-        {
-          "title": "Универсальный ридер кодов libscanner-unir против zxing-cpp, ZBar и OpenCV на 6900 снимках из открытых наборов",
-          "url": "https://habr.com/ru/articles/1107274/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107274"
-        },
-        {
-          "title": "Вышел Cozystack v1.7.0: поддержка ARM, Proxmox как альтернатива KubeVirt, автоматическая миграция с VMware и другое",
-          "url": "https://habr.com/ru/companies/aenix/articles/1106842/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106842"
-        },
-        {
-          "title": "Неделю гонял 14 локальных LLM на мини-ПК с Ryzen AI Max+ 395. Цифры, грабли и что я оставил себе",
-          "url": "https://habr.com/ru/articles/1107260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107260"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Google выпустила Gemini 4 Hydrogen с бесплатным доступом в API",
-          "url": "https://tproger.ru/news/google-vypustila-gemini-4-hydrogen-s-besplatnym-dostupom-v-api"
-        },
-        {
-          "title": "Anthropic выходит на Nasdaq: торги акциями ANT ожидаются 19 ноября",
-          "url": "https://tproger.ru/news/anthropic-vyhodit-na-nasdaq-torgi-akciyami-ant-ozhidayutsya-19-noyab"
-        },
-        {
-          "title": "5 провайдеров GPU-инфраструктуры в 2026 году: решения для LLM, HPC и Data Science",
-          "url": "https://tproger.ru/articles/5-provajderov-gpu-infrastruktury-v-2026-godu-reweniya-dlya-llm-h"
-        },
-        {
-          "title": "Google выпустила модель решений Gemini Decision 1 с бесплатным уровнем API",
-          "url": "https://tproger.ru/news/google-vypustila-model-rewenij-gemini-decision-1-s-besplatnym-u"
-        },
-        {
-          "title": "WikiTrace учит ИИ-агента сверять уроки памяти с исходными прогонами",
-          "url": "https://tproger.ru/news/wikitrace-uchit-ii-agenta-sveryat-uroki-pamyati-s-ishodnymi-progon"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261112-1929: Самара 1.8°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261113-0454",
     "generated_at": "2026-11-13T04:54:35Z",
     "weather": {
@@ -7611,5 +7531,85 @@
       ]
     },
     "summary": "Сводка digest-20261224-1310: Самара -12.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261224-2227",
+    "generated_at": "2026-12-24T22:27:29Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -15.6,
+      "feels_like_c": -20.0,
+      "description": "Пасмурно",
+      "wind_ms": 3.7
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Tesla продала первый беспилотный автомобиль Cybercab без руля и педалей частному клиенту — машина сама доехала с завода к дому покупателя",
+          "url": "https://vc.ru/transport/3349822-tesla-pervyi-bespilotnyi-cybercab?from=rss"
+        },
+        {
+          "title": "Стартап Immortal Protocols представил смартфон за $99 с шестью приложениями — остальные пользователям предлагают «навайбкодить» самостоятельно",
+          "url": "https://vc.ru/tech/3351329-smartfon-violet-phone-za-99-dollarov-s-otkrytym-kodom?from=rss"
+        },
+        {
+          "title": "Госдума приняла законопроект, который позволит президенту России вводить ограничения и особые меры в сфере связи и ИТ без дополнительных изменений законодательства",
+          "url": "https://vc.ru/legal/3349896-prezident-rossii-poluchit-novye-polnomochiya-v-sfere-svyazi-i-it?from=rss"
+        },
+        {
+          "title": "«Яндекс» сообщил о запуске в трёх районах Москвы роботакси «нового поколения» — с обновлённым ПО и вторым бортовым компьютером",
+          "url": "https://vc.ru/transport/3350113-yandeks-zapuskayet-robotaksi-novogo-pokoleniyu-v-moskve?from=rss"
+        },
+        {
+          "title": "К SpaceX подали иск после смерти 24-летнего техника — по словам матери, он болел, но продолжал работать по 80 часов в неделю и не мог посетить врача",
+          "url": "https://vc.ru/legal/3351571-k-spacex-podali-isk-posle-smerti-24-letnego-tehnika-po-slovam-materi-on-bolel-no-prodolzhal-rabotat-po-80-chasov-v-nedelyu-i-ne-mog-posetit-vracha?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест",
+          "url": "https://habr.com/ru/articles/1124918/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124918"
+        },
+        {
+          "title": "Как мы с ИИ программу делали: USB-логгер для мультиметра UNI-T UT61E+",
+          "url": "https://habr.com/ru/articles/1124904/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124904"
+        },
+        {
+          "title": "Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня",
+          "url": "https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902"
+        },
+        {
+          "title": "Один неудачный день: что общего у самых дорогих киберинцидентов?",
+          "url": "https://habr.com/ru/articles/1124912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124912"
+        },
+        {
+          "title": "Как устроена физика заноса",
+          "url": "https://habr.com/ru/articles/1124910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124910"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Fermion сжала модель на 26 млрд параметров до 4,8 ГБ для MacBook Air",
+          "url": "https://tproger.ru/news/fermion-szhala-model-na-26-mlrd-parametrov-do-4-8-gb-dlya-macbook"
+        },
+        {
+          "title": "Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43",
+          "url": "https://tproger.ru/news/inferrax-zapustil-mistral-5-nano-na-mac-v-23-gib-pamyati-vmesto-4"
+        },
+        {
+          "title": "OpenRouter начал проверять провайдеров, обещающих не хранить промпты",
+          "url": "https://tproger.ru/news/openrouter-nachal-proveryat-provajderov-obeshhayushhih-ne-hranit-pro"
+        },
+        {
+          "title": "Рынок труда в IT в 2027 году: кого будут нанимать и за какие навыки платить",
+          "url": "https://tproger.ru/articles/rynok-truda-v-it-v-2027-godu-kogo-budut-nanimat-i-za-kakie-nav"
+        },
+        {
+          "title": "Своё железо или облако для ИИ: когда аренда GPU выгоднее покупки",
+          "url": "https://tproger.ru/articles/svoyo-zhelezo-ili-oblako-dlya-ii-kogda-arenda-gpu-vygodnee-pokupki"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261224-2227: Самара -15.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
