@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261223-2231",
-  "generated_at": "2026-12-23T22:31:55Z",
+  "id": "digest-20261224-0446",
+  "generated_at": "2026-12-24T04:46:07Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -13.2,
-    "feels_like_c": -17.7,
-    "description": "Ясно",
-    "wind_ms": 5.3
+    "temp_c": -14.5,
+    "feels_like_c": -18.9,
+    "description": "Преимущественно ясно",
+    "wind_ms": 4.4
   },
   "news": {
     "vc.ru": [
@@ -33,27 +33,39 @@
     ],
     "habr": [
       {
-        "title": "Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года",
-        "url": "https://habr.com/ru/articles/1124446/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124446"
+        "title": "Вышло обновление дистрибутива MX Linux 25.4 (Infinity) на базе Debian 13.8 и Linux 7.3",
+        "url": "https://habr.com/ru/articles/1123952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123952"
       },
       {
-        "title": "Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов",
-        "url": "https://habr.com/ru/articles/1124450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124450"
+        "title": "Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING",
+        "url": "https://habr.com/ru/articles/1123192/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123192"
       },
       {
-        "title": "Закрытый туннель для Claude на Mac: не даёт случайно выйти мимо своих серверов",
-        "url": "https://habr.com/ru/articles/1124448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124448"
+        "title": "Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды",
+        "url": "https://habr.com/ru/companies/simbirsoft/articles/1123896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123896"
       },
       {
-        "title": "Тайна исчезнувшей цивилизации-2: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)",
-        "url": "https://habr.com/ru/articles/1124042/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124042"
+        "title": "Microsoft представила второй выпуск открытого проекта Litebox — безопасной ОС в форме библиотеки (Library OS)",
+        "url": "https://habr.com/ru/articles/1124032/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124032"
       },
       {
-        "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
-        "url": "https://habr.com/ru/articles/1124436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124436"
+        "title": "Мне постоянно нужно все обновлять. Одна программа вместо winget, brew, apt и GitHub",
+        "url": "https://habr.com/ru/articles/1124470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124470"
       }
     ],
     "tproger": [
+      {
+        "title": "Серверы IIS атакуют через IIS2Bleed: одного патча мало, смените ключи",
+        "url": "https://tproger.ru/news/servery-iis-atakuyut-cherez-iis2bleed-odnogo-patcha-malo-smenite"
+      },
+      {
+        "title": "ServiceNow закрыла уязвимость AI Platform, через которую уже шли атаки",
+        "url": "https://tproger.ru/news/servicenow-zakryla-uyazvimost-ai-platform-cherez-kotoruyu-uzhe-wli"
+      },
+      {
+        "title": "W3C взломали через собственный HTML-валидатор: пароли аккаунтов сброшены",
+        "url": "https://tproger.ru/news/w3c-vzlomali-cherez-sobstvennyj-html-validator-paroli-akkauntov"
+      },
       {
         "title": "Создатель Claude Code дал 12 советов по работе с агентом",
         "url": "https://tproger.ru/news/sozdatel-claude-code-perevyol-95-raboty-v-projects-i-pochti-bros"
@@ -61,20 +73,8 @@
       {
         "title": "Google собрала 70 советов по ИИ: шесть для разработчиков",
         "url": "https://tproger.ru/news/google-sobrala-70-sovetov-po-ii-west-dlya-razrabotchikov"
-      },
-      {
-        "title": "Z.ai открыла веса GLM-5.4: основная версия занимает 780 ГБ",
-        "url": "https://tproger.ru/news/z-ai-otkryla-vesa-glm-5-4-osnovnaya-versiya-zanimaet-780-gb"
-      },
-      {
-        "title": "IEEE ICDM 2026 глазами эксперта RWB: темы конференции и главные инсайты",
-        "url": "https://tproger.ru/articles/ieee-icdm-2026-glazami-eksperta-rwb-temy-konferencii-i-glavnye"
-      },
-      {
-        "title": "Что происходит, когда вы открываете сайт: путь запроса по шагам",
-        "url": "https://tproger.ru/articles/chto-proishodit-kogda-vy-otkryvaete-sajt-put-zaprosa-po-wagam"
       }
     ]
   },
-  "summary": "Сводка digest-20261223-2231: Самара -13.2°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261224-0446: Самара -14.5°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
