@@ -1,81 +1,5 @@
 [
   {
-    "id": "digest-20261113-0454",
-    "generated_at": "2026-11-13T04:54:35Z",
-    "weather": {
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Дженсен Хуанг покинул пост гендиректора Nvidia и вышел из совета директоров",
-          "url": "https://vc.ru/hr/3251770-nvidia-naznachila-kolett-kress-vremennym-gendirektorom?from=rss"
-        },
-        {
-          "title": "Google открыла предзаказ на «умные» очки с Gemini, созданные в коллаборации с Samsung, Gentle Monster и Warby Parker",
-          "url": "https://vc.ru/tech/3252297-google-zapustila-predzakaz-na-umnye-ochki-s-gemini?from=rss"
-        },
-        {
-          "title": "«Ветеран» Nvidia и любимица инвесторов: кто такая Колетт Кресс, которая временно возглавила компанию после ухода Дженсена Хуанга",
-          "url": "https://vc.ru/hr/3252071-kolet-kress-novaya-rukovoditelnitsa-nvidia?from=rss"
-        },
-        {
-          "title": "«Т-Банк» и «Т—Ж» запустили сервис для проверки скидок на технику в период распродаж — чтобы понять, действительно ли цена снизилась",
-          "url": "https://vc.ru/money/3251907-servis-chestnaya-pyatnitsa?from=rss"
-        },
-        {
-          "title": "Еврокомиссия разработала законопроект об ограничении манипулятивных и навязчивых механик в приложениях — он может затронуть Duolingo, Strava и Ticketmaster",
-          "url": "https://vc.ru/services/3251441-evrokomissiya-zapretit-manipulativnye-mehaniki?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Выпуск обновления PicView 5.2 — открытого просмотрщика изображений для ПК на Windows 10/11 и macOS",
-          "url": "https://habr.com/ru/articles/1106914/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106914"
-        },
-        {
-          "title": "Где публиковать статьи, чтобы нейросети вас цитировали: Алисы, ChatGPT, Perplexity и DeepSeek",
-          "url": "https://habr.com/ru/articles/1107326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107326"
-        },
-        {
-          "title": "LLM после работы: интерактивная книга на ESP32-P4. Часть 3: сценарий, графика и сюжетный движок",
-          "url": "https://habr.com/ru/articles/1107324/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107324"
-        },
-        {
-          "title": "Выпуск обновления открытого проекта RustDesk 1.5.3",
-          "url": "https://habr.com/ru/articles/1107078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107078"
-        },
-        {
-          "title": "Рисуем шестерни и не только, в программе OpenSCAD",
-          "url": "https://habr.com/ru/articles/1107322/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107322"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Anthropic выпустила плагин Claude for Manufacturing для производства",
-          "url": "https://tproger.ru/news/anthropic-vypustila-plagin-claude-for-manufacturing-dlya-proizvod"
-        },
-        {
-          "title": "Anthropic разрешила запускать Claude Managed Agents на своих серверах",
-          "url": "https://tproger.ru/news/anthropic-razrewila-zapuskat-claude-managed-agents-na-svoih-ser"
-        },
-        {
-          "title": "Независимый тест Gemini 4 Hydrogen: мало галлюцинаций, слабый терминал",
-          "url": "https://tproger.ru/news/nezavisimyj-test-gemini-4-hydrogen-malo-gallyucinacij-slabyj-te"
-        },
-        {
-          "title": "Anthropic пустила Claude в Google Meet: заметки и документы прямо в звонке",
-          "url": "https://tproger.ru/news/anthropic-pustila-claude-v-google-meet-zametki-i-dokumenty-pryam"
-        },
-        {
-          "title": "Google выпустила Gemini 4 Hydrogen с бесплатным доступом в API",
-          "url": "https://tproger.ru/news/google-vypustila-gemini-4-hydrogen-s-besplatnym-dostupom-v-api"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261113-0454: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261113-1352",
     "generated_at": "2026-11-13T13:52:03Z",
     "weather": {
@@ -7611,5 +7535,85 @@
       ]
     },
     "summary": "Сводка digest-20261224-2227: Самара -15.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261225-0431",
+    "generated_at": "2026-12-25T04:31:03Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -14.3,
+      "feels_like_c": -18.6,
+      "description": "Пасмурно",
+      "wind_ms": 3.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Tesla продала первый беспилотный автомобиль Cybercab без руля и педалей частному клиенту — машина сама доехала с завода к дому покупателя",
+          "url": "https://vc.ru/transport/3349822-tesla-pervyi-bespilotnyi-cybercab?from=rss"
+        },
+        {
+          "title": "Стартап Immortal Protocols представил смартфон за $99 с шестью приложениями — остальные пользователям предлагают «навайбкодить» самостоятельно",
+          "url": "https://vc.ru/tech/3351329-smartfon-violet-phone-za-99-dollarov-s-otkrytym-kodom?from=rss"
+        },
+        {
+          "title": "Госдума приняла законопроект, который позволит президенту России вводить ограничения и особые меры в сфере связи и ИТ без дополнительных изменений законодательства",
+          "url": "https://vc.ru/legal/3349896-prezident-rossii-poluchit-novye-polnomochiya-v-sfere-svyazi-i-it?from=rss"
+        },
+        {
+          "title": "К SpaceX подали иск после смерти 24-летнего техника — по словам матери, он болел, но продолжал работать по 80 часов в неделю и не мог посетить врача",
+          "url": "https://vc.ru/legal/3351571-k-spacex-podali-isk-posle-smerti-24-letnego-tehnika-po-slovam-materi-on-bolel-no-prodolzhal-rabotat-po-80-chasov-v-nedelyu-i-ne-mog-posetit-vracha?from=rss"
+        },
+        {
+          "title": "«Яндекс» сообщил о запуске в трёх районах Москвы роботакси «нового поколения» — с обновлённым ПО и вторым бортовым компьютером",
+          "url": "https://vc.ru/transport/3350113-yandeks-zapuskayet-robotaksi-novogo-pokoleniyu-v-moskve?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "В «Яндекс Go» появилось роботакси нового поколения на базе гибридного кроссовера Kaiyi X7",
+          "url": "https://habr.com/ru/articles/1124938/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124938"
+        },
+        {
+          "title": "Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW",
+          "url": "https://habr.com/ru/articles/1124488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124488"
+        },
+        {
+          "title": "Жмите «Следующий ход»",
+          "url": "https://habr.com/ru/articles/1124932/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124932"
+        },
+        {
+          "title": "Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново",
+          "url": "https://habr.com/ru/articles/1124930/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124930"
+        },
+        {
+          "title": "Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель",
+          "url": "https://habr.com/ru/articles/1124926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124926"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Google нашла в anacron бэкдор с правами root: какие версии проверить",
+          "url": "https://tproger.ru/news/google-nawla-v-anacron-bekdor-s-pravami-root-kakie-versii-prove"
+        },
+        {
+          "title": "PaperCut просит закрыть серверы печати от интернета до выхода патча",
+          "url": "https://tproger.ru/news/papercut-prosit-zakryt-servery-pechati-ot-interneta-do-vyhoda-pa"
+        },
+        {
+          "title": "Fermion сжала модель на 26 млрд параметров до 4,8 ГБ для MacBook Air",
+          "url": "https://tproger.ru/news/fermion-szhala-model-na-26-mlrd-parametrov-do-4-8-gb-dlya-macbook"
+        },
+        {
+          "title": "Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43",
+          "url": "https://tproger.ru/news/inferrax-zapustil-mistral-5-nano-na-mac-v-23-gib-pamyati-vmesto-4"
+        },
+        {
+          "title": "OpenRouter начал проверять провайдеров, обещающих не хранить промпты",
+          "url": "https://tproger.ru/news/openrouter-nachal-proveryat-provajderov-obeshhayushhih-ne-hranit-pro"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261225-0431: Самара -14.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

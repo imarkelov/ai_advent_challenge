@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261224-2227",
-  "generated_at": "2026-12-24T22:27:29Z",
+  "id": "digest-20261225-0431",
+  "generated_at": "2026-12-25T04:31:03Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -15.6,
-    "feels_like_c": -20.0,
+    "temp_c": -14.3,
+    "feels_like_c": -18.6,
     "description": "Пасмурно",
-    "wind_ms": 3.7
+    "wind_ms": 3.8
   },
   "news": {
     "vc.ru": [
@@ -23,37 +23,45 @@
         "url": "https://vc.ru/legal/3349896-prezident-rossii-poluchit-novye-polnomochiya-v-sfere-svyazi-i-it?from=rss"
       },
       {
-        "title": "«Яндекс» сообщил о запуске в трёх районах Москвы роботакси «нового поколения» — с обновлённым ПО и вторым бортовым компьютером",
-        "url": "https://vc.ru/transport/3350113-yandeks-zapuskayet-robotaksi-novogo-pokoleniyu-v-moskve?from=rss"
-      },
-      {
         "title": "К SpaceX подали иск после смерти 24-летнего техника — по словам матери, он болел, но продолжал работать по 80 часов в неделю и не мог посетить врача",
         "url": "https://vc.ru/legal/3351571-k-spacex-podali-isk-posle-smerti-24-letnego-tehnika-po-slovam-materi-on-bolel-no-prodolzhal-rabotat-po-80-chasov-v-nedelyu-i-ne-mog-posetit-vracha?from=rss"
+      },
+      {
+        "title": "«Яндекс» сообщил о запуске в трёх районах Москвы роботакси «нового поколения» — с обновлённым ПО и вторым бортовым компьютером",
+        "url": "https://vc.ru/transport/3350113-yandeks-zapuskayet-robotaksi-novogo-pokoleniyu-v-moskve?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест",
-        "url": "https://habr.com/ru/articles/1124918/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124918"
+        "title": "В «Яндекс Go» появилось роботакси нового поколения на базе гибридного кроссовера Kaiyi X7",
+        "url": "https://habr.com/ru/articles/1124938/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124938"
       },
       {
-        "title": "Как мы с ИИ программу делали: USB-логгер для мультиметра UNI-T UT61E+",
-        "url": "https://habr.com/ru/articles/1124904/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124904"
+        "title": "Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW",
+        "url": "https://habr.com/ru/articles/1124488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124488"
       },
       {
-        "title": "Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня",
-        "url": "https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902"
+        "title": "Жмите «Следующий ход»",
+        "url": "https://habr.com/ru/articles/1124932/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124932"
       },
       {
-        "title": "Один неудачный день: что общего у самых дорогих киберинцидентов?",
-        "url": "https://habr.com/ru/articles/1124912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124912"
+        "title": "Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново",
+        "url": "https://habr.com/ru/articles/1124930/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124930"
       },
       {
-        "title": "Как устроена физика заноса",
-        "url": "https://habr.com/ru/articles/1124910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124910"
+        "title": "Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель",
+        "url": "https://habr.com/ru/articles/1124926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124926"
       }
     ],
     "tproger": [
+      {
+        "title": "Google нашла в anacron бэкдор с правами root: какие версии проверить",
+        "url": "https://tproger.ru/news/google-nawla-v-anacron-bekdor-s-pravami-root-kakie-versii-prove"
+      },
+      {
+        "title": "PaperCut просит закрыть серверы печати от интернета до выхода патча",
+        "url": "https://tproger.ru/news/papercut-prosit-zakryt-servery-pechati-ot-interneta-do-vyhoda-pa"
+      },
       {
         "title": "Fermion сжала модель на 26 млрд параметров до 4,8 ГБ для MacBook Air",
         "url": "https://tproger.ru/news/fermion-szhala-model-na-26-mlrd-parametrov-do-4-8-gb-dlya-macbook"
@@ -65,16 +73,8 @@
       {
         "title": "OpenRouter начал проверять провайдеров, обещающих не хранить промпты",
         "url": "https://tproger.ru/news/openrouter-nachal-proveryat-provajderov-obeshhayushhih-ne-hranit-pro"
-      },
-      {
-        "title": "Рынок труда в IT в 2027 году: кого будут нанимать и за какие навыки платить",
-        "url": "https://tproger.ru/articles/rynok-truda-v-it-v-2027-godu-kogo-budut-nanimat-i-za-kakie-nav"
-      },
-      {
-        "title": "Своё железо или облако для ИИ: когда аренда GPU выгоднее покупки",
-        "url": "https://tproger.ru/articles/svoyo-zhelezo-ili-oblako-dlya-ii-kogda-arenda-gpu-vygodnee-pokupki"
       }
     ]
   },
-  "summary": "Сводка digest-20261224-2227: Самара -15.6°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261225-0431: Самара -14.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
