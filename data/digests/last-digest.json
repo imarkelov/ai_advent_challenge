@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261225-0431",
-  "generated_at": "2026-12-25T04:31:03Z",
+  "id": "digest-20261225-1259",
+  "generated_at": "2026-12-25T12:59:43Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -14.3,
-    "feels_like_c": -18.6,
+    "temp_c": -8.9,
+    "feels_like_c": -12.9,
     "description": "Пасмурно",
     "wind_ms": 3.8
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Tesla продала первый беспилотный автомобиль Cybercab без руля и педалей частному клиенту — машина сама доехала с завода к дому покупателя",
-        "url": "https://vc.ru/transport/3349822-tesla-pervyi-bespilotnyi-cybercab?from=rss"
+        "title": "ЦБ частично ограничил работу краудлендинговой платформы JetLend и потребовал сменить её гендиректора",
+        "url": "https://vc.ru/money/3353143-cb-chastichno-ogranichil-rabotu-kraudlendingovoi-platformy-jetlend-i-potreboval-smenit-ee-gendirektora?from=rss"
       },
       {
-        "title": "Стартап Immortal Protocols представил смартфон за $99 с шестью приложениями — остальные пользователям предлагают «навайбкодить» самостоятельно",
-        "url": "https://vc.ru/tech/3351329-smartfon-violet-phone-za-99-dollarov-s-otkrytym-kodom?from=rss"
+        "title": "Глава Минцифры: Samsung разблокировала доступ к сети 5G в России",
+        "url": "https://vc.ru/services/3352910-glava-mincifry-samsung-razblokirovala-dostup-k-seti-5g-v-rossii?from=rss"
       },
       {
-        "title": "Госдума приняла законопроект, который позволит президенту России вводить ограничения и особые меры в сфере связи и ИТ без дополнительных изменений законодательства",
-        "url": "https://vc.ru/legal/3349896-prezident-rossii-poluchit-novye-polnomochiya-v-sfere-svyazi-i-it?from=rss"
+        "title": "Российский разработчик нейроинтерфейсов и голубей-«биодронов» Neiry привлёк 400 млн рублей",
+        "url": "https://vc.ru/future/3353229-rossiiskii-razrabotchik-neirointerfeisov-i-golubei-biodronov-neiry-privlek-400-mln-rublei?from=rss"
       },
       {
-        "title": "К SpaceX подали иск после смерти 24-летнего техника — по словам матери, он болел, но продолжал работать по 80 часов в неделю и не мог посетить врача",
-        "url": "https://vc.ru/legal/3351571-k-spacex-podali-isk-posle-smerti-24-letnego-tehnika-po-slovam-materi-on-bolel-no-prodolzhal-rabotat-po-80-chasov-v-nedelyu-i-ne-mog-posetit-vracha?from=rss"
+        "title": "OpenAI запланировала запустить розничную сеть продаж своего будущего устройства и нанимает сотрудников — за разработку стратегии предлагают до $423 тысяч в год и долю акций",
+        "url": "https://vc.ru/tech/3353647-openai-zaplanirovala-zapustit-roznichnuyu-set-prodazh-svoego-budushego-ustroistva-i-nanimaet-sotrudnikov-za-razrabotku-strategii-predlagayut-do-423-tysyach-v-god-i-dolyu-akcii?from=rss"
       },
       {
-        "title": "«Яндекс» сообщил о запуске в трёх районах Москвы роботакси «нового поколения» — с обновлённым ПО и вторым бортовым компьютером",
-        "url": "https://vc.ru/transport/3350113-yandeks-zapuskayet-robotaksi-novogo-pokoleniyu-v-moskve?from=rss"
+        "title": "«WB Банк» запустил кешбэк рублями",
+        "url": "https://vc.ru/money/3353585-wb-bank-zapustil-keshbek-rublyami?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "В «Яндекс Go» появилось роботакси нового поколения на базе гибридного кроссовера Kaiyi X7",
-        "url": "https://habr.com/ru/articles/1124938/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124938"
+        "title": "Российские физики объединили алгоритм Гровера с квантовой симуляцией",
+        "url": "https://habr.com/ru/articles/1125162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125162"
       },
       {
-        "title": "Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW",
-        "url": "https://habr.com/ru/articles/1124488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124488"
+        "title": "Три минуты до закрытия",
+        "url": "https://habr.com/ru/articles/1124422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124422"
       },
       {
-        "title": "Жмите «Следующий ход»",
-        "url": "https://habr.com/ru/articles/1124932/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124932"
+        "title": "Как пережить новогодние каникулы без киберинцидентов: рекомендации «Солара», Ozon, ДОМ.РФ и «Галс-Девелопмента»",
+        "url": "https://habr.com/ru/companies/solarsecurity/articles/1125132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125132"
       },
       {
-        "title": "Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново",
-        "url": "https://habr.com/ru/articles/1124930/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124930"
+        "title": "ImpactBench: попытка измерить, как ИИ ведет себя по отношению к человеку",
+        "url": "https://habr.com/ru/companies/ru_mts/articles/1107364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107364"
       },
       {
-        "title": "Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель",
-        "url": "https://habr.com/ru/articles/1124926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124926"
+        "title": "Гудбай видяха: Нейросеть лишили её главного двигателя, но она продолжила работать",
+        "url": "https://habr.com/ru/companies/studyai/articles/1125156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125156"
       }
     ],
     "tproger": [
       {
-        "title": "Google нашла в anacron бэкдор с правами root: какие версии проверить",
-        "url": "https://tproger.ru/news/google-nawla-v-anacron-bekdor-s-pravami-root-kakie-versii-prove"
+        "title": "Таймаут — это не «ошибка», а «не знаю»: как не выполнить запрос к внешнему API дважды",
+        "url": "https://tproger.ru/articles/timeouterror-ne-znachit-order-ne-prowyol-kak-bot-otkryvaet-odnu"
       },
       {
-        "title": "PaperCut просит закрыть серверы печати от интернета до выхода патча",
-        "url": "https://tproger.ru/news/papercut-prosit-zakryt-servery-pechati-ot-interneta-do-vyhoda-pa"
+        "title": "Память агента — это git: как сделать, чтобы сессия в понедельник знала, чем закончилась пятница",
+        "url": "https://tproger.ru/articles/pamyat-agenta-eto-git-kak-sdelat-chtoby-sessiya-v-ponedelnik"
       },
       {
-        "title": "Fermion сжала модель на 26 млрд параметров до 4,8 ГБ для MacBook Air",
-        "url": "https://tproger.ru/news/fermion-szhala-model-na-26-mlrd-parametrov-do-4-8-gb-dlya-macbook"
+        "title": "«Почти готово»: почему тимлид узнаёт о проблеме последним",
+        "url": "https://tproger.ru/articles/pochti-gotovo-pochemu-timlid-uznayot-o-probleme-poslednim"
       },
       {
-        "title": "Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43",
-        "url": "https://tproger.ru/news/inferrax-zapustil-mistral-5-nano-na-mac-v-23-gib-pamyati-vmesto-4"
+        "title": "Сколько стоит повторный прогон тестов перед релизом",
+        "url": "https://tproger.ru/articles/skolko-stoit-povtornyj-progon-testov-pered-relizom"
       },
       {
-        "title": "OpenRouter начал проверять провайдеров, обещающих не хранить промпты",
-        "url": "https://tproger.ru/news/openrouter-nachal-proveryat-provajderov-obeshhayushhih-ne-hranit-pro"
+        "title": "Google сбросила квоты Gemini в Antigravity, недельный график не сдвинулся",
+        "url": "https://tproger.ru/news/google-sbrosila-kvoty-gemini-v-antigravity-nedelnyj-grafik-ne"
       }
     ]
   },
-  "summary": "Сводка digest-20261225-0431: Самара -14.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261225-1259: Самара -8.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
