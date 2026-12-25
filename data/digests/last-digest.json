@@ -1,59 +1,71 @@
 {
-  "id": "digest-20261225-1259",
-  "generated_at": "2026-12-25T12:59:43Z",
+  "id": "digest-20261225-2226",
+  "generated_at": "2026-12-25T22:26:31Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.9,
-    "feels_like_c": -12.9,
+    "temp_c": -7.9,
+    "feels_like_c": -12.0,
     "description": "Пасмурно",
-    "wind_ms": 3.8
+    "wind_ms": 4.5
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
+        "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+      },
+      {
+        "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
+        "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss"
+      },
       {
         "title": "ЦБ частично ограничил работу краудлендинговой платформы JetLend и потребовал сменить её гендиректора",
         "url": "https://vc.ru/money/3353143-cb-chastichno-ogranichil-rabotu-kraudlendingovoi-platformy-jetlend-i-potreboval-smenit-ee-gendirektora?from=rss"
       },
       {
-        "title": "Глава Минцифры: Samsung разблокировала доступ к сети 5G в России",
-        "url": "https://vc.ru/services/3352910-glava-mincifry-samsung-razblokirovala-dostup-k-seti-5g-v-rossii?from=rss"
-      },
-      {
-        "title": "Российский разработчик нейроинтерфейсов и голубей-«биодронов» Neiry привлёк 400 млн рублей",
-        "url": "https://vc.ru/future/3353229-rossiiskii-razrabotchik-neirointerfeisov-i-golubei-biodronov-neiry-privlek-400-mln-rublei?from=rss"
-      },
-      {
         "title": "OpenAI запланировала запустить розничную сеть продаж своего будущего устройства и нанимает сотрудников — за разработку стратегии предлагают до $423 тысяч в год и долю акций",
-        "url": "https://vc.ru/tech/3353647-openai-zaplanirovala-zapustit-roznichnuyu-set-prodazh-svoego-budushego-ustroistva-i-nanimaet-sotrudnikov-za-razrabotku-strategii-predlagayut-do-423-tysyach-v-god-i-dolyu-akcii?from=rss"
+        "url": "https://vc.ru/tech/3353647-openai-planirovat-zapustit-roznichnuyu-set?from=rss"
       },
       {
-        "title": "«WB Банк» запустил кешбэк рублями",
-        "url": "https://vc.ru/money/3353585-wb-bank-zapustil-keshbek-rublyami?from=rss"
+        "title": "«Небо не принадлежит человеку, компании или государству»: астрономы предупреждают, что создание орбитальных дата-центров нанесёт ущерб науке и озоновому слою",
+        "url": "https://vc.ru/future/3352707-nebo-ne-prinadlezhit-cheloveku-kompanii-ili-gosudarstvu-astronomy-preduprezhdayut-chto-sozdanie-orbitalnyh-data-centrov-naneset-usherb-nauke-i-ozonovomu-sloyu?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Российские физики объединили алгоритм Гровера с квантовой симуляцией",
-        "url": "https://habr.com/ru/articles/1125162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125162"
+        "title": "Запускаем Qwen4-35B-A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем ~100 токенов/с",
+        "url": "https://habr.com/ru/articles/1125384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125384"
       },
       {
-        "title": "Три минуты до закрытия",
-        "url": "https://habr.com/ru/articles/1124422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124422"
+        "title": "Мои правки выкатили в прод и заплатили 0$. Баунти на UX-аудит изнутри",
+        "url": "https://habr.com/ru/articles/1125382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125382"
       },
       {
-        "title": "Как пережить новогодние каникулы без киберинцидентов: рекомендации «Солара», Ozon, ДОМ.РФ и «Галс-Девелопмента»",
-        "url": "https://habr.com/ru/companies/solarsecurity/articles/1125132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125132"
+        "title": "Локальная модель для 152-ФЗ: сервер сам по себе ничего не закрывает",
+        "url": "https://habr.com/ru/articles/1117856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117856"
       },
       {
-        "title": "ImpactBench: попытка измерить, как ИИ ведет себя по отношению к человеку",
-        "url": "https://habr.com/ru/companies/ru_mts/articles/1107364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107364"
+        "title": "Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок",
+        "url": "https://habr.com/ru/articles/1125372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125372"
       },
       {
-        "title": "Гудбай видяха: Нейросеть лишили её главного двигателя, но она продолжила работать",
-        "url": "https://habr.com/ru/companies/studyai/articles/1125156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125156"
+        "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
+        "url": "https://habr.com/ru/articles/1125370/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125370"
       }
     ],
     "tproger": [
+      {
+        "title": "Ant Group выложила веса Ling-3.3-flash на 560 млрд параметров под MIT",
+        "url": "https://tproger.ru/news/ant-group-vylozhila-vesa-ling-3-3-flash-na-560-mlrd-parametrov-po"
+      },
+      {
+        "title": "OpenAI пообещала сброс лимитов Codex до 00:00 мск 26 декабря",
+        "url": "https://tproger.ru/news/openai-poobeshhala-sbros-limitov-codex-do-00-00-msk-26-dekabrya"
+      },
+      {
+        "title": "Как оценить скорость локальной нейросети ещё до скачивания",
+        "url": "https://tproger.ru/articles/kak-ocenit-skorost-lokalnoj-nejroseti-eshhyo-do-skachivaniya"
+      },
       {
         "title": "Таймаут — это не «ошибка», а «не знаю»: как не выполнить запрос к внешнему API дважды",
         "url": "https://tproger.ru/articles/timeouterror-ne-znachit-order-ne-prowyol-kak-bot-otkryvaet-odnu"
@@ -61,20 +73,8 @@
       {
         "title": "Память агента — это git: как сделать, чтобы сессия в понедельник знала, чем закончилась пятница",
         "url": "https://tproger.ru/articles/pamyat-agenta-eto-git-kak-sdelat-chtoby-sessiya-v-ponedelnik"
-      },
-      {
-        "title": "«Почти готово»: почему тимлид узнаёт о проблеме последним",
-        "url": "https://tproger.ru/articles/pochti-gotovo-pochemu-timlid-uznayot-o-probleme-poslednim"
-      },
-      {
-        "title": "Сколько стоит повторный прогон тестов перед релизом",
-        "url": "https://tproger.ru/articles/skolko-stoit-povtornyj-progon-testov-pered-relizom"
-      },
-      {
-        "title": "Google сбросила квоты Gemini в Antigravity, недельный график не сдвинулся",
-        "url": "https://tproger.ru/news/google-sbrosila-kvoty-gemini-v-antigravity-nedelnyj-grafik-ne"
       }
     ]
   },
-  "summary": "Сводка digest-20261225-1259: Самара -8.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261225-2226: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
