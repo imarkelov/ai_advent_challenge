@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261225-2226",
-  "generated_at": "2026-12-25T22:26:31Z",
+  "id": "digest-20261226-0428",
+  "generated_at": "2026-12-26T04:28:49Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -7.9,
-    "feels_like_c": -12.0,
+    "temp_c": -8.7,
+    "feels_like_c": -13.0,
     "description": "Пасмурно",
-    "wind_ms": 4.5
+    "wind_ms": 6.2
   },
   "news": {
     "vc.ru": [
@@ -33,48 +33,48 @@
     ],
     "habr": [
       {
-        "title": "Запускаем Qwen4-35B-A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем ~100 токенов/с",
-        "url": "https://habr.com/ru/articles/1125384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125384"
+        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+        "url": "https://habr.com/ru/articles/1125398/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125398"
       },
       {
-        "title": "Мои правки выкатили в прод и заплатили 0$. Баунти на UX-аудит изнутри",
-        "url": "https://habr.com/ru/articles/1125382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125382"
+        "title": "Не то золото, что блестит, или интервью с коллекционерами из разных стран. Часть 11. Дания",
+        "url": "https://habr.com/ru/articles/1125396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125396"
       },
       {
-        "title": "Локальная модель для 152-ФЗ: сервер сам по себе ничего не закрывает",
-        "url": "https://habr.com/ru/articles/1117856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117856"
+        "title": "462°C, 89 атмосфер и 127 минут жизни: как инженеры «Венеры-13» заставили электронику работать в аду",
+        "url": "https://habr.com/ru/articles/1125394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125394"
       },
       {
-        "title": "Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок",
-        "url": "https://habr.com/ru/articles/1125372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125372"
+        "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
+        "url": "https://habr.com/ru/articles/1125392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125392"
       },
       {
-        "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
-        "url": "https://habr.com/ru/articles/1125370/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125370"
+        "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
+        "url": "https://habr.com/ru/articles/1125390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125390"
       }
     ],
     "tproger": [
+      {
+        "title": "Apple закрыла уязвимость iPhone, которую могли использовать в атаках",
+        "url": "https://tproger.ru/news/apple-zakryla-uyazvimost-iphone-kotoruyu-mogli-ispolzovat-v-at"
+      },
+      {
+        "title": "ИИ-агенты выдали себя за полковника ВВС и вошли на платформу Пентагона",
+        "url": "https://tproger.ru/news/ii-agenty-vydali-sebya-za-polkovnika-vvs-i-vowli-na-platformu-pen"
+      },
       {
         "title": "Ant Group выложила веса Ling-3.3-flash на 560 млрд параметров под MIT",
         "url": "https://tproger.ru/news/ant-group-vylozhila-vesa-ling-3-3-flash-na-560-mlrd-parametrov-po"
       },
       {
-        "title": "OpenAI пообещала сброс лимитов Codex до 00:00 мск 26 декабря",
+        "title": "OpenAI сбросила лимиты Codex и пообещала ещё один сброс 27 декабря",
         "url": "https://tproger.ru/news/openai-poobeshhala-sbros-limitov-codex-do-00-00-msk-26-dekabrya"
       },
       {
         "title": "Как оценить скорость локальной нейросети ещё до скачивания",
         "url": "https://tproger.ru/articles/kak-ocenit-skorost-lokalnoj-nejroseti-eshhyo-do-skachivaniya"
-      },
-      {
-        "title": "Таймаут — это не «ошибка», а «не знаю»: как не выполнить запрос к внешнему API дважды",
-        "url": "https://tproger.ru/articles/timeouterror-ne-znachit-order-ne-prowyol-kak-bot-otkryvaet-odnu"
-      },
-      {
-        "title": "Память агента — это git: как сделать, чтобы сессия в понедельник знала, чем закончилась пятница",
-        "url": "https://tproger.ru/articles/pamyat-agenta-eto-git-kak-sdelat-chtoby-sessiya-v-ponedelnik"
       }
     ]
   },
-  "summary": "Сводка digest-20261225-2226: Самара -7.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261226-0428: Самара -8.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
