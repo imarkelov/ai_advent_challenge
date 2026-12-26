@@ -1,59 +1,71 @@
 {
-  "id": "digest-20261226-1222",
-  "generated_at": "2026-12-26T12:22:14Z",
+  "id": "digest-20261226-2120",
+  "generated_at": "2026-12-26T21:20:53Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.1,
-    "feels_like_c": -9.3,
+    "temp_c": -3.7,
+    "feels_like_c": -8.3,
     "description": "Пасмурно",
-    "wind_ms": 8.6
+    "wind_ms": 12.4
   },
   "news": {
     "vc.ru": [
       {
-        "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
-        "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+        "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
+        "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
+      },
+      {
+        "title": "День 1767: сильнее всего в 2026 году упали зарплатные предложения у коллекторов, водителей, менеджеров в ресторанах и промоутеров — HeadHunter",
+        "url": "https://vc.ru/hr/3355703-snizhenie-zarplatnyh-predlozhenij-dlya-kollektorov-voditelej-i-menedzherov?from=rss"
       },
       {
         "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
         "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
       },
       {
+        "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
+        "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+      },
+      {
         "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
         "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss"
-      },
-      {
-        "title": "ЦБ частично ограничил работу краудлендинговой платформы JetLend и потребовал сменить её гендиректора",
-        "url": "https://vc.ru/money/3353143-cb-chastichno-ogranichil-rabotu-kraudlendingovoi-platformy-jetlend-i-potreboval-smenit-ee-gendirektora?from=rss"
-      },
-      {
-        "title": "OpenAI запланировала запустить розничную сеть продаж своего будущего устройства и нанимает сотрудников — за разработку стратегии предлагают до $423 тысяч в год и долю акций",
-        "url": "https://vc.ru/tech/3353647-openai-planirovat-zapustit-roznichnuyu-set?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Китайские LLM с открытыми весами: почему бизнесу важна не только цена токена",
-        "url": "https://habr.com/ru/companies/bothub/articles/1125450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125450"
+        "title": "Хватит хоронить профессию: почему ИИ-агенты 2026 года — это просто новый компилятор",
+        "url": "https://habr.com/ru/articles/1125552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125552"
       },
       {
-        "title": "Vibegresso",
-        "url": "https://habr.com/ru/companies/postgrespro/articles/1119964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119964"
+        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+        "url": "https://habr.com/ru/articles/1125546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125546"
       },
       {
-        "title": "Вайб-кодинг как нечаянный копипаст",
-        "url": "https://habr.com/ru/articles/1125444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125444"
+        "title": "Полная функция Кеплера: как закон движения планет превращает пилу в меандр",
+        "url": "https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456"
       },
       {
-        "title": "Одна работа, один бот: выкладываю инструкции и скиллы своих ботов",
-        "url": "https://habr.com/ru/articles/1125434/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125434"
+        "title": "Куда исчезли 444 байта?",
+        "url": "https://habr.com/ru/articles/1125540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125540"
       },
       {
-        "title": "Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв",
-        "url": "https://habr.com/ru/articles/1125430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125430"
+        "title": "Световой будильник из дешёвого китайского светильника: стадия планирования",
+        "url": "https://habr.com/ru/articles/1125538/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125538"
       }
     ],
     "tproger": [
+      {
+        "title": "Удалёнка, но из одной страны: анализ 27 638 IT-вакансий из базы flowjob",
+        "url": "https://tproger.ru/news/udalyonka-no-iz-odnoj-strany-analiz-27-638-it-vakansij-iz-bazy"
+      },
+      {
+        "title": "«VK Видео» вернулось на iPhone: в App Store оно называется WatchFlow",
+        "url": "https://tproger.ru/news/vk-video-vernulos-na-iphone-v-app-store-ono-nazyvaetsya-watch"
+      },
+      {
+        "title": "Сеть больниц во Флориде перешла на бумагу после атаки ИИ-инструмента",
+        "url": "https://tproger.ru/news/set-bolnic-vo-floride-perewla-na-bumagu-posle-ataki-ii-instrum"
+      },
       {
         "title": "В Госдуме связали доплату за зарубежный трафик с борьбой против VPN",
         "url": "https://tproger.ru/news/v-gosdume-svyazali-doplatu-za-zarubezhnyj-trafik-s-borboj-protiv"
@@ -61,20 +73,8 @@
       {
         "title": "Goldman Sachs ждёт роста цен на ПК ещё на 10% к концу 2027 года",
         "url": "https://tproger.ru/news/goldman-sachs-zhdyot-rosta-cen-na-pk-eshhyo-na-10-k-koncu-2027-goda"
-      },
-      {
-        "title": "«Яндекс» выступил против обязательного российского ИИ в ряде отраслей",
-        "url": "https://tproger.ru/news/yandeks-vystupil-protiv-obyazatelnogo-rossijskogo-ii-v-ryade-otr"
-      },
-      {
-        "title": "Bitbucket принял рабочие репозитории за заброшенные и отключил их",
-        "url": "https://tproger.ru/news/bitbucket-prinyal-rabochie-repozitorii-za-zabrowennye-i-otklyuchil-i"
-      },
-      {
-        "title": "Хостер SpaceWeb сбрасывает пароли почты после атаки хакеров",
-        "url": "https://tproger.ru/news/hoster-spaceweb-sbrasyvaet-paroli-pochty-posle-ataki-hakerov"
       }
     ]
   },
-  "summary": "Сводка digest-20261226-1222: Самара -5.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261226-2120: Самара -3.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261114-2156",
-    "generated_at": "2026-11-14T21:56:18Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 10.4,
-      "feels_like_c": 8.9,
-      "description": "Небольшой дождь",
-      "wind_ms": 9.7
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Tesla начала предлагать «избранным» клиентам купить Cybercab без руля и педалей для личного пользования — для поездок нужна подписка за $300 в месяц",
-          "url": "https://vc.ru/transport/3255207-tesla-predlagaet-cybercab-bez-rulya-i-pedaley?from=rss"
-        },
-        {
-          "title": "Пятнадцатый полёт Starship: SpaceX отменила попытку поймать ускоритель, но ещё может вернуть корабль на космодром",
-          "url": "https://vc.ru/future/3254838-polet-starship-ot-spacex-zahvat-uskoritelya?from=rss"
-        },
-        {
-          "title": "Операторы «большой четвёрки» и крупнейшие банки договорились об условиях маркировки звонков",
-          "url": "https://vc.ru/services/3255087-markirovka-zvonkov-ot-bankov?from=rss"
-        },
-        {
-          "title": "Генпрокуратура Казахстана потребовала проверить работу Yandex Qazaqstan из-за недавних сбоев в работе сервисов",
-          "url": "https://vc.ru/legal/3255334-genprokuratura-kazahstana-proverit-yandex-qazaqstan?from=rss"
-        },
-        {
-          "title": "Mercedes решила прекратить «все дальнейшие инвестиции» в Германии и рассматривает возможность закрытия заводов — FT",
-          "url": "https://vc.ru/transport/3253532-mercedes-prekrashchaet-investitsii-v-germanii?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "[Перевод] Проблема торга",
-          "url": "https://habr.com/ru/articles/1100308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1100308"
-        },
-        {
-          "title": "Блокировка Claude, потому что ты русский",
-          "url": "https://habr.com/ru/articles/1107934/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107934"
-        },
-        {
-          "title": "Роман как сложная система: применяем стиль разработки ПО к написанию художественного произведения",
-          "url": "https://habr.com/ru/articles/1107932/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107932"
-        },
-        {
-          "title": "НАУЧИТЬ AI ПОНИМАТЬ СТРОИТЕЛЬНЫЙ ОБЪЕКТ",
-          "url": "https://habr.com/ru/articles/1107928/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107928"
-        },
-        {
-          "title": "Семь способов обмануть себя метриками: как я измерял точность ИИ-проверки ЕГЭ",
-          "url": "https://habr.com/ru/articles/1107926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107926"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Как отравляют данные для ИИ-моделей и как разработчику найти подмену",
-          "url": "https://tproger.ru/articles/kak-otravlyayut-dannye-dlya-ii-modelej-i-kak-razrabotchiku-najti-pod-2"
-        },
-        {
-          "title": "OpenRouter за неделю добавил 20 моделей: что брать для агентов и голоса",
-          "url": "https://tproger.ru/news/openrouter-za-nedelyu-dobavil-20-modelej-chto-brat-dlya-agentov-i"
-        },
-        {
-          "title": "Alibaba открыла превью Qwen4-Max: в API только через подписку Token Plan",
-          "url": "https://tproger.ru/news/alibaba-otkryla-prevyu-qwen4-max-v-api-tolko-cherez-podpisku-to"
-        },
-        {
-          "title": "Суд в США не стал закрывать иск о лимитах Claude Max к Anthropic",
-          "url": "https://tproger.ru/news/sud-v-swa-ne-stal-zakryvat-isk-o-limitah-claude-max-k-anthropic"
-        },
-        {
-          "title": "Атакующие охотятся за токенами Claude Code и MCP: что проверить",
-          "url": "https://tproger.ru/news/atakuyushhie-ohotyatsya-za-tokenami-claude-code-i-mcp-chto-proverit"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261114-2156: Самара 10.4°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261115-0439",
     "generated_at": "2026-11-15T04:39:44Z",
     "weather": {
@@ -7619,5 +7539,85 @@
       ]
     },
     "summary": "Сводка digest-20261226-1222: Самара -5.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261226-2120",
+    "generated_at": "2026-12-26T21:20:53Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -3.7,
+      "feels_like_c": -8.3,
+      "description": "Пасмурно",
+      "wind_ms": 12.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
+          "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
+        },
+        {
+          "title": "День 1767: сильнее всего в 2026 году упали зарплатные предложения у коллекторов, водителей, менеджеров в ресторанах и промоутеров — HeadHunter",
+          "url": "https://vc.ru/hr/3355703-snizhenie-zarplatnyh-predlozhenij-dlya-kollektorov-voditelej-i-menedzherov?from=rss"
+        },
+        {
+          "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
+          "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
+        },
+        {
+          "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
+          "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+        },
+        {
+          "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
+          "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Хватит хоронить профессию: почему ИИ-агенты 2026 года — это просто новый компилятор",
+          "url": "https://habr.com/ru/articles/1125552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125552"
+        },
+        {
+          "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+          "url": "https://habr.com/ru/articles/1125546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125546"
+        },
+        {
+          "title": "Полная функция Кеплера: как закон движения планет превращает пилу в меандр",
+          "url": "https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456"
+        },
+        {
+          "title": "Куда исчезли 444 байта?",
+          "url": "https://habr.com/ru/articles/1125540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125540"
+        },
+        {
+          "title": "Световой будильник из дешёвого китайского светильника: стадия планирования",
+          "url": "https://habr.com/ru/articles/1125538/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125538"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Удалёнка, но из одной страны: анализ 27 638 IT-вакансий из базы flowjob",
+          "url": "https://tproger.ru/news/udalyonka-no-iz-odnoj-strany-analiz-27-638-it-vakansij-iz-bazy"
+        },
+        {
+          "title": "«VK Видео» вернулось на iPhone: в App Store оно называется WatchFlow",
+          "url": "https://tproger.ru/news/vk-video-vernulos-na-iphone-v-app-store-ono-nazyvaetsya-watch"
+        },
+        {
+          "title": "Сеть больниц во Флориде перешла на бумагу после атаки ИИ-инструмента",
+          "url": "https://tproger.ru/news/set-bolnic-vo-floride-perewla-na-bumagu-posle-ataki-ii-instrum"
+        },
+        {
+          "title": "В Госдуме связали доплату за зарубежный трафик с борьбой против VPN",
+          "url": "https://tproger.ru/news/v-gosdume-svyazali-doplatu-za-zarubezhnyj-trafik-s-borboj-protiv"
+        },
+        {
+          "title": "Goldman Sachs ждёт роста цен на ПК ещё на 10% к концу 2027 года",
+          "url": "https://tproger.ru/news/goldman-sachs-zhdyot-rosta-cen-na-pk-eshhyo-na-10-k-koncu-2027-goda"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261226-2120: Самара -3.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
