@@ -1,18 +1,22 @@
 {
-  "id": "digest-20261226-0428",
-  "generated_at": "2026-12-26T04:28:49Z",
+  "id": "digest-20261226-1222",
+  "generated_at": "2026-12-26T12:22:14Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.7,
-    "feels_like_c": -13.0,
+    "temp_c": -5.1,
+    "feels_like_c": -9.3,
     "description": "Пасмурно",
-    "wind_ms": 6.2
+    "wind_ms": 8.6
   },
   "news": {
     "vc.ru": [
       {
         "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
         "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+      },
+      {
+        "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
+        "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
       },
       {
         "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
@@ -25,56 +29,52 @@
       {
         "title": "OpenAI запланировала запустить розничную сеть продаж своего будущего устройства и нанимает сотрудников — за разработку стратегии предлагают до $423 тысяч в год и долю акций",
         "url": "https://vc.ru/tech/3353647-openai-planirovat-zapustit-roznichnuyu-set?from=rss"
-      },
-      {
-        "title": "«Небо не принадлежит человеку, компании или государству»: астрономы предупреждают, что создание орбитальных дата-центров нанесёт ущерб науке и озоновому слою",
-        "url": "https://vc.ru/future/3352707-nebo-ne-prinadlezhit-cheloveku-kompanii-ili-gosudarstvu-astronomy-preduprezhdayut-chto-sozdanie-orbitalnyh-data-centrov-naneset-usherb-nauke-i-ozonovomu-sloyu?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
-        "url": "https://habr.com/ru/articles/1125398/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125398"
+        "title": "Китайские LLM с открытыми весами: почему бизнесу важна не только цена токена",
+        "url": "https://habr.com/ru/companies/bothub/articles/1125450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125450"
       },
       {
-        "title": "Не то золото, что блестит, или интервью с коллекционерами из разных стран. Часть 11. Дания",
-        "url": "https://habr.com/ru/articles/1125396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125396"
+        "title": "Vibegresso",
+        "url": "https://habr.com/ru/companies/postgrespro/articles/1119964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119964"
       },
       {
-        "title": "462°C, 89 атмосфер и 127 минут жизни: как инженеры «Венеры-13» заставили электронику работать в аду",
-        "url": "https://habr.com/ru/articles/1125394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125394"
+        "title": "Вайб-кодинг как нечаянный копипаст",
+        "url": "https://habr.com/ru/articles/1125444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125444"
       },
       {
-        "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
-        "url": "https://habr.com/ru/articles/1125392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125392"
+        "title": "Одна работа, один бот: выкладываю инструкции и скиллы своих ботов",
+        "url": "https://habr.com/ru/articles/1125434/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125434"
       },
       {
-        "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
-        "url": "https://habr.com/ru/articles/1125390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125390"
+        "title": "Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв",
+        "url": "https://habr.com/ru/articles/1125430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125430"
       }
     ],
     "tproger": [
       {
-        "title": "Apple закрыла уязвимость iPhone, которую могли использовать в атаках",
-        "url": "https://tproger.ru/news/apple-zakryla-uyazvimost-iphone-kotoruyu-mogli-ispolzovat-v-at"
+        "title": "В Госдуме связали доплату за зарубежный трафик с борьбой против VPN",
+        "url": "https://tproger.ru/news/v-gosdume-svyazali-doplatu-za-zarubezhnyj-trafik-s-borboj-protiv"
       },
       {
-        "title": "ИИ-агенты выдали себя за полковника ВВС и вошли на платформу Пентагона",
-        "url": "https://tproger.ru/news/ii-agenty-vydali-sebya-za-polkovnika-vvs-i-vowli-na-platformu-pen"
+        "title": "Goldman Sachs ждёт роста цен на ПК ещё на 10% к концу 2027 года",
+        "url": "https://tproger.ru/news/goldman-sachs-zhdyot-rosta-cen-na-pk-eshhyo-na-10-k-koncu-2027-goda"
       },
       {
-        "title": "Ant Group выложила веса Ling-3.3-flash на 560 млрд параметров под MIT",
-        "url": "https://tproger.ru/news/ant-group-vylozhila-vesa-ling-3-3-flash-na-560-mlrd-parametrov-po"
+        "title": "«Яндекс» выступил против обязательного российского ИИ в ряде отраслей",
+        "url": "https://tproger.ru/news/yandeks-vystupil-protiv-obyazatelnogo-rossijskogo-ii-v-ryade-otr"
       },
       {
-        "title": "OpenAI сбросила лимиты Codex и пообещала ещё один сброс 27 декабря",
-        "url": "https://tproger.ru/news/openai-poobeshhala-sbros-limitov-codex-do-00-00-msk-26-dekabrya"
+        "title": "Bitbucket принял рабочие репозитории за заброшенные и отключил их",
+        "url": "https://tproger.ru/news/bitbucket-prinyal-rabochie-repozitorii-za-zabrowennye-i-otklyuchil-i"
       },
       {
-        "title": "Как оценить скорость локальной нейросети ещё до скачивания",
-        "url": "https://tproger.ru/articles/kak-ocenit-skorost-lokalnoj-nejroseti-eshhyo-do-skachivaniya"
+        "title": "Хостер SpaceWeb сбрасывает пароли почты после атаки хакеров",
+        "url": "https://tproger.ru/news/hoster-spaceweb-sbrasyvaet-paroli-pochty-posle-ataki-hakerov"
       }
     ]
   },
-  "summary": "Сводка digest-20261226-0428: Самара -8.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261226-1222: Самара -5.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
