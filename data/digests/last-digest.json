@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261226-2120",
-  "generated_at": "2026-12-26T21:20:53Z",
+  "id": "digest-20261227-0408",
+  "generated_at": "2026-12-27T04:08:40Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -3.7,
-    "feels_like_c": -8.3,
+    "temp_c": -5.9,
+    "feels_like_c": -10.3,
     "description": "Пасмурно",
-    "wind_ms": 12.4
+    "wind_ms": 9.1
   },
   "news": {
     "vc.ru": [
@@ -33,24 +33,24 @@
     ],
     "habr": [
       {
-        "title": "Хватит хоронить профессию: почему ИИ-агенты 2026 года — это просто новый компилятор",
-        "url": "https://habr.com/ru/articles/1125552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125552"
+        "title": "Ржавый WinDbg или демистификация загрузки символов",
+        "url": "https://habr.com/ru/articles/1125580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125580"
       },
       {
-        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
-        "url": "https://habr.com/ru/articles/1125546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125546"
+        "title": "БАБУШКА И ВНУК (управленческая басня)",
+        "url": "https://habr.com/ru/articles/1125496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125496"
       },
       {
-        "title": "Полная функция Кеплера: как закон движения планет превращает пилу в меандр",
-        "url": "https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456"
+        "title": "Пинг 2,6 секунды, 1 кадр в 20 секунд и обогрев полонием: как советские инженеры рулили «Луноходом» с Земли",
+        "url": "https://habr.com/ru/articles/1125576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125576"
       },
       {
-        "title": "Куда исчезли 444 байта?",
-        "url": "https://habr.com/ru/articles/1125540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125540"
+        "title": "Гайд: Как подготовить сайт на 1С Битрикс к сезонному пику трафика",
+        "url": "https://habr.com/ru/articles/1125574/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125574"
       },
       {
-        "title": "Световой будильник из дешёвого китайского светильника: стадия планирования",
-        "url": "https://habr.com/ru/articles/1125538/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125538"
+        "title": "[WARNING] В Debian и других производных дистрибутивах GNU/Linux выявлен бэкдор, который просуществовал целый год",
+        "url": "https://habr.com/ru/articles/1125572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125572"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261226-2120: Самара -3.7°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261227-0408: Самара -5.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
