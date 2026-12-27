@@ -1,15 +1,19 @@
 {
-  "id": "digest-20261227-0408",
-  "generated_at": "2026-12-27T04:08:40Z",
+  "id": "digest-20261227-1237",
+  "generated_at": "2026-12-27T12:37:04Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -5.9,
-    "feels_like_c": -10.3,
+    "temp_c": -7.4,
+    "feels_like_c": -11.3,
     "description": "Пасмурно",
-    "wind_ms": 9.1
+    "wind_ms": 4.7
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
+        "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
+      },
       {
         "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
         "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
@@ -25,56 +29,52 @@
       {
         "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
         "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
-      },
-      {
-        "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
-        "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Ржавый WinDbg или демистификация загрузки символов",
-        "url": "https://habr.com/ru/articles/1125580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125580"
+        "title": "Что значит объяснить решение нейросети? Часть 1. От важных признаков до вмешательств на графах",
+        "url": "https://habr.com/ru/articles/1125666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125666"
       },
       {
-        "title": "БАБУШКА И ВНУК (управленческая басня)",
-        "url": "https://habr.com/ru/articles/1125496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125496"
+        "title": "Как я выгорел от вайбкодинга с Claude в VS Code, пока делал сайт для снятия стресса",
+        "url": "https://habr.com/ru/articles/1125660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125660"
       },
       {
-        "title": "Пинг 2,6 секунды, 1 кадр в 20 секунд и обогрев полонием: как советские инженеры рулили «Луноходом» с Земли",
-        "url": "https://habr.com/ru/articles/1125576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125576"
+        "title": "Пароль ушёл не тому серверу, tmux вкладками и X-сервер в клетке: три истории из MyXterm 1.0",
+        "url": "https://habr.com/ru/articles/1125658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125658"
       },
       {
-        "title": "Гайд: Как подготовить сайт на 1С Битрикс к сезонному пику трафика",
-        "url": "https://habr.com/ru/articles/1125574/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125574"
+        "title": "Трёхосная разгрузка маховиков и гиродинов космических аппаратов без топлива: как сбрасывать кинетический момент",
+        "url": "https://habr.com/ru/articles/1125654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125654"
       },
       {
-        "title": "[WARNING] В Debian и других производных дистрибутивах GNU/Linux выявлен бэкдор, который просуществовал целый год",
-        "url": "https://habr.com/ru/articles/1125572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125572"
+        "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+        "url": "https://habr.com/ru/articles/1125650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125650"
       }
     ],
     "tproger": [
       {
+        "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
+        "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
+      },
+      {
+        "title": "WatchFlow, клиент «VK Видео», удалили из App Store меньше чем за сутки",
+        "url": "https://tproger.ru/news/watchflow-klient-vk-video-udalili-iz-app-store-menwe-chem-za"
+      },
+      {
+        "title": "Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с",
+        "url": "https://tproger.ru/news/qwen4-35b-zapustili-na-rtx-3090-bez-os-i-cuda-zayavleno-300-toke"
+      },
+      {
+        "title": "Роскомнадзор описал, кто исполняет требования Генпрокуратуры о блокировках",
+        "url": "https://tproger.ru/news/roskomnadzor-opisal-kto-ispolnyaet-trebovaniya-genprokuratury-o-b"
+      },
+      {
         "title": "Удалёнка, но из одной страны: анализ 27 638 IT-вакансий из базы flowjob",
         "url": "https://tproger.ru/news/udalyonka-no-iz-odnoj-strany-analiz-27-638-it-vakansij-iz-bazy"
-      },
-      {
-        "title": "«VK Видео» вернулось на iPhone: в App Store оно называется WatchFlow",
-        "url": "https://tproger.ru/news/vk-video-vernulos-na-iphone-v-app-store-ono-nazyvaetsya-watch"
-      },
-      {
-        "title": "Сеть больниц во Флориде перешла на бумагу после атаки ИИ-инструмента",
-        "url": "https://tproger.ru/news/set-bolnic-vo-floride-perewla-na-bumagu-posle-ataki-ii-instrum"
-      },
-      {
-        "title": "В Госдуме связали доплату за зарубежный трафик с борьбой против VPN",
-        "url": "https://tproger.ru/news/v-gosdume-svyazali-doplatu-za-zarubezhnyj-trafik-s-borboj-protiv"
-      },
-      {
-        "title": "Goldman Sachs ждёт роста цен на ПК ещё на 10% к концу 2027 года",
-        "url": "https://tproger.ru/news/goldman-sachs-zhdyot-rosta-cen-na-pk-eshhyo-na-10-k-koncu-2027-goda"
       }
     ]
   },
-  "summary": "Сводка digest-20261227-0408: Самара -5.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261227-1237: Самара -7.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261115-1323",
-    "generated_at": "2026-11-15T13:23:40Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 3.3,
-      "feels_like_c": -0.3,
-      "description": "Пасмурно",
-      "wind_ms": 9.5
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Беспрецедентно»: SpaceX впервые поймала корабль Starship с помощью «рук»-манипуляторов на стартовой площадке",
-          "url": "https://vc.ru/future/3256278-spacex-vpervye-pojala-starship-s-pomoshyu-manipulyatorov-na-starte?from=rss"
-        },
-        {
-          "title": "«Падение биткоина испытывает на прочность даже самых преданных сторонников крипторынка»",
-          "url": "https://vc.ru/crypto/3256503-padenie-bitkoina-i-ego-vliyanie-na-kriptorynok?from=rss"
-        },
-        {
-          "title": "Tesla начала предлагать «избранным» клиентам купить Cybercab без руля и педалей для личного пользования — для поездок нужна подписка за $300 в месяц",
-          "url": "https://vc.ru/transport/3255207-tesla-predlagaet-cybercab-bez-rulya-i-pedaley?from=rss"
-        },
-        {
-          "title": "Пятнадцатый полёт Starship: SpaceX отменила попытку поймать ускоритель, но ещё может вернуть корабль на космодром",
-          "url": "https://vc.ru/future/3254838-polet-starship-ot-spacex-zahvat-uskoritelya?from=rss"
-        },
-        {
-          "title": "Генпрокуратура Казахстана потребовала проверить работу Yandex Qazaqstan из-за недавних сбоев в работе сервисов",
-          "url": "https://vc.ru/legal/3255334-genprokuratura-kazahstana-proverit-yandex-qazaqstan?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Разоблачаем магию deb-пакетов",
-          "url": "https://habr.com/ru/articles/1108038/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108038"
-        },
-        {
-          "title": "Уран и сковородки: история тефлона",
-          "url": "https://habr.com/ru/companies/ruvds/articles/1105466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105466"
-        },
-        {
-          "title": "Месть за голосовые: генерирую видео с печатающими руками прямо в браузере",
-          "url": "https://habr.com/ru/articles/1108048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108048"
-        },
-        {
-          "title": "Справка llama.cpp: основные команды и параметры",
-          "url": "https://habr.com/ru/articles/1108044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108044"
-        },
-        {
-          "title": "ИИ в команде: что мы ожидаем друг от друга",
-          "url": "https://habr.com/ru/articles/1108042/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108042"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Claude Code перестал молча запускать команды в песочнице: что ещё вышло",
-          "url": "https://tproger.ru/news/claude-code-perestal-molcha-zapuskat-komandy-v-pesochnice-chto-eshh"
-        },
-        {
-          "title": "Claude Fable 5.2 и Opus 5.5 возглавили рейтинг ИИ-агентов для кода",
-          "url": "https://tproger.ru/news/claude-fable-5-2-i-opus-5-5-vozglavili-rejting-ii-agentov-dlya-ko"
-        },
-        {
-          "title": "Как отравляют данные для ИИ-моделей и как разработчику найти подмену",
-          "url": "https://tproger.ru/articles/kak-otravlyayut-dannye-dlya-ii-modelej-i-kak-razrabotchiku-najti-pod-2"
-        },
-        {
-          "title": "OpenRouter за неделю добавил 20 моделей: что брать для агентов и голоса",
-          "url": "https://tproger.ru/news/openrouter-za-nedelyu-dobavil-20-modelej-chto-brat-dlya-agentov-i"
-        },
-        {
-          "title": "Alibaba открыла превью Qwen4-Max: в API только через подписку Token Plan",
-          "url": "https://tproger.ru/news/alibaba-otkryla-prevyu-qwen4-max-v-api-tolko-cherez-podpisku-to"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261115-1323: Самара 3.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261115-2226",
     "generated_at": "2026-11-15T22:26:33Z",
     "weather": {
@@ -7619,5 +7539,85 @@
       ]
     },
     "summary": "Сводка digest-20261227-0408: Самара -5.9°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261227-1237",
+    "generated_at": "2026-12-27T12:37:04Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -7.4,
+      "feels_like_c": -11.3,
+      "description": "Пасмурно",
+      "wind_ms": 4.7
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
+          "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
+        },
+        {
+          "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
+          "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
+        },
+        {
+          "title": "День 1767: сильнее всего в 2026 году упали зарплатные предложения у коллекторов, водителей, менеджеров в ресторанах и промоутеров — HeadHunter",
+          "url": "https://vc.ru/hr/3355703-snizhenie-zarplatnyh-predlozhenij-dlya-kollektorov-voditelej-i-menedzherov?from=rss"
+        },
+        {
+          "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
+          "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
+        },
+        {
+          "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
+          "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Что значит объяснить решение нейросети? Часть 1. От важных признаков до вмешательств на графах",
+          "url": "https://habr.com/ru/articles/1125666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125666"
+        },
+        {
+          "title": "Как я выгорел от вайбкодинга с Claude в VS Code, пока делал сайт для снятия стресса",
+          "url": "https://habr.com/ru/articles/1125660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125660"
+        },
+        {
+          "title": "Пароль ушёл не тому серверу, tmux вкладками и X-сервер в клетке: три истории из MyXterm 1.0",
+          "url": "https://habr.com/ru/articles/1125658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125658"
+        },
+        {
+          "title": "Трёхосная разгрузка маховиков и гиродинов космических аппаратов без топлива: как сбрасывать кинетический момент",
+          "url": "https://habr.com/ru/articles/1125654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125654"
+        },
+        {
+          "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+          "url": "https://habr.com/ru/articles/1125650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125650"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
+          "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
+        },
+        {
+          "title": "WatchFlow, клиент «VK Видео», удалили из App Store меньше чем за сутки",
+          "url": "https://tproger.ru/news/watchflow-klient-vk-video-udalili-iz-app-store-menwe-chem-za"
+        },
+        {
+          "title": "Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с",
+          "url": "https://tproger.ru/news/qwen4-35b-zapustili-na-rtx-3090-bez-os-i-cuda-zayavleno-300-toke"
+        },
+        {
+          "title": "Роскомнадзор описал, кто исполняет требования Генпрокуратуры о блокировках",
+          "url": "https://tproger.ru/news/roskomnadzor-opisal-kto-ispolnyaet-trebovaniya-genprokuratury-o-b"
+        },
+        {
+          "title": "Удалёнка, но из одной страны: анализ 27 638 IT-вакансий из базы flowjob",
+          "url": "https://tproger.ru/news/udalyonka-no-iz-odnoj-strany-analiz-27-638-it-vakansij-iz-bazy"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261227-1237: Самара -7.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
