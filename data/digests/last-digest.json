@@ -1,15 +1,19 @@
 {
-  "id": "digest-20261227-1237",
-  "generated_at": "2026-12-27T12:37:04Z",
+  "id": "digest-20261227-2151",
+  "generated_at": "2026-12-27T21:51:34Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -7.4,
-    "feels_like_c": -11.3,
-    "description": "Пасмурно",
-    "wind_ms": 4.7
+    "temp_c": -11.6,
+    "feels_like_c": -15.7,
+    "description": "Преимущественно ясно",
+    "wind_ms": 3.6
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
+        "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
+      },
       {
         "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
         "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
@@ -25,35 +29,39 @@
       {
         "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
         "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
-      },
-      {
-        "title": "Суд приговорил сооснователя и бывшего гендиректора «Кухни на районе» к пяти с половиной годам тюрьмы по делу о массовом отравлении",
-        "url": "https://vc.ru/legal/3354010-prigovor-soosnovatelyu-kuhni-na-rayone?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Что значит объяснить решение нейросети? Часть 1. От важных признаков до вмешательств на графах",
-        "url": "https://habr.com/ru/articles/1125666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125666"
+        "title": "Почему ИИ никогда не будет нести ответственность",
+        "url": "https://habr.com/ru/articles/1125820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125820"
       },
       {
-        "title": "Как я выгорел от вайбкодинга с Claude в VS Code, пока делал сайт для снятия стресса",
-        "url": "https://habr.com/ru/articles/1125660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125660"
+        "title": "Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис",
+        "url": "https://habr.com/ru/articles/1125466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125466"
       },
       {
-        "title": "Пароль ушёл не тому серверу, tmux вкладками и X-сервер в клетке: три истории из MyXterm 1.0",
-        "url": "https://habr.com/ru/articles/1125658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125658"
+        "title": "Тайна исчезнувшей цивилизации-3: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)",
+        "url": "https://habr.com/ru/articles/1125464/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125464"
       },
       {
-        "title": "Трёхосная разгрузка маховиков и гиродинов космических аппаратов без топлива: как сбрасывать кинетический момент",
-        "url": "https://habr.com/ru/articles/1125654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125654"
+        "title": "LLM Wiki + Beads — что агент знает и что он делает",
+        "url": "https://habr.com/ru/articles/1125836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125836"
       },
       {
-        "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
-        "url": "https://habr.com/ru/articles/1125650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125650"
+        "title": "Написание технических статей стало совершенно бессмысленным",
+        "url": "https://habr.com/ru/articles/1125834/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125834"
       }
     ],
     "tproger": [
+      {
+        "title": "ИИ-ускоритель Intel D270 выдал 2119 токенов/с на 64 запросах сразу",
+        "url": "https://tproger.ru/news/ii-uskoritel-intel-d270-vydal-2119-tokenov-s-na-64-zaprosah-sra"
+      },
+      {
+        "title": "Xbox Series S превратили в домашний сервер для нейросетей Gemma и Qwen",
+        "url": "https://tproger.ru/news/xbox-series-s-prevratili-v-domawnij-server-dlya-nejrosetej-gemma"
+      },
       {
         "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
         "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
@@ -65,16 +73,8 @@
       {
         "title": "Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с",
         "url": "https://tproger.ru/news/qwen4-35b-zapustili-na-rtx-3090-bez-os-i-cuda-zayavleno-300-toke"
-      },
-      {
-        "title": "Роскомнадзор описал, кто исполняет требования Генпрокуратуры о блокировках",
-        "url": "https://tproger.ru/news/roskomnadzor-opisal-kto-ispolnyaet-trebovaniya-genprokuratury-o-b"
-      },
-      {
-        "title": "Удалёнка, но из одной страны: анализ 27 638 IT-вакансий из базы flowjob",
-        "url": "https://tproger.ru/news/udalyonka-no-iz-odnoj-strany-analiz-27-638-it-vakansij-iz-bazy"
       }
     ]
   },
-  "summary": "Сводка digest-20261227-1237: Самара -7.4°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261227-2151: Самара -11.6°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
