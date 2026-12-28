@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261227-2151",
-  "generated_at": "2026-12-27T21:51:34Z",
+  "id": "digest-20261228-0437",
+  "generated_at": "2026-12-28T04:37:48Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -11.6,
-    "feels_like_c": -15.7,
+    "temp_c": -12.8,
+    "feels_like_c": -17.0,
     "description": "Преимущественно ясно",
-    "wind_ms": 3.6
+    "wind_ms": 3.9
   },
   "news": {
     "vc.ru": [
@@ -33,27 +33,35 @@
     ],
     "habr": [
       {
-        "title": "Почему ИИ никогда не будет нести ответственность",
-        "url": "https://habr.com/ru/articles/1125820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125820"
+        "title": "Как 1С переваривает 1 млрд событий в микросервисной вселенной",
+        "url": "https://habr.com/ru/companies/cdek_blog/articles/1124654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124654"
       },
       {
-        "title": "Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис",
-        "url": "https://habr.com/ru/articles/1125466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125466"
+        "title": "[Перевод] Конец эпохи: десять лет инди-хакинга, которому ИИ положил конец (и что дальше)",
+        "url": "https://habr.com/ru/articles/1125870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125870"
       },
       {
-        "title": "Тайна исчезнувшей цивилизации-3: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)",
-        "url": "https://habr.com/ru/articles/1125464/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125464"
+        "title": "Релиз открытого проекта Coreboot 26.12, представляющего альтернативы проприетарным прошивкам",
+        "url": "https://habr.com/ru/articles/1125762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125762"
       },
       {
-        "title": "LLM Wiki + Beads — что агент знает и что он делает",
-        "url": "https://habr.com/ru/articles/1125836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125836"
+        "title": "Вышла стабильная версия свободного 2D САПР LibreCAD 2.2.1.7",
+        "url": "https://habr.com/ru/articles/1125628/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125628"
       },
       {
-        "title": "Написание технических статей стало совершенно бессмысленным",
-        "url": "https://habr.com/ru/articles/1125834/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125834"
+        "title": "[Перевод] Как я научил агента показывать свою работу на видео",
+        "url": "https://habr.com/ru/articles/1122910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122910"
       }
     ],
     "tproger": [
+      {
+        "title": "MacBook Pro M4 Max с Linux стал работать от батареи до 2,8 раза дольше",
+        "url": "https://tproger.ru/news/macbook-pro-m4-max-s-linux-stal-rabotat-ot-batarei-do-2-8-raza"
+      },
+      {
+        "title": "Энтузиаст запустил Qwen4-35B на старой плате и видеокарте за 6368 рублей",
+        "url": "https://tproger.ru/news/entuziast-zapustil-qwen4-35b-na-staroj-plate-i-videokarte-za-636"
+      },
       {
         "title": "ИИ-ускоритель Intel D270 выдал 2119 токенов/с на 64 запросах сразу",
         "url": "https://tproger.ru/news/ii-uskoritel-intel-d270-vydal-2119-tokenov-s-na-64-zaprosah-sra"
@@ -65,16 +73,8 @@
       {
         "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
         "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
-      },
-      {
-        "title": "WatchFlow, клиент «VK Видео», удалили из App Store меньше чем за сутки",
-        "url": "https://tproger.ru/news/watchflow-klient-vk-video-udalili-iz-app-store-menwe-chem-za"
-      },
-      {
-        "title": "Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с",
-        "url": "https://tproger.ru/news/qwen4-35b-zapustili-na-rtx-3090-bez-os-i-cuda-zayavleno-300-toke"
       }
     ]
   },
-  "summary": "Сводка digest-20261227-2151: Самара -11.6°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261228-0437: Самара -12.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

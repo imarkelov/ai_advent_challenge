@@ -1,81 +1,5 @@
 [
   {
-    "id": "digest-20261116-0436",
-    "generated_at": "2026-11-16T04:36:18Z",
-    "weather": {
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Беспрецедентно»: SpaceX впервые поймала корабль Starship с помощью «рук»-манипуляторов на стартовой площадке",
-          "url": "https://vc.ru/future/3256278-spacex-vpervye-pojala-starship-s-pomoshyu-manipulyatorov-na-starte?from=rss"
-        },
-        {
-          "title": "Хостинг-провайдер Beget сообщил о масштабной DDoS-атаке на свою инфраструктуру",
-          "url": "https://vc.ru/services/3256706-ddos-ataka-na-hosting-beget?from=rss"
-        },
-        {
-          "title": "Министр иностранных дел Эстонии заявил о закрытии всех погранпереходов с Россией с 1 декабря 2026 года",
-          "url": "https://vc.ru/migration/3256921-estoniya-zakryvaet-pogranperekhody-s-rossiey?from=rss"
-        },
-        {
-          "title": "«Падение биткоина испытывает на прочность даже самых преданных сторонников крипторынка»",
-          "url": "https://vc.ru/crypto/3256503-padenie-bitkoina-i-ego-vliyanie-na-kriptorynok?from=rss"
-        },
-        {
-          "title": "День 1726: из налоговых поправок исключили условие, которое могло лишить ИТ-компанию льготной ставки за несдачу бухотчётности",
-          "url": "https://vc.ru/money/3257027-minfin-isklyuchil-uslovie-dlya-it-kompaniy-po-nalogu-na-pribyl?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "В «Дзен» сообщили о штатной работе сервиса после того, как пользователи зафиксировали сбой",
-          "url": "https://habr.com/ru/articles/1108168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108168"
-        },
-        {
-          "title": "[Перевод] Дешевле $10 000 VNA выше 10 ГГц не найти. Я собрал свой до 15 ГГц за $475",
-          "url": "https://habr.com/ru/articles/1108166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108166"
-        },
-        {
-          "title": "Рейтинг языков программирования TIOBE в ноябре 2026 года: Rust уступал место Go в топ-10, а Dart вытеснил Julia в топ-20",
-          "url": "https://habr.com/ru/articles/1108092/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108092"
-        },
-        {
-          "title": "Представлена утилита Roomy для поиска на ПК с Windows наиболее потребляемых ресурсы хранилища компонентов",
-          "url": "https://habr.com/ru/articles/1108012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108012"
-        },
-        {
-          "title": "Вышло обновление Phiola 2.15 — открытого портативного мультиплатформенного аудиоплеера с поддержкой скриптов",
-          "url": "https://habr.com/ru/articles/1108006/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108006"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Claude Code перестал молча запускать команды в песочнице: что ещё вышло",
-          "url": "https://tproger.ru/news/claude-code-perestal-molcha-zapuskat-komandy-v-pesochnice-chto-eshh"
-        },
-        {
-          "title": "Claude Fable 5.2 и Opus 5.5 возглавили рейтинг ИИ-агентов для кода",
-          "url": "https://tproger.ru/news/claude-fable-5-2-i-opus-5-5-vozglavili-rejting-ii-agentov-dlya-ko"
-        },
-        {
-          "title": "Как отравляют данные для ИИ-моделей и как разработчику найти подмену",
-          "url": "https://tproger.ru/articles/kak-otravlyayut-dannye-dlya-ii-modelej-i-kak-razrabotchiku-najti-pod-2"
-        },
-        {
-          "title": "OpenRouter за неделю добавил 20 моделей: что брать для агентов и голоса",
-          "url": "https://tproger.ru/news/openrouter-za-nedelyu-dobavil-20-modelej-chto-brat-dlya-agentov-i"
-        },
-        {
-          "title": "Alibaba открыла превью Qwen4-Max: в API только через подписку Token Plan",
-          "url": "https://tproger.ru/news/alibaba-otkryla-prevyu-qwen4-max-v-api-tolko-cherez-podpisku-to"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261116-0436: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261116-1440",
     "generated_at": "2026-11-16T14:40:13Z",
     "weather": {
@@ -7619,5 +7543,85 @@
       ]
     },
     "summary": "Сводка digest-20261227-2151: Самара -11.6°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261228-0437",
+    "generated_at": "2026-12-28T04:37:48Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.8,
+      "feels_like_c": -17.0,
+      "description": "Преимущественно ясно",
+      "wind_ms": 3.9
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
+          "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
+        },
+        {
+          "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
+          "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
+        },
+        {
+          "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
+          "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
+        },
+        {
+          "title": "День 1767: сильнее всего в 2026 году упали зарплатные предложения у коллекторов, водителей, менеджеров в ресторанах и промоутеров — HeadHunter",
+          "url": "https://vc.ru/hr/3355703-snizhenie-zarplatnyh-predlozhenij-dlya-kollektorov-voditelej-i-menedzherov?from=rss"
+        },
+        {
+          "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
+          "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Как 1С переваривает 1 млрд событий в микросервисной вселенной",
+          "url": "https://habr.com/ru/companies/cdek_blog/articles/1124654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124654"
+        },
+        {
+          "title": "[Перевод] Конец эпохи: десять лет инди-хакинга, которому ИИ положил конец (и что дальше)",
+          "url": "https://habr.com/ru/articles/1125870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125870"
+        },
+        {
+          "title": "Релиз открытого проекта Coreboot 26.12, представляющего альтернативы проприетарным прошивкам",
+          "url": "https://habr.com/ru/articles/1125762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125762"
+        },
+        {
+          "title": "Вышла стабильная версия свободного 2D САПР LibreCAD 2.2.1.7",
+          "url": "https://habr.com/ru/articles/1125628/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125628"
+        },
+        {
+          "title": "[Перевод] Как я научил агента показывать свою работу на видео",
+          "url": "https://habr.com/ru/articles/1122910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122910"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "MacBook Pro M4 Max с Linux стал работать от батареи до 2,8 раза дольше",
+          "url": "https://tproger.ru/news/macbook-pro-m4-max-s-linux-stal-rabotat-ot-batarei-do-2-8-raza"
+        },
+        {
+          "title": "Энтузиаст запустил Qwen4-35B на старой плате и видеокарте за 6368 рублей",
+          "url": "https://tproger.ru/news/entuziast-zapustil-qwen4-35b-na-staroj-plate-i-videokarte-za-636"
+        },
+        {
+          "title": "ИИ-ускоритель Intel D270 выдал 2119 токенов/с на 64 запросах сразу",
+          "url": "https://tproger.ru/news/ii-uskoritel-intel-d270-vydal-2119-tokenov-s-na-64-zaprosah-sra"
+        },
+        {
+          "title": "Xbox Series S превратили в домашний сервер для нейросетей Gemma и Qwen",
+          "url": "https://tproger.ru/news/xbox-series-s-prevratili-v-domawnij-server-dlya-nejrosetej-gemma"
+        },
+        {
+          "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
+          "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261228-0437: Самара -12.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
