@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261228-0437",
-  "generated_at": "2026-12-28T04:37:48Z",
+  "id": "digest-20261228-1529",
+  "generated_at": "2026-12-28T15:29:55Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -12.8,
-    "feels_like_c": -17.0,
-    "description": "Преимущественно ясно",
-    "wind_ms": 3.9
+    "temp_c": -8.1,
+    "feels_like_c": -12.8,
+    "description": "Переменная облачность",
+    "wind_ms": 8.9
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "В Японии словом 2026 года стал глагол «гюрарэру» — так говорят о человеке, потерявшем работу из-за ИИ",
+        "url": "https://vc.ru/hr/3358899-v-yaponii-slovo-goda-gyurareru?from=rss"
+      },
       {
         "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
         "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
       },
       {
+        "title": "Nothing представила бюджетный смартфон Phone (4c) под своим брендом для рынка Индии — в непрозрачном корпусе и без подсветки Glyph",
+        "url": "https://vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija?from=rss"
+      },
+      {
+        "title": "Клиенты нескольких таджикистанских банков пожаловались на проблемы с переводом денег из России и доступом к приложениям — один из банков сообщил о кибератаке",
+        "url": "https://vc.ru/money/3359478-problemy-s-perevodami-i-kiberataka-v-bankah-tadzhikistana?from=rss"
+      },
+      {
         "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
         "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
-      },
-      {
-        "title": "Некоторые продавцы Ozon и AliExpress задерживают доставку или отказываются отправлять оплаченные зарубежные товары из-за введения на них НДС в 22%",
-        "url": "https://vc.ru/marketplace/3355951-zaderzhka-dostavki-tovarov-ozon-i-aliexpress-iz-za-nds-22?from=rss"
-      },
-      {
-        "title": "День 1767: сильнее всего в 2026 году упали зарплатные предложения у коллекторов, водителей, менеджеров в ресторанах и промоутеров — HeadHunter",
-        "url": "https://vc.ru/hr/3355703-snizhenie-zarplatnyh-predlozhenij-dlya-kollektorov-voditelej-i-menedzherov?from=rss"
-      },
-      {
-        "title": "Для «VK Видео» выпустили замаскированное iOS-приложение с обновлённым дизайном",
-        "url": "https://vc.ru/services/3355162-obnovlennoe-ios-prilozhenie-vk-video?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Как 1С переваривает 1 млрд событий в микросервисной вселенной",
-        "url": "https://habr.com/ru/companies/cdek_blog/articles/1124654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124654"
+        "title": "Два тайм-аута подряд. А служба вообще получила запрос?",
+        "url": "https://habr.com/ru/articles/1124950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124950"
       },
       {
-        "title": "[Перевод] Конец эпохи: десять лет инди-хакинга, которому ИИ положил конец (и что дальше)",
-        "url": "https://habr.com/ru/articles/1125870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125870"
+        "title": "Сегодня я похоронил 69 проектов",
+        "url": "https://habr.com/ru/articles/1126254/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126254"
       },
       {
-        "title": "Релиз открытого проекта Coreboot 26.12, представляющего альтернативы проприетарным прошивкам",
-        "url": "https://habr.com/ru/articles/1125762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125762"
+        "title": "Точка расплаты: Android-троян Paypunto скомпрометировал как минимум 14 тыс. банковских карт в России и мире",
+        "url": "https://habr.com/ru/companies/F6/articles/1126116/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126116"
       },
       {
-        "title": "Вышла стабильная версия свободного 2D САПР LibreCAD 2.2.1.7",
-        "url": "https://habr.com/ru/articles/1125628/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125628"
+        "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
+        "url": "https://habr.com/ru/articles/1126256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126256"
       },
       {
-        "title": "[Перевод] Как я научил агента показывать свою работу на видео",
-        "url": "https://habr.com/ru/articles/1122910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122910"
+        "title": "Сказ о том, как один разработчик Крыму помог: история создания сервиса «КрымСвет»",
+        "url": "https://habr.com/ru/articles/1126252/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126252"
       }
     ],
     "tproger": [
       {
-        "title": "MacBook Pro M4 Max с Linux стал работать от батареи до 2,8 раза дольше",
-        "url": "https://tproger.ru/news/macbook-pro-m4-max-s-linux-stal-rabotat-ot-batarei-do-2-8-raza"
+        "title": "HTTP 200, а сообщения нет: как я перестроил отправку уведомлений в Telegram",
+        "url": "https://tproger.ru/articles/http-200-a-soobshheniya-net-kak-ya-perestroil-otpravku-uvedomlenij"
       },
       {
-        "title": "Энтузиаст запустил Qwen4-35B на старой плате и видеокарте за 6368 рублей",
-        "url": "https://tproger.ru/news/entuziast-zapustil-qwen4-35b-na-staroj-plate-i-videokarte-za-636"
+        "title": "Что писать в AGENTS.md, чтобы ИИ-агент не ломал ваш проект",
+        "url": "https://tproger.ru/articles/chto-pisat-v-agents-md-chtoby-ii-agent-ne-lomal-vaw-proekt"
       },
       {
-        "title": "ИИ-ускоритель Intel D270 выдал 2119 токенов/с на 64 запросах сразу",
-        "url": "https://tproger.ru/news/ii-uskoritel-intel-d270-vydal-2119-tokenov-s-na-64-zaprosah-sra"
+        "title": "ChatGPT помог математикам опровергнуть гипотезу почти 40-летней давности",
+        "url": "https://tproger.ru/news/chatgpt-pomog-matematikam-oprovergnut-gipotezu-pochti-40-letnej"
       },
       {
-        "title": "Xbox Series S превратили в домашний сервер для нейросетей Gemma и Qwen",
-        "url": "https://tproger.ru/news/xbox-series-s-prevratili-v-domawnij-server-dlya-nejrosetej-gemma"
+        "title": "15 программ для создания презентаций на компьютере — от генерации до ручной правки",
+        "url": "https://tproger.ru/articles/15-programm-dlya-sozdaniya-prezentacij-na-kompyutere-ot-generaci"
       },
       {
-        "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
-        "url": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a"
+        "title": "Сначала контракты, потом код. Как организовать AI-миграцию на TypeScript",
+        "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-26"
       }
     ]
   },
-  "summary": "Сводка digest-20261228-0437: Самара -12.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261228-1529: Самара -8.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

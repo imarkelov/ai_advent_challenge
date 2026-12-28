@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261116-1440",
-    "generated_at": "2026-11-16T14:40:13Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 2.3,
-      "feels_like_c": -1.3,
-      "description": "Пасмурно",
-      "wind_ms": 6.4
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Власти предложили обязать банки узнавать ИНН у клиентов-физлиц — если данные не предоставят, они смогут ограничивать доступ к счетам и снятие наличных",
-          "url": "https://vc.ru/money/3258658-obyazannost-bankov-uznavat-inn-u-klientov-fizlic?from=rss"
-        },
-        {
-          "title": "ЕС ввёл санкции против Татьяны Ким, инвестора Александра Чачавы и денежных сервисов «ЮMoney» и «Юнистрим»",
-          "url": "https://vc.ru/money/3258463-sanktsii-es-protiv-tatyany-kim-i-aleksandra-chachavy?from=rss"
-        },
-        {
-          "title": "ЕС согласовал санкции против главы Wildberries Татьяны Ким",
-          "url": "https://vc.ru/legal/3258292-sanktsii-es-protiv-tatyany-kim-i-wildberries?from=rss"
-        },
-        {
-          "title": "Акционеры Intel подали коллективный иск против компании после обвала акций на 28,6% за один день",
-          "url": "https://vc.ru/legal/3257810-aktsionery-intel-podali-isk?from=rss"
-        },
-        {
-          "title": "День 1727: треть российских компаний не собирается выплачивать сотрудникам тринадцатую зарплату по итогам 2026 года",
-          "url": "https://vc.ru/money/3257586-trety-rossiyskih-kompaniy-ne-vyplatit-trinadtsatuyu-zarplatu?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Harness² — новое поколение ИИ-агентов от Google Research",
-          "url": "https://habr.com/ru/companies/bothub/articles/1108490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108490"
-        },
-        {
-          "title": "Запускаем языковую модель на ESP32 со скоростью 400 токенов/с — как это возможно?",
-          "url": "https://habr.com/ru/companies/timeweb/articles/1103622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1103622"
-        },
-        {
-          "title": "«Не воспроизводится»: как склеить rage click, JS-исключение и упавший запрос в один инцидент",
-          "url": "https://habr.com/ru/articles/1108474/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108474"
-        },
-        {
-          "title": "Качество при использовании: как измерить «удобство», не опрашивая полстраны",
-          "url": "https://habr.com/ru/articles/1108472/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108472"
-        },
-        {
-          "title": "Как оптимизировать корутины C++ в компиляторах",
-          "url": "https://habr.com/ru/companies/yadro/articles/1108338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108338"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Что почитать про ИИ: 5 российских романов о будущем с искусственным интеллектом",
-          "url": "https://tproger.ru/articles/chto-pochitat-pro-ii-5-rossijskih-romanov-o-budushhem-s-iskusstven"
-        },
-        {
-          "title": "Семь новинок попали в топ Hugging Face, пять запускаются на своём ПК",
-          "url": "https://tproger.ru/news/sem-novinok-popali-v-top-hugging-face-pyat-zapuskayutsya-na-svoyo"
-        },
-        {
-          "title": "Alibaba выпустила Qwen4-Max в API по токенам: на 25% дешевле Qwen3.8-Max",
-          "url": "https://tproger.ru/news/alibaba-vypustila-qwen4-max-v-api-po-tokenam-na-25-dewevle-qwe"
-        },
-        {
-          "title": "Как проверить код, который написал ИИ",
-          "url": "https://tproger.ru/articles/kak-proverit-kod-kotoryj-napisal-ii"
-        },
-        {
-          "title": "Claude Code перестал молча запускать команды в песочнице: что ещё вышло",
-          "url": "https://tproger.ru/news/claude-code-perestal-molcha-zapuskat-komandy-v-pesochnice-chto-eshh"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261116-1440: Самара 2.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261117-0130",
     "generated_at": "2026-11-17T01:30:34Z",
     "weather": {
@@ -7623,5 +7543,85 @@
       ]
     },
     "summary": "Сводка digest-20261228-0437: Самара -12.8°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261228-1529",
+    "generated_at": "2026-12-28T15:29:55Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -8.1,
+      "feels_like_c": -12.8,
+      "description": "Переменная облачность",
+      "wind_ms": 8.9
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "В Японии словом 2026 года стал глагол «гюрарэру» — так говорят о человеке, потерявшем работу из-за ИИ",
+          "url": "https://vc.ru/hr/3358899-v-yaponii-slovo-goda-gyurareru?from=rss"
+        },
+        {
+          "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
+          "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
+        },
+        {
+          "title": "Nothing представила бюджетный смартфон Phone (4c) под своим брендом для рынка Индии — в непрозрачном корпусе и без подсветки Glyph",
+          "url": "https://vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija?from=rss"
+        },
+        {
+          "title": "Клиенты нескольких таджикистанских банков пожаловались на проблемы с переводом денег из России и доступом к приложениям — один из банков сообщил о кибератаке",
+          "url": "https://vc.ru/money/3359478-problemy-s-perevodami-i-kiberataka-v-bankah-tadzhikistana?from=rss"
+        },
+        {
+          "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
+          "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Два тайм-аута подряд. А служба вообще получила запрос?",
+          "url": "https://habr.com/ru/articles/1124950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124950"
+        },
+        {
+          "title": "Сегодня я похоронил 69 проектов",
+          "url": "https://habr.com/ru/articles/1126254/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126254"
+        },
+        {
+          "title": "Точка расплаты: Android-троян Paypunto скомпрометировал как минимум 14 тыс. банковских карт в России и мире",
+          "url": "https://habr.com/ru/companies/F6/articles/1126116/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126116"
+        },
+        {
+          "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
+          "url": "https://habr.com/ru/articles/1126256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126256"
+        },
+        {
+          "title": "Сказ о том, как один разработчик Крыму помог: история создания сервиса «КрымСвет»",
+          "url": "https://habr.com/ru/articles/1126252/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126252"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "HTTP 200, а сообщения нет: как я перестроил отправку уведомлений в Telegram",
+          "url": "https://tproger.ru/articles/http-200-a-soobshheniya-net-kak-ya-perestroil-otpravku-uvedomlenij"
+        },
+        {
+          "title": "Что писать в AGENTS.md, чтобы ИИ-агент не ломал ваш проект",
+          "url": "https://tproger.ru/articles/chto-pisat-v-agents-md-chtoby-ii-agent-ne-lomal-vaw-proekt"
+        },
+        {
+          "title": "ChatGPT помог математикам опровергнуть гипотезу почти 40-летней давности",
+          "url": "https://tproger.ru/news/chatgpt-pomog-matematikam-oprovergnut-gipotezu-pochti-40-letnej"
+        },
+        {
+          "title": "15 программ для создания презентаций на компьютере — от генерации до ручной правки",
+          "url": "https://tproger.ru/articles/15-programm-dlya-sozdaniya-prezentacij-na-kompyutere-ot-generaci"
+        },
+        {
+          "title": "Сначала контракты, потом код. Как организовать AI-миграцию на TypeScript",
+          "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-26"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261228-1529: Самара -8.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
