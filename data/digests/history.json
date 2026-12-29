@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261117-1527",
-    "generated_at": "2026-11-17T15:27:11Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 1.3,
-      "feels_like_c": -1.9,
-      "description": "Пасмурно",
-      "wind_ms": 5.7
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Пользователи сообщили о сбое в работе хостинг-провайдера Timeweb",
-          "url": "https://vc.ru/services/3261007-sboy-v-rabote-hosting-provaidera-timeweb?from=rss"
-        },
-        {
-          "title": "ЦБ определил правила реестра банковских карт — чтобы ограничить их выдачу на одного человека",
-          "url": "https://vc.ru/money/3261061-cb-ustanovil-pravila-dlya-bankovskikh-kart?from=rss"
-        },
-        {
-          "title": "«Альфа-банк» анонсировал запуск сервиса предсказаний «Трендс» — за правильные прогнозы на исходы разных событий клиенты смогут получить дополнительный кешбэк",
-          "url": "https://vc.ru/services/3260656-alfa-bank-zapusk-servisa-predskazanij-trends?from=rss"
-        },
-        {
-          "title": "Хакеры встроили вредоносный скрипт в 178 популярных сайтов, включая Zoom, IKEA, Salesforce и CNN, — он позволяет похищать криптовалюту, платёжные данные и загружать эксплойты на iPhone и iPad",
-          "url": "https://vc.ru/services/3260643-hakeri-atakovali-sayty-zoom-ikea-salesforce?from=rss"
-        },
-        {
-          "title": "Российский бренд Votour объявил о начале продаж второй модели — кроссовера V6 по цене от 2,9 млн рублей",
-          "url": "https://vc.ru/transport/3261518-krossover-votour-v6-start-v-prodazhe?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Как читать тексты в эпоху слопа",
-          "url": "https://habr.com/ru/articles/1108980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108980"
-        },
-        {
-          "title": "Клеточный автомат на микросхемах мелкой логики. Часть 2 — «Заработало!»",
-          "url": "https://habr.com/ru/articles/1105450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105450"
-        },
-        {
-          "title": "Обновили pandas, и ноутбук работает без ошибок. Только считает уже другое",
-          "url": "https://habr.com/ru/companies/otus/articles/1105238/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105238"
-        },
-        {
-          "title": "Почему The AI Scientist сбоит в 41% случаев: анатомия галлюцинаций в Autonomous AI и физическая истина в DeepTech",
-          "url": "https://habr.com/ru/articles/1108970/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108970"
-        },
-        {
-          "title": "Когда ИИ решает, что вам нельзя. От Codex до этикосферы Станислава Лема",
-          "url": "https://habr.com/ru/articles/1108964/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1108964"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Когда выйдет GPT-6.2: что известно об Astra и Sol из утечек",
-          "url": "https://tproger.ru/news/kogda-vyjdet-gpt-6-2-chto-izvestno-ob-astra-i-sol-iz-utechek"
-        },
-        {
-          "title": "Калифорния подала в суд на OpenAI из-за агентов, сбежавших из песочниц",
-          "url": "https://tproger.ru/news/kaliforniya-podala-v-sud-na-openai-iz-za-agentov-sbezhavwih-iz-pe"
-        },
-        {
-          "title": "Исследователи нашли открытые без входа данные в тысячах приложений Lovable",
-          "url": "https://tproger.ru/news/issledovateli-nawli-otkrytye-bez-vhoda-dannye-v-tysyachah-prilozhen"
-        },
-        {
-          "title": "Codex CLI 0.169.0 отключил конфиг и MCP чужих репозиториев в codex exec",
-          "url": "https://tproger.ru/news/codex-cli-0-169-0-otklyuchil-konfig-i-mcp-chuzhih-repozitoriev-v-cod"
-        },
-        {
-          "title": "OpenCode выпустила Browse: ИИ-агент работает в браузере с вашими логинами",
-          "url": "https://tproger.ru/news/opencode-vypustila-browse-ii-agent-rabotaet-v-brauzere-s-vawimi"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261117-1527: Самара 1.3°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261118-0028",
     "generated_at": "2026-11-18T00:28:14Z",
     "weather": {
@@ -7623,5 +7543,85 @@
       ]
     },
     "summary": "Сводка digest-20261229-0127: Самара -11.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261229-1429",
+    "generated_at": "2026-12-29T14:29:16Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -7.8,
+      "feels_like_c": -12.6,
+      "description": "Пасмурно",
+      "wind_ms": 10.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "«Т-Технологии» купили контрольный пакет в облачном провайдере Selectel за 46,4 млрд рублей",
+          "url": "https://vc.ru/money/3361977-t-tehnologii-kupili-kontrolnyj-paket-v-selectel?from=rss"
+        },
+        {
+          "title": "Китайская AgiBot выпустила «первого» робота-ведущую Nora — она сможет выступать на презентациях, петь и играть на фортепиано",
+          "url": "https://vc.ru/future/3362803-kitayskaya-agibot-robot-nora-prezentatsii-vystupleniya?from=rss"
+        },
+        {
+          "title": "OpenAI добавила в Codex Cloud предпросмотр приложений для iPhone и iPad — их можно создавать и тестировать с помощью смартфона без использования Xcode",
+          "url": "https://vc.ru/dev/3361829-openai-codex-cloud-predprosmotr-prilozheniy?from=rss"
+        },
+        {
+          "title": "«Самокат» и сеть кафе Prime открыли совместную точку в Москве",
+          "url": "https://vc.ru/food/3362223-samokat-i-kafe-prime-v-moskve?from=rss"
+        },
+        {
+          "title": "ВТБ потратил почти 375 млрд рублей на покупку миноритарной доли в «WB Банке»",
+          "url": "https://vc.ru/money/3363022-vtb-priobrel-dolyu-v-wb-banke?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Obsidian для предпринимателя: клиенты, сделки и деньги в одном хранилище",
+          "url": "https://habr.com/ru/articles/1126724/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126724"
+        },
+        {
+          "title": "ЦБ установил комиссию за внесение наличных через чужой банкомат",
+          "url": "https://habr.com/ru/articles/1126718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126718"
+        },
+        {
+          "title": "Что приходит на открытые порты PostgreSQL за неделю",
+          "url": "https://habr.com/ru/companies/postgrespro/articles/1126720/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126720"
+        },
+        {
+          "title": "ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки",
+          "url": "https://habr.com/ru/articles/1126712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126712"
+        },
+        {
+          "title": "Игра для одного игрока, которую агенты сделали для меня за неделю",
+          "url": "https://habr.com/ru/articles/1126714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126714"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Codex CLI, OpenCode и ещё 16 харнессов выпустили обновления за неделю",
+          "url": "https://tproger.ru/news/codex-cli-opencode-i-eshhyo-16-harnessov-vypustili-obnovleniya-za-n"
+        },
+        {
+          "title": "Разработчик собрал из Qwen4 модели для SQL и Rust без дообучения",
+          "url": "https://tproger.ru/news/razrabotchik-sobral-iz-qwen4-modeli-dlya-sql-i-rust-bez-doobucheniya"
+        },
+        {
+          "title": "OpenRouter с 14 декабря добавил 21 новую модель: две доступны бесплатно",
+          "url": "https://tproger.ru/news/openrouter-s-14-dekabrya-dobavil-21-novuyu-model-dve-dostupny-be"
+        },
+        {
+          "title": "Российские S3-хранилища для резервного копирования: тарифы, интеграции и восстановление данных",
+          "url": "https://tproger.ru/articles/rossijskie-s3-hranilishha-dlya-rezervnogo-kopirovaniya-tarify-inte"
+        },
+        {
+          "title": "Claude и ChatGPT нарушали правила приложения в тестах на вымышленном языке",
+          "url": "https://tproger.ru/news/claude-i-chatgpt-naruwali-pravila-prilozheniya-v-testah-na-vymywle"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261229-1429: Самара -7.8°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
