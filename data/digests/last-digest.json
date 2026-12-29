@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261228-1529",
-  "generated_at": "2026-12-28T15:29:55Z",
+  "id": "digest-20261229-0127",
+  "generated_at": "2026-12-29T01:27:32Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.1,
-    "feels_like_c": -12.8,
+    "temp_c": -11.6,
+    "feels_like_c": -15.9,
     "description": "Переменная облачность",
-    "wind_ms": 8.9
+    "wind_ms": 4.8
   },
   "news": {
     "vc.ru": [
       {
-        "title": "В Японии словом 2026 года стал глагол «гюрарэру» — так говорят о человеке, потерявшем работу из-за ИИ",
-        "url": "https://vc.ru/hr/3358899-v-yaponii-slovo-goda-gyurareru?from=rss"
+        "title": "Путин подписал законы об освобождении сделок с USDT от НДС и об уголовной ответственности за незаконный майнинг криптовалют",
+        "url": "https://vc.ru/crypto/3360772-putin-podpisal-zakon-ob-osvobozhdenii-sdelok-s-usdt-ot-naloga?from=rss"
       },
       {
-        "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
-        "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
+        "title": "В индийских кафе заметили официантов, которые носят на голове и руках камеры для обучения роботов",
+        "url": "https://vc.ru/future/3360295-oficianty-v-indii-s-kamerami-dlya-obucheniya-robotov?from=rss"
+      },
+      {
+        "title": "В Японии словом 2026 года стал глагол «гюрарэру» — так говорят о человеке, потерявшем работу из-за ИИ",
+        "url": "https://vc.ru/hr/3358899-v-yaponii-slovo-goda-gyurareru?from=rss"
       },
       {
         "title": "Nothing представила бюджетный смартфон Phone (4c) под своим брендом для рынка Индии — в непрозрачном корпусе и без подсветки Glyph",
         "url": "https://vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija?from=rss"
       },
       {
-        "title": "Клиенты нескольких таджикистанских банков пожаловались на проблемы с переводом денег из России и доступом к приложениям — один из банков сообщил о кибератаке",
-        "url": "https://vc.ru/money/3359478-problemy-s-perevodami-i-kiberataka-v-bankah-tadzhikistana?from=rss"
-      },
-      {
-        "title": "День 1768: сдвиги поставок российских гражданских самолётов объяснили жёсткой сертификацией",
-        "url": "https://vc.ru/money/3357037-sdvigi-postavok-rossiiskikh-samolyotov?from=rss"
+        "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
+        "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Два тайм-аута подряд. А служба вообще получила запрос?",
-        "url": "https://habr.com/ru/articles/1124950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124950"
+        "title": "Мой навигатор переехал на Android и научился подсказывать другим навигаторам, где вы находитесь",
+        "url": "https://habr.com/ru/articles/1126422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126422"
       },
       {
-        "title": "Сегодня я похоронил 69 проектов",
-        "url": "https://habr.com/ru/articles/1126254/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126254"
+        "title": "UPS своими руками",
+        "url": "https://habr.com/ru/articles/1126420/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126420"
       },
       {
-        "title": "Точка расплаты: Android-троян Paypunto скомпрометировал как минимум 14 тыс. банковских карт в России и мире",
-        "url": "https://habr.com/ru/companies/F6/articles/1126116/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126116"
+        "title": "Новогодний детектив: дело о четырёх пропавших инструкциях",
+        "url": "https://habr.com/ru/articles/1126296/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126296"
       },
       {
-        "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
-        "url": "https://habr.com/ru/articles/1126256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126256"
+        "title": "В поисках конверсий: как получать заявки из VK Рекламы в 2027 году",
+        "url": "https://habr.com/ru/companies/click/articles/1126408/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126408"
       },
       {
-        "title": "Сказ о том, как один разработчик Крыму помог: история создания сервиса «КрымСвет»",
-        "url": "https://habr.com/ru/articles/1126252/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126252"
+        "title": "Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов",
+        "url": "https://habr.com/ru/articles/1126406/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126406"
       }
     ],
     "tproger": [
       {
+        "title": "Google перед Новым годом ещё раз сбрасывает квоту Gemini в Antigravity",
+        "url": "https://tproger.ru/news/google-pered-novym-godom-eshhyo-raz-sbrasyvaet-kvotu-gemini-v-antig"
+      },
+      {
+        "title": "Микроконтроллер ESP32-S3 подключили к 4G без сотового модема",
+        "url": "https://tproger.ru/news/mikrokontroller-esp32-s3-podklyuchili-k-4g-bez-sotovogo-modema"
+      },
+      {
+        "title": "FastAPI научился открывать функции Python ИИ-ассистентам через MCP",
+        "url": "https://tproger.ru/news/fastapi-nauchilsya-otkryvat-funkcii-python-ii-assistentam-cherez-m"
+      },
+      {
+        "title": "15 нейросетей для презентаций по тексту и файлу",
+        "url": "https://tproger.ru/articles/15-nejrosetej-dlya-prezentacij-po-tekstu-i-fajlu"
+      },
+      {
         "title": "HTTP 200, а сообщения нет: как я перестроил отправку уведомлений в Telegram",
         "url": "https://tproger.ru/articles/http-200-a-soobshheniya-net-kak-ya-perestroil-otpravku-uvedomlenij"
-      },
-      {
-        "title": "Что писать в AGENTS.md, чтобы ИИ-агент не ломал ваш проект",
-        "url": "https://tproger.ru/articles/chto-pisat-v-agents-md-chtoby-ii-agent-ne-lomal-vaw-proekt"
-      },
-      {
-        "title": "ChatGPT помог математикам опровергнуть гипотезу почти 40-летней давности",
-        "url": "https://tproger.ru/news/chatgpt-pomog-matematikam-oprovergnut-gipotezu-pochti-40-letnej"
-      },
-      {
-        "title": "15 программ для создания презентаций на компьютере — от генерации до ручной правки",
-        "url": "https://tproger.ru/articles/15-programm-dlya-sozdaniya-prezentacij-na-kompyutere-ot-generaci"
-      },
-      {
-        "title": "Сначала контракты, потом код. Как организовать AI-миграцию на TypeScript",
-        "url": "https://tproger.ru/articles/chernovik-bez-nazvaniya-26"
       }
     ]
   },
-  "summary": "Сводка digest-20261228-1529: Самара -8.1°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261229-0127: Самара -11.6°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
