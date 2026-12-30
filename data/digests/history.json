@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261119-0546",
-    "generated_at": "2026-11-19T05:46:39Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 0.2,
-      "feels_like_c": -4.8,
-      "description": "Небольшой дождь",
-      "wind_ms": 17.6
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Я делаю Макфлурри, давайте, остановите меня!»: в X завирусилась новогодняя реклама McDonald’s с Маколеем Калкиным и «Хэппи Милом» «для взрослых»",
-          "url": "https://vc.ru/marketing/3263617-novogodnyaya-reklama-mcdonalds-s-makoley-kalkinom?from=rss"
-        },
-        {
-          "title": "Турция ввела трёхлетние ВНЖ для иностранцев при сумме инвестиций от $150 тысяч",
-          "url": "https://vc.ru/migration/3263395-turtsiya-vnz-dlya-inostrancev-investitsii-ot-150-tysyach-dollara?from=rss"
-        },
-        {
-          "title": "Заксобрание Санкт-Петербурга одобрило запрет на продажу вейпов и жидкостей для них с 1 марта 2027 года",
-          "url": "https://vc.ru/legal/3263152-zapret-na-prodazhu-vejpov-v-sankt-peterburge?from=rss"
-        },
-        {
-          "title": "«Мы назовём это ChatGPT»: вышел дублированный трейлер фильма «Искусственный интеллект» об основателях OpenAI с Эндрю Гарфилдом и Юрой Борисовым",
-          "url": "https://vc.ru/media/3264413-film-iskusstvennyj-intellekt-s-endryu-garfieldom-o-openai?from=rss"
-        },
-        {
-          "title": "«Яндекс» разработал устройство для автомобилей, которое помогает точнее определять местоположение при сбоях геолокации",
-          "url": "https://vc.ru/tech/3262796-yandeks-razrabotal-kompas-dlya-tocnogo-opredeleniya-mestopolozheniya-avtomobilej?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Ретраи, которые вы добавили ради надёжности, не дают сервису подняться после сбоя",
-          "url": "https://habr.com/ru/companies/otus/articles/1105244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105244"
-        },
-        {
-          "title": "13 задач на Python в OpenCode: DeepSeek Flash обошёлся в $0,67, Claude Opus — в $8,76",
-          "url": "https://habr.com/ru/articles/1109658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109658"
-        },
-        {
-          "title": "Как настроить Okdesk под свои процессы: новые возможности платформы в 2026 году",
-          "url": "https://habr.com/ru/companies/okdesk/articles/1109470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109470"
-        },
-        {
-          "title": "[Перевод] Ошибся в разводке SD-карты: вместо новой платы за 500+ евро — переходник, ремонт примерно за 50",
-          "url": "https://habr.com/ru/articles/1109656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109656"
-        },
-        {
-          "title": "Мой набор программ: собираю полезный софт в репозитории ltm_list",
-          "url": "https://habr.com/ru/articles/1109650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109650"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Кодит ИИ, релизит типичный программист",
-          "url": "https://tproger.ru/interactive/kodit-ii-relizit-tipichnyj-programmist"
-        },
-        {
-          "title": "Ошибка HTTP/2 в nginx жила с 2015 года: обновите сервер до 1.31.9",
-          "url": "https://tproger.ru/news/owibka-http-2-v-nginx-zhila-s-2015-goda-obnovite-server-do-1-31"
-        },
-        {
-          "title": "Tencent открыла веса Hy4 Flash — дешёвой модели для документов и агентов",
-          "url": "https://tproger.ru/news/tencent-otkryla-vesa-hy4-flash-dewyovoj-modeli-dlya-dokumentov-i"
-        },
-        {
-          "title": "Java4Shell: в Base64-декодере OpenJDK нашли RCE, обновите JDK",
-          "url": "https://tproger.ru/news/java4shell-v-base64-dekodere-openjdk-nawli-rce-obnovite-jdk"
-        },
-        {
-          "title": "Anthropic две недели ломала Claude Docs силами Claude Code перед запуском",
-          "url": "https://tproger.ru/news/anthropic-dve-nedeli-lomala-claude-docs-silami-claude-code-pered"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261119-0546: Самара 0.2°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261119-1511",
     "generated_at": "2026-11-19T15:11:17Z",
     "weather": {
@@ -7631,5 +7551,85 @@
       ]
     },
     "summary": "Сводка digest-20261230-1337: Самара -8.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261230-2341",
+    "generated_at": "2026-12-30T23:41:26Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -10.5,
+      "feels_like_c": -15.0,
+      "description": "Пасмурно",
+      "wind_ms": 7.1
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+          "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+        },
+        {
+          "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+          "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+        },
+        {
+          "title": "День 1771: долгосрочная аренда жилья в российских городах-миллионниках за год подешевела на 2,7%",
+          "url": "https://vc.ru/money/3364471-dolgosrochnaya-arenda-zhilya-v-rossiyskih-gorodah?from=rss"
+        },
+        {
+          "title": "SpaceX запланировала построить вокруг Луны спутниковую сеть связи Lunarlink из 605 аппаратов",
+          "url": "https://vc.ru/future/3364618-spacex-planiruet-sputnikovuyu-set-lunarlink-dlya-svyazi-na-lune?from=rss"
+        },
+        {
+          "title": "«Яндекс» прекратил оказывать услуги по размещению рекламы и монетизации каналов и блогов в Telegram и на YouTube в России",
+          "url": "https://vc.ru/marketing/3366221-yandeks-prekratil-reklamu-v-telegram-i-youtube?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Как Silero научила Supertonic 3 говорить по-русски",
+          "url": "https://habr.com/ru/articles/1127224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127224"
+        },
+        {
+          "title": "Юбилейный новогодний Хабрачат 2027",
+          "url": "https://habr.com/ru/articles/1127158/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127158"
+        },
+        {
+          "title": "Как я сходил в бангкокскую IKEA и принёс оттуда UX‑разбор",
+          "url": "https://habr.com/ru/articles/1127220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127220"
+        },
+        {
+          "title": "Календарная сезонность доходности BTC и ETH",
+          "url": "https://habr.com/ru/articles/1127216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127216"
+        },
+        {
+          "title": "Я разобрал стримы xQc про вайбкодинг глазами маркетолога. Как компании подхватили хайп и получили миллионные охваты",
+          "url": "https://habr.com/ru/articles/1127214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127214"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "OpenEvals обновила рейтинг квантов локальных LLM на задачах для агентов",
+          "url": "https://tproger.ru/news/openevals-obnovila-rejting-kvantov-lokalnyh-llm-na-zadachah-dlya"
+        },
+        {
+          "title": "OpenBMB открыла MiniCPM-o 5.5 для голосовой работы с Codex и Claude Code",
+          "url": "https://tproger.ru/news/openbmb-otkryla-minicpm-o-5-5-dlya-golosovoj-raboty-s-codex-i-cla"
+        },
+        {
+          "title": "Moore Threads показала видеокарту с 96 ГБ памяти для локальных LLM",
+          "url": "https://tproger.ru/news/moore-threads-pokazala-videokartu-s-96-gb-pamyati-dlya-lokalnyh-l"
+        },
+        {
+          "title": "Sand.ai открыла веса видеогенератора MAGI-2 на 482 млрд параметров",
+          "url": "https://tproger.ru/news/sand-ai-otkryla-vesa-videogeneratora-magi-2-na-482-mlrd-parametr"
+        },
+        {
+          "title": "NYT: Anthropic отключила сотрудников SpaceX и Tesla от Claude",
+          "url": "https://tproger.ru/news/nyt-anthropic-otklyuchila-sotrudnikov-spacex-i-tesla-ot-claude"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261230-2341: Самара -10.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

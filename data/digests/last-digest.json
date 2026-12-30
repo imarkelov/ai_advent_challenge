@@ -1,22 +1,18 @@
 {
-  "id": "digest-20261230-1337",
-  "generated_at": "2026-12-30T13:37:19Z",
+  "id": "digest-20261230-2341",
+  "generated_at": "2026-12-30T23:41:26Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.5,
-    "feels_like_c": -13.1,
+    "temp_c": -10.5,
+    "feels_like_c": -15.0,
     "description": "Пасмурно",
-    "wind_ms": 8.4
+    "wind_ms": 7.1
   },
   "news": {
     "vc.ru": [
       {
         "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
         "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
-      },
-      {
-        "title": "SpaceX запланировала построить вокруг Луны спутниковую сеть связи Lunarlink из 605 аппаратов",
-        "url": "https://vc.ru/future/3364618-spacex-planiruet-sputnikovuyu-set-lunarlink-dlya-svyazi-na-lune?from=rss"
       },
       {
         "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
@@ -27,54 +23,58 @@
         "url": "https://vc.ru/money/3364471-dolgosrochnaya-arenda-zhilya-v-rossiyskih-gorodah?from=rss"
       },
       {
-        "title": "Китайская AgiBot выпустила «первого» робота-ведущую Nora — она сможет выступать на презентациях, петь и играть на фортепиано",
-        "url": "https://vc.ru/future/3362803-kitayskaya-agibot-robot-nora-prezentatsii-vystupleniya?from=rss"
+        "title": "SpaceX запланировала построить вокруг Луны спутниковую сеть связи Lunarlink из 605 аппаратов",
+        "url": "https://vc.ru/future/3364618-spacex-planiruet-sputnikovuyu-set-lunarlink-dlya-svyazi-na-lune?from=rss"
+      },
+      {
+        "title": "«Яндекс» прекратил оказывать услуги по размещению рекламы и монетизации каналов и блогов в Telegram и на YouTube в России",
+        "url": "https://vc.ru/marketing/3366221-yandeks-prekratil-reklamu-v-telegram-i-youtube?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "С Новым годом, Хабр",
-        "url": "https://habr.com/ru/companies/infostart/articles/1127058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127058"
+        "title": "Как Silero научила Supertonic 3 говорить по-русски",
+        "url": "https://habr.com/ru/articles/1127224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127224"
       },
       {
-        "title": "Глава 4. Леди под кислотным зонтом и пропавший Чайник Короны",
-        "url": "https://habr.com/ru/articles/1127096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127096"
+        "title": "Юбилейный новогодний Хабрачат 2027",
+        "url": "https://habr.com/ru/articles/1127158/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127158"
       },
       {
-        "title": "Вайбкод VPN, бабки, бабки, бабки…",
-        "url": "https://habr.com/ru/articles/1127094/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127094"
+        "title": "Как я сходил в бангкокскую IKEA и принёс оттуда UX‑разбор",
+        "url": "https://habr.com/ru/articles/1127220/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127220"
       },
       {
-        "title": "Профессиональная деформация: как я выбирала фото для соцсетей с помощью LLM-as-a-Judge",
-        "url": "https://habr.com/ru/companies/otus/articles/1123276/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123276"
+        "title": "Календарная сезонность доходности BTC и ETH",
+        "url": "https://habr.com/ru/articles/1127216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127216"
       },
       {
-        "title": "Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней",
-        "url": "https://habr.com/ru/companies/sberbank/articles/1126676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126676"
+        "title": "Я разобрал стримы xQc про вайбкодинг глазами маркетолога. Как компании подхватили хайп и получили миллионные охваты",
+        "url": "https://habr.com/ru/articles/1127214/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127214"
       }
     ],
     "tproger": [
       {
-        "title": "IterxAI открыла предзаказ на настольный станок для печатных плат за $539",
-        "url": "https://tproger.ru/news/iterxai-otkryla-predzakaz-na-nastolnyj-stanok-dlya-pechatnyh-plat"
+        "title": "OpenEvals обновила рейтинг квантов локальных LLM на задачах для агентов",
+        "url": "https://tproger.ru/news/openevals-obnovila-rejting-kvantov-lokalnyh-llm-na-zadachah-dlya"
       },
       {
-        "title": "Десять серверов со снятых с поддержки ОС: переезд конвейером и что всплыло потом",
-        "url": "https://tproger.ru/articles/desyat-serverov-so-snyatyh-s-podderzhki-os-pereezd-konvejerom-i-ch"
+        "title": "OpenBMB открыла MiniCPM-o 5.5 для голосовой работы с Codex и Claude Code",
+        "url": "https://tproger.ru/news/openbmb-otkryla-minicpm-o-5-5-dlya-golosovoj-raboty-s-codex-i-cla"
       },
       {
-        "title": "SDD наоборот: программируем не по спекам, а получаем их на сдачу",
-        "url": "https://tproger.ru/articles/sdd-naoborot-programmiruem-ne-po-spekam-a-poluchaem-ih-na-sdachu"
+        "title": "Moore Threads показала видеокарту с 96 ГБ памяти для локальных LLM",
+        "url": "https://tproger.ru/news/moore-threads-pokazala-videokartu-s-96-gb-pamyati-dlya-lokalnyh-l"
       },
       {
-        "title": "Кракозябры вместо русских букв: откуда берутся и как вернуть текст",
-        "url": "https://tproger.ru/articles/krakozyabry-vmesto-russkih-bukv-otkuda-berutsya-i-kak-vernut-tek"
+        "title": "Sand.ai открыла веса видеогенератора MAGI-2 на 482 млрд параметров",
+        "url": "https://tproger.ru/news/sand-ai-otkryla-vesa-videogeneratora-magi-2-na-482-mlrd-parametr"
       },
       {
-        "title": "Корпоративный ИИ без миграции: GPU, LLM и защита персданных с быстрым запуском — 5 провайдеров 2027",
-        "url": "https://tproger.ru/articles/korporativnyj-ii-bez-migracii-gpu-llm-i-zashhita-persdannyh-s-by"
+        "title": "NYT: Anthropic отключила сотрудников SpaceX и Tesla от Claude",
+        "url": "https://tproger.ru/news/nyt-anthropic-otklyuchila-sotrudnikov-spacex-i-tesla-ot-claude"
       }
     ]
   },
-  "summary": "Сводка digest-20261230-1337: Самара -8.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261230-2341: Самара -10.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
