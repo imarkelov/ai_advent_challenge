@@ -1,80 +1,80 @@
 {
-  "id": "digest-20261230-0449",
-  "generated_at": "2026-12-30T04:49:39Z",
+  "id": "digest-20261230-1337",
+  "generated_at": "2026-12-30T13:37:19Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -10.7,
-    "feels_like_c": -15.7,
-    "description": "Преимущественно ясно",
-    "wind_ms": 10.4
+    "temp_c": -8.5,
+    "feels_like_c": -13.1,
+    "description": "Пасмурно",
+    "wind_ms": 8.4
   },
   "news": {
     "vc.ru": [
       {
+        "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+        "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+      },
+      {
+        "title": "SpaceX запланировала построить вокруг Луны спутниковую сеть связи Lunarlink из 605 аппаратов",
+        "url": "https://vc.ru/future/3364618-spacex-planiruet-sputnikovuyu-set-lunarlink-dlya-svyazi-na-lune?from=rss"
+      },
+      {
+        "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+        "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+      },
+      {
+        "title": "День 1771: долгосрочная аренда жилья в российских городах-миллионниках за год подешевела на 2,7%",
+        "url": "https://vc.ru/money/3364471-dolgosrochnaya-arenda-zhilya-v-rossiyskih-gorodah?from=rss"
+      },
+      {
         "title": "Китайская AgiBot выпустила «первого» робота-ведущую Nora — она сможет выступать на презентациях, петь и играть на фортепиано",
         "url": "https://vc.ru/future/3362803-kitayskaya-agibot-robot-nora-prezentatsii-vystupleniya?from=rss"
-      },
-      {
-        "title": "«Т-Технологии» купили контрольный пакет в облачном провайдере Selectel за 46,4 млрд рублей",
-        "url": "https://vc.ru/money/3361977-t-tehnologii-kupili-kontrolnyj-paket-v-selectel?from=rss"
-      },
-      {
-        "title": "Аргентина подняла размер взноса для получения гражданства за инвестиции с $350 тысяч до $500 тысяч",
-        "url": "https://vc.ru/migration/3363843-argentina-uvelichila-vznos-dlya-grazhdanstva-za-investitsii?from=rss"
-      },
-      {
-        "title": "OpenAI добавила в Codex Cloud предпросмотр приложений для iPhone и iPad — их можно создавать и тестировать с помощью смартфона без использования Xcode",
-        "url": "https://vc.ru/dev/3361829-openai-codex-cloud-predprosmotr-prilozheniy?from=rss"
-      },
-      {
-        "title": "ВТБ потратил почти 375 млрд рублей на покупку миноритарной доли в «WB Банке»",
-        "url": "https://vc.ru/money/3363022-vtb-priobrel-dolyu-v-wb-banke?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Что произойдёт, если передать одно поручение через 64 ИИ-агента",
-        "url": "https://habr.com/ru/articles/1126864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126864"
+        "title": "С Новым годом, Хабр",
+        "url": "https://habr.com/ru/companies/infostart/articles/1127058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127058"
       },
       {
-        "title": "Обновление проекта Rowel 1.3.0 для безопасного хранение конфиденциальной информации в зашифрованном автономном хранилище",
-        "url": "https://habr.com/ru/articles/1125914/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125914"
+        "title": "Глава 4. Леди под кислотным зонтом и пропавший Чайник Короны",
+        "url": "https://habr.com/ru/articles/1127096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127096"
       },
       {
-        "title": "внимание",
-        "url": "https://habr.com/ru/articles/1126862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126862"
+        "title": "Вайбкод VPN, бабки, бабки, бабки…",
+        "url": "https://habr.com/ru/articles/1127094/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127094"
       },
       {
-        "title": "Маскировать данные на проводе: зачем приложению прокси между клиентом и Postgres",
-        "url": "https://habr.com/ru/articles/1126860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126860"
+        "title": "Профессиональная деформация: как я выбирала фото для соцсетей с помощью LLM-as-a-Judge",
+        "url": "https://habr.com/ru/companies/otus/articles/1123276/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123276"
       },
       {
-        "title": "Я навайбкодил VPN, или Как развить свой пет-проект в 2027 году",
-        "url": "https://habr.com/ru/articles/1126858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126858"
+        "title": "Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней",
+        "url": "https://habr.com/ru/companies/sberbank/articles/1126676/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126676"
       }
     ],
     "tproger": [
       {
-        "title": "Хакеры используют уязвимость в серверах ИИ-агента UI-TARS",
-        "url": "https://tproger.ru/news/hakery-ispolzuyut-uyazvimost-v-serverah-ii-agenta-ui-tars"
+        "title": "IterxAI открыла предзаказ на настольный станок для печатных плат за $539",
+        "url": "https://tproger.ru/news/iterxai-otkryla-predzakaz-na-nastolnyj-stanok-dlya-pechatnyh-plat"
       },
       {
-        "title": "Злоумышленники используют уязвимость в VPN-шлюзах SonicWall SMA 1000",
-        "url": "https://tproger.ru/news/zloumywlenniki-ispolzuyut-uyazvimost-v-vpn-wlyuzah-sonicwall-sma"
+        "title": "Десять серверов со снятых с поддержки ОС: переезд конвейером и что всплыло потом",
+        "url": "https://tproger.ru/articles/desyat-serverov-so-snyatyh-s-podderzhki-os-pereezd-konvejerom-i-ch"
       },
       {
-        "title": "Mistral AI предупредила о взломе песочниц ИИ-агента Vibe",
-        "url": "https://tproger.ru/news/mistral-ai-predupredila-o-vzlome-pesochnic-ii-agenta-vibe"
+        "title": "SDD наоборот: программируем не по спекам, а получаем их на сдачу",
+        "url": "https://tproger.ru/articles/sdd-naoborot-programmiruem-ne-po-spekam-a-poluchaem-ih-na-sdachu"
       },
       {
-        "title": "Посредники могут продавать диалоги с Claude для обучения других ИИ",
-        "url": "https://tproger.ru/news/posredniki-mogut-prodavat-dialogi-s-claude-dlya-obucheniya-drugih"
+        "title": "Кракозябры вместо русских букв: откуда берутся и как вернуть текст",
+        "url": "https://tproger.ru/articles/krakozyabry-vmesto-russkih-bukv-otkuda-berutsya-i-kak-vernut-tek"
       },
       {
-        "title": "Злоумышленник скопировал код двух моделей Gemini 4 из тестовой среды Google",
-        "url": "https://tproger.ru/news/zloumywlennik-skopiroval-kod-dvuh-modelej-gemini-4-iz-testovoj-s"
+        "title": "Корпоративный ИИ без миграции: GPU, LLM и защита персданных с быстрым запуском — 5 провайдеров 2027",
+        "url": "https://tproger.ru/articles/korporativnyj-ii-bez-migracii-gpu-llm-i-zashhita-persdannyh-s-by"
       }
     ]
   },
-  "summary": "Сводка digest-20261230-0449: Самара -10.7°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261230-1337: Самара -8.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
