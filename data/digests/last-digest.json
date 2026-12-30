@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261229-2301",
-  "generated_at": "2026-12-29T23:01:39Z",
+  "id": "digest-20261230-0449",
+  "generated_at": "2026-12-30T04:49:39Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -8.4,
-    "feels_like_c": -13.3,
-    "description": "Переменная облачность",
-    "wind_ms": 10.3
+    "temp_c": -10.7,
+    "feels_like_c": -15.7,
+    "description": "Преимущественно ясно",
+    "wind_ms": 10.4
   },
   "news": {
     "vc.ru": [
@@ -23,34 +23,34 @@
         "url": "https://vc.ru/migration/3363843-argentina-uvelichila-vznos-dlya-grazhdanstva-za-investitsii?from=rss"
       },
       {
-        "title": "ВТБ потратил почти 375 млрд рублей на покупку миноритарной доли в «WB Банке»",
-        "url": "https://vc.ru/money/3363022-vtb-priobrel-dolyu-v-wb-banke?from=rss"
-      },
-      {
         "title": "OpenAI добавила в Codex Cloud предпросмотр приложений для iPhone и iPad — их можно создавать и тестировать с помощью смартфона без использования Xcode",
         "url": "https://vc.ru/dev/3361829-openai-codex-cloud-predprosmotr-prilozheniy?from=rss"
+      },
+      {
+        "title": "ВТБ потратил почти 375 млрд рублей на покупку миноритарной доли в «WB Банке»",
+        "url": "https://vc.ru/money/3363022-vtb-priobrel-dolyu-v-wb-banke?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "TrustLang — безопасный C++ без переписывания проекта",
-        "url": "https://habr.com/ru/articles/1126846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126846"
+        "title": "Что произойдёт, если передать одно поручение через 64 ИИ-агента",
+        "url": "https://habr.com/ru/articles/1126864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126864"
       },
       {
-        "title": "Идеальная SCADA: что изменилось за 10 лет?",
-        "url": "https://habr.com/ru/articles/1126844/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126844"
+        "title": "Обновление проекта Rowel 1.3.0 для безопасного хранение конфиденциальной информации в зашифрованном автономном хранилище",
+        "url": "https://habr.com/ru/articles/1125914/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125914"
       },
       {
-        "title": "Качественный сдвиг: как прошёл этап «Комплексирование» конкурса «Экспедиция. Data Science»",
-        "url": "https://habr.com/ru/articles/1126836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126836"
+        "title": "внимание",
+        "url": "https://habr.com/ru/articles/1126862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126862"
       },
       {
-        "title": "Ужасы цифровой обработки сигналов (квазиматематические опусы)",
-        "url": "https://habr.com/ru/articles/1126822/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126822"
+        "title": "Маскировать данные на проводе: зачем приложению прокси между клиентом и Postgres",
+        "url": "https://habr.com/ru/articles/1126860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126860"
       },
       {
-        "title": "Обновления Tatarnetes, Kyvernetria, Mansplainetes и Misogynetes: скачки деплойментов и письма на глиняных табличках",
-        "url": "https://habr.com/ru/articles/1126832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126832"
+        "title": "Я навайбкодил VPN, или Как развить свой пет-проект в 2027 году",
+        "url": "https://habr.com/ru/articles/1126858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126858"
       }
     ],
     "tproger": [
@@ -76,5 +76,5 @@
       }
     ]
   },
-  "summary": "Сводка digest-20261229-2301: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261230-0449: Самара -10.7°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }

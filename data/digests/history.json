@@ -1,81 +1,5 @@
 [
   {
-    "id": "digest-20261118-1501",
-    "generated_at": "2026-11-18T15:01:44Z",
-    "weather": {
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Заксобрание Санкт-Петербурга одобрило запрет на продажу вейпов и жидкостей для них с 1 марта 2027 года",
-          "url": "https://vc.ru/legal/3263152-zapret-na-prodazhu-vejpov-v-sankt-peterburge?from=rss"
-        },
-        {
-          "title": "«Яндекс» разработал устройство для автомобилей, которое помогает точнее определять местоположение при сбоях геолокации",
-          "url": "https://vc.ru/tech/3262796-yandeks-razrabotal-kompas-dlya-tocnogo-opredeleniya-mestopolozheniya-avtomobilej?from=rss"
-        },
-        {
-          "title": "Wildberries добавил детский режим: дети смогут добавлять товары в отдельную корзину, оплата — на взрослых",
-          "url": "https://vc.ru/marketplace/3263639-wildberries-zapustil-detskii-rezim?from=rss"
-        },
-        {
-          "title": "Госдума в первом чтении поддержала законопроект о штрафах для онлайн-кинотеатров и соцсетей за контент с дискредитацией «традиционных духовно-нравственных ценностей»",
-          "url": "https://vc.ru/media/3263623-gosduma-podderzhala-zakonoproekt-o-shtrafakh-dlya-onlajn-kinoteatrov-i-sotssetej?from=rss"
-        },
-        {
-          "title": "Турция ввела трёхлетние ВНЖ для иностранцев при сумме инвестиций от $150 тысяч",
-          "url": "https://vc.ru/migration/3263395-turtsiya-vnz-dlya-inostrancev-investitsii-ot-150-tysyach-dollara?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "На LeetCode появились задачи по вайбкодингу",
-          "url": "https://habr.com/ru/articles/1109494/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109494"
-        },
-        {
-          "title": "Не набрасывайся на ROC AUC или как обучать промышленные ML-модели",
-          "url": "https://habr.com/ru/companies/ingos_it/articles/1109460/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109460"
-        },
-        {
-          "title": "Можно ли научить статический анализатор эффективнее понимать сложный код?",
-          "url": "https://habr.com/ru/companies/pvs-studio/articles/1109492/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109492"
-        },
-        {
-          "title": "Тесты были зелёными, а задача — неправильной: как я проверял 27 генераторов геометрии",
-          "url": "https://habr.com/ru/articles/1109488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109488"
-        },
-        {
-          "title": "ПСБ проведёт в Ярославле ИТ-конференцию «Нейродень»",
-          "url": "https://habr.com/ru/companies/psb/articles/1109484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109484"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Google сбросила квоты в Antigravity на всех моделях в честь дня рождения",
-          "url": "https://tproger.ru/news/google-sbrosila-kvoty-v-antigravity-na-vseh-modelyah-v-chest-dnya"
-        },
-        {
-          "title": "Тео Браун и Every раскритиковали GPT-6.2 Astra после недель тестов",
-          "url": "https://tproger.ru/news/teo-braun-i-every-raskritikovali-gpt-6-2-astra-posle-nedel-test"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6.2 Astra и Sol: Astra в API подешевела на 20%",
-          "url": "https://tproger.ru/news/openai-vypustila-gpt-6-2-astra-i-sol-astra-v-api-podewevela-na"
-        },
-        {
-          "title": "Anthropic рассказала, как команда Claude Code проверяет код агента",
-          "url": "https://tproger.ru/news/anthropic-rasskazala-kak-komanda-claude-code-proveryaet-kod-agen"
-        },
-        {
-          "title": "Модели Google чаще всех объясняют через аналогии, модели OpenAI реже всех",
-          "url": "https://tproger.ru/news/modeli-google-chashhe-vseh-obyasnyayut-cherez-analogii-modeli-openai"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261118-1501: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261118-2351",
     "generated_at": "2026-11-18T23:51:03Z",
     "weather": {
@@ -7627,5 +7551,85 @@
       ]
     },
     "summary": "Сводка digest-20261229-2301: Самара -8.4°C, Переменная облачность; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261230-0449",
+    "generated_at": "2026-12-30T04:49:39Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -10.7,
+      "feels_like_c": -15.7,
+      "description": "Преимущественно ясно",
+      "wind_ms": 10.4
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Китайская AgiBot выпустила «первого» робота-ведущую Nora — она сможет выступать на презентациях, петь и играть на фортепиано",
+          "url": "https://vc.ru/future/3362803-kitayskaya-agibot-robot-nora-prezentatsii-vystupleniya?from=rss"
+        },
+        {
+          "title": "«Т-Технологии» купили контрольный пакет в облачном провайдере Selectel за 46,4 млрд рублей",
+          "url": "https://vc.ru/money/3361977-t-tehnologii-kupili-kontrolnyj-paket-v-selectel?from=rss"
+        },
+        {
+          "title": "Аргентина подняла размер взноса для получения гражданства за инвестиции с $350 тысяч до $500 тысяч",
+          "url": "https://vc.ru/migration/3363843-argentina-uvelichila-vznos-dlya-grazhdanstva-za-investitsii?from=rss"
+        },
+        {
+          "title": "OpenAI добавила в Codex Cloud предпросмотр приложений для iPhone и iPad — их можно создавать и тестировать с помощью смартфона без использования Xcode",
+          "url": "https://vc.ru/dev/3361829-openai-codex-cloud-predprosmotr-prilozheniy?from=rss"
+        },
+        {
+          "title": "ВТБ потратил почти 375 млрд рублей на покупку миноритарной доли в «WB Банке»",
+          "url": "https://vc.ru/money/3363022-vtb-priobrel-dolyu-v-wb-banke?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Что произойдёт, если передать одно поручение через 64 ИИ-агента",
+          "url": "https://habr.com/ru/articles/1126864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126864"
+        },
+        {
+          "title": "Обновление проекта Rowel 1.3.0 для безопасного хранение конфиденциальной информации в зашифрованном автономном хранилище",
+          "url": "https://habr.com/ru/articles/1125914/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125914"
+        },
+        {
+          "title": "внимание",
+          "url": "https://habr.com/ru/articles/1126862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126862"
+        },
+        {
+          "title": "Маскировать данные на проводе: зачем приложению прокси между клиентом и Postgres",
+          "url": "https://habr.com/ru/articles/1126860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126860"
+        },
+        {
+          "title": "Я навайбкодил VPN, или Как развить свой пет-проект в 2027 году",
+          "url": "https://habr.com/ru/articles/1126858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126858"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Хакеры используют уязвимость в серверах ИИ-агента UI-TARS",
+          "url": "https://tproger.ru/news/hakery-ispolzuyut-uyazvimost-v-serverah-ii-agenta-ui-tars"
+        },
+        {
+          "title": "Злоумышленники используют уязвимость в VPN-шлюзах SonicWall SMA 1000",
+          "url": "https://tproger.ru/news/zloumywlenniki-ispolzuyut-uyazvimost-v-vpn-wlyuzah-sonicwall-sma"
+        },
+        {
+          "title": "Mistral AI предупредила о взломе песочниц ИИ-агента Vibe",
+          "url": "https://tproger.ru/news/mistral-ai-predupredila-o-vzlome-pesochnic-ii-agenta-vibe"
+        },
+        {
+          "title": "Посредники могут продавать диалоги с Claude для обучения других ИИ",
+          "url": "https://tproger.ru/news/posredniki-mogut-prodavat-dialogi-s-claude-dlya-obucheniya-drugih"
+        },
+        {
+          "title": "Злоумышленник скопировал код двух моделей Gemini 4 из тестовой среды Google",
+          "url": "https://tproger.ru/news/zloumywlennik-skopiroval-kod-dvuh-modelej-gemini-4-iz-testovoj-s"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261230-0449: Самара -10.7°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
