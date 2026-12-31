@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261120-1450",
-    "generated_at": "2026-11-20T14:50:38Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 4.1,
-      "feels_like_c": 1.3,
-      "description": "Пасмурно",
-      "wind_ms": 8.0
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "У объединённой компании Wildberries и Russ появились два новых совладельца — ЗПИФы «Томь» и «Гало» получили в сумме 30% компании, а доля Татьяны Ким сократилась с 65% до 45%",
-          "url": "https://vc.ru/marketplace/3268179-izmeneniya-v-sostave-sovladeletsej-wildberries-i-russ?from=rss"
-        },
-        {
-          "title": "Сервисы доставки попросили отложить до 2029 года введение новых правил для курьеров — о запрете езды на тротуарах и получении прав на мопеды",
-          "url": "https://vc.ru/services/3267556-servisy-dostavki-trebuyut-otlozhit-novye-pravila-dlya-kuryerov?from=rss"
-        },
-        {
-          "title": "Разработчик из Китая выпустил Andarium — эмулятор Android на iPhone для запуска APK-файлов приложений",
-          "url": "https://vc.ru/services/3266775-andarium-emulyator-android-na-iphone?from=rss"
-        },
-        {
-          "title": "Эстония официально сообщила о закрытии автомобильных пунктов пропуска на границе с Россией с 1 декабря 2026 года",
-          "url": "https://vc.ru/migration/3268303-zakrytie-avtomobilnykh-punktov-propuska-estoniey-na-granitse-s-rossiey?from=rss"
-        },
-        {
-          "title": "Операторы связи начнут маркировать звонки с иностранных номеров с 1 марта 2027 года",
-          "url": "https://vc.ru/services/3268411-markirovka-zvonkov-s-inostrannyh-nomerov?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "В VK подали второй иск против американской корпорации Apple в Арбитражный суд Москвы",
-          "url": "https://habr.com/ru/articles/1110468/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110468"
-        },
-        {
-          "title": "F6 расследовала первый случай эксплуатации критической уязвимости CVE-2026-76466 в Cisco Expressway",
-          "url": "https://habr.com/ru/companies/F6/articles/1110438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110438"
-        },
-        {
-          "title": "Как провести нагрузочное тестирование правильно. Часть 3: мифы и типичные ошибки",
-          "url": "https://habr.com/ru/companies/lemana_tech/articles/1110390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110390"
-        },
-        {
-          "title": "«Недействительная схема (ai-catalog.json)» в Google PageSpeed Insights: как исправить за 10 минут",
-          "url": "https://habr.com/ru/articles/1110456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110456"
-        },
-        {
-          "title": "Google выбрала ракету Blue Origin для запуска спутников с ИИ-чипами",
-          "url": "https://habr.com/ru/companies/speshu_ai/articles/1110454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110454"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenAI открыла GPT-Live-1.1 в API и удешевила паузы в разговоре в 2,5 раза",
-          "url": "https://tproger.ru/news/openai-otkryla-gpt-live-1-1-v-api-i-udewevila-pauzy-v-razgovore"
-        },
-        {
-          "title": "Google открыла Genie 4 в Gemini API: живой мир за $0,10 в секунду",
-          "url": "https://tproger.ru/news/google-otkryla-genie-4-v-gemini-api-zhivoj-mir-za-0-10-v-sekund"
-        },
-        {
-          "title": "Аналоги Gamma App: чем заменить Gamma в России",
-          "url": "https://tproger.ru/articles/analogi-gamma-app-chem-zamenit-gamma-v-rossii"
-        },
-        {
-          "title": "Модель Gestalt обошла людей и Claude Fable 5.2 в слепом тесте дизайна",
-          "url": "https://tproger.ru/news/model-gestalt-obowla-lyudej-i-claude-fable-5-2-v-slepom-teste-di"
-        },
-        {
-          "title": "OpenCode починил кэш GPT-6.2: 3 токена вместо 14 000 на шаг агента",
-          "url": "https://tproger.ru/news/codex-cli-poluchil-golosovye-zvonki-a-opencode-pochinil-kew-gpt-6"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261120-1450: Самара 4.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261120-2338",
     "generated_at": "2026-11-20T23:38:35Z",
     "weather": {
@@ -7635,5 +7555,85 @@
       ]
     },
     "summary": "Сводка digest-20261231-1351: Самара -11.5°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261231-2307",
+    "generated_at": "2026-12-31T23:07:03Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -15.5,
+      "feels_like_c": -19.8,
+      "description": "Ясно",
+      "wind_ms": 4.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+          "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+        },
+        {
+          "title": "Нацбанк Беларуси зарегистрировал первый в стране криптобанк",
+          "url": "https://vc.ru/crypto/3367441-pervyy-kriptobank-v-belarusi?from=rss"
+        },
+        {
+          "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+          "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+        },
+        {
+          "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+          "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+        },
+        {
+          "title": "День 1772: фильм «Чебурашка 3» собрал более 220 млн рублей на предпродажах билетов в России",
+          "url": "https://vc.ru/money/3367040-cheburashka-3-predprodazhi-biletov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS",
+          "url": "https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127344"
+        },
+        {
+          "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+          "url": "https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350"
+        },
+        {
+          "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
+          "url": "https://habr.com/ru/companies/speshu_ai/articles/1127200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127200"
+        },
+        {
+          "title": "Под капотом хэш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map",
+          "url": "https://habr.com/ru/articles/1120596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120596"
+        },
+        {
+          "title": "Перезагрузка мозга: намаз и тфила",
+          "url": "https://habr.com/ru/articles/1127356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127356"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "SpaceX запустила закрытую бету Grok 5 с корпоративным API за полцены",
+          "url": "https://tproger.ru/news/spacex-zapustila-zakrytuyu-betu-grok-5-s-korporativnym-api-za-pol"
+        },
+        {
+          "title": "Anthropic заявила, что избежала взлома на фоне кражи кода Gemini",
+          "url": "https://tproger.ru/news/anthropic-zayavila-chto-izbezhala-vzloma-na-fone-krazhi-koda-gemini"
+        },
+        {
+          "title": "Google с 1 января удвоит цены на API Gemini 3.8 Flash и 3.6 Flash",
+          "url": "https://tproger.ru/news/google-s-1-yanvarya-udvoit-ceny-na-api-gemini-3-8-flash-i-3-6-flas"
+        },
+        {
+          "title": "OpenAI пообещала ещё раз сбросить лимиты Codex под Новый год",
+          "url": "https://tproger.ru/news/openai-poobeshhala-eshhyo-raz-sbrosit-limity-codex-pod-novyj-god"
+        },
+        {
+          "title": "Apex Compute добавила в ANR апскейлер и заявила поддержку GTX 16 и Steam Deck",
+          "url": "https://tproger.ru/news/apex-compute-dobavila-v-anr-apskejler-i-zayavila-podderzhku-gtx-16"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261231-2307: Самара -15.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

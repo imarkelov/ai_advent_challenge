@@ -1,11 +1,11 @@
 {
-  "id": "digest-20261231-1351",
-  "generated_at": "2026-12-31T13:51:07Z",
+  "id": "digest-20261231-2307",
+  "generated_at": "2026-12-31T23:07:03Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -11.5,
-    "feels_like_c": -15.6,
-    "description": "Преимущественно ясно",
+    "temp_c": -15.5,
+    "feels_like_c": -19.8,
+    "description": "Ясно",
     "wind_ms": 4.0
   },
   "news": {
@@ -13,6 +13,10 @@
       {
         "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
         "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+      },
+      {
+        "title": "Нацбанк Беларуси зарегистрировал первый в стране криптобанк",
+        "url": "https://vc.ru/crypto/3367441-pervyy-kriptobank-v-belarusi?from=rss"
       },
       {
         "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
@@ -25,56 +29,52 @@
       {
         "title": "День 1772: фильм «Чебурашка 3» собрал более 220 млн рублей на предпродажах билетов в России",
         "url": "https://vc.ru/money/3367040-cheburashka-3-predprodazhi-biletov?from=rss"
-      },
-      {
-        "title": "«Яндекс» прекратил оказывать услуги по размещению рекламы и монетизации каналов и блогов в Telegram и на YouTube в России",
-        "url": "https://vc.ru/marketing/3366221-yandeks-prekratil-reklamu-v-telegram-i-youtube?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Graceful degradation в бэкенде: как сохранить основную функцию при сбое",
-        "url": "https://habr.com/ru/articles/1127306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127306"
+        "title": "Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS",
+        "url": "https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127344"
       },
       {
-        "title": "Глава 4. Мокрая леди и пропавший Чайник",
-        "url": "https://habr.com/ru/articles/1127308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127308"
+        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+        "url": "https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350"
       },
       {
-        "title": "RUVDS: не такой плохой 2026-й",
-        "url": "https://habr.com/ru/companies/ruvds/articles/1127246/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127246"
+        "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
+        "url": "https://habr.com/ru/companies/speshu_ai/articles/1127200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127200"
       },
       {
-        "title": "Я выкинул Dart из Flutter, и это уже в App Store",
-        "url": "https://habr.com/ru/articles/1127302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127302"
+        "title": "Под капотом хэш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map",
+        "url": "https://habr.com/ru/articles/1120596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120596"
       },
       {
-        "title": "Записка мисс Хари: шифр из «Этюдов для программистов», который сломался раньше, чем его взломали",
-        "url": "https://habr.com/ru/articles/1127300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127300"
+        "title": "Перезагрузка мозга: намаз и тфила",
+        "url": "https://habr.com/ru/articles/1127356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127356"
       }
     ],
     "tproger": [
       {
+        "title": "SpaceX запустила закрытую бету Grok 5 с корпоративным API за полцены",
+        "url": "https://tproger.ru/news/spacex-zapustila-zakrytuyu-betu-grok-5-s-korporativnym-api-za-pol"
+      },
+      {
+        "title": "Anthropic заявила, что избежала взлома на фоне кражи кода Gemini",
+        "url": "https://tproger.ru/news/anthropic-zayavila-chto-izbezhala-vzloma-na-fone-krazhi-koda-gemini"
+      },
+      {
+        "title": "Google с 1 января удвоит цены на API Gemini 3.8 Flash и 3.6 Flash",
+        "url": "https://tproger.ru/news/google-s-1-yanvarya-udvoit-ceny-na-api-gemini-3-8-flash-i-3-6-flas"
+      },
+      {
+        "title": "OpenAI пообещала ещё раз сбросить лимиты Codex под Новый год",
+        "url": "https://tproger.ru/news/openai-poobeshhala-eshhyo-raz-sbrosit-limity-codex-pod-novyj-god"
+      },
+      {
         "title": "Apex Compute добавила в ANR апскейлер и заявила поддержку GTX 16 и Steam Deck",
         "url": "https://tproger.ru/news/apex-compute-dobavila-v-anr-apskejler-i-zayavila-podderzhku-gtx-16"
-      },
-      {
-        "title": "Инфраструктуру фонда Apache и W3C взломали через демостенд и HTML-валидатор",
-        "url": "https://tproger.ru/news/infrastrukturu-fonda-apache-i-w3c-vzlomali-cherez-demostend-i-htm"
-      },
-      {
-        "title": "Lenovo выпустила мини-ПК с 80 ГБ памяти для локального запуска нейросетей",
-        "url": "https://tproger.ru/news/lenovo-vypustila-mini-pk-s-80-gb-pamyati-dlya-lokalnogo-zapuska-n"
-      },
-      {
-        "title": "Борьба с пиратскими трансляциями в Испании затронула более 554 тыс. доменов",
-        "url": "https://tproger.ru/news/borba-s-piratskimi-translyaciyami-v-ispanii-zatronula-bolee-554-t"
-      },
-      {
-        "title": "Энтузиасты включили Resizable BAR на RTX 20 и GTX 16 без перепрошивки BIOS",
-        "url": "https://tproger.ru/news/entuziasty-vklyuchili-resizable-bar-na-rtx-20-i-gtx-16-bez-perepro"
       }
     ]
   },
-  "summary": "Сводка digest-20261231-1351: Самара -11.5°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20261231-2307: Самара -15.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
