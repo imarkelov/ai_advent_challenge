@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261120-0015",
-    "generated_at": "2026-11-20T00:15:18Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 3.1,
-      "feels_like_c": -0.1,
-      "description": "Пасмурно",
-      "wind_ms": 9.9
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Разработчик из Китая выпустил Andarium — эмулятор Android на iPhone для запуска APK-файлов приложений",
-          "url": "https://vc.ru/services/3266775-andarium-emulyator-android-na-iphone?from=rss"
-        },
-        {
-          "title": "Microsoft закроет летом 2027 года сервис для управления задачами To Do",
-          "url": "https://vc.ru/services/3266883-microsoft-zakroet-servis-to-do-perehod-na-planner?from=rss"
-        },
-        {
-          "title": "«Точка Банк» запустил функцию «автосоздания» интернет-магазинов под разные сферы бизнеса",
-          "url": "https://vc.ru/services/3265320-tochka-bank-avtosozdanie-internet-magazinov?from=rss"
-        },
-        {
-          "title": "Instagram* разрешил редактировать «истории» без потери просмотров, лайков и ответов",
-          "url": "https://vc.ru/social/3265449-instagram-rezhal-redaktirovat-istorii-bez-poteri-lajkov?from=rss"
-        },
-        {
-          "title": "Исследователи обнаружили несколько критических уязвимостей в Nginx, которые позволяют выполнять произвольный код на веб-сервере без авторизации",
-          "url": "https://vc.ru/dev/3265162-uyazvimosti-v-nginx?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Сравнение риск-ориентированных методов планирования пути четвероногого робота на вероятностной карте проходимости",
-          "url": "https://habr.com/ru/articles/1110108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110108"
-        },
-        {
-          "title": "[Перевод] Следующий флагманский космический телескоп (возможно) ответит на главный вопрос: «Одни ли мы во Вселенной?»",
-          "url": "https://habr.com/ru/articles/1110106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110106"
-        },
-        {
-          "title": "Нескучные тесты локальных LLM",
-          "url": "https://habr.com/ru/articles/1110104/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110104"
-        },
-        {
-          "title": "Рой дронов держит строй без GPS: адаптивный консенсус и цена его точности",
-          "url": "https://habr.com/ru/articles/1110098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110098"
-        },
-        {
-          "title": "Ещё 6 SQL‑тренажёров для самостоятельной практики. Что посоветовали на Хабре",
-          "url": "https://habr.com/ru/articles/1110096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110096"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Модель Gestalt обошла людей и Claude Fable 5.2 в слепом тесте дизайна",
-          "url": "https://tproger.ru/news/model-gestalt-obowla-lyudej-i-claude-fable-5-2-v-slepom-teste-di"
-        },
-        {
-          "title": "OpenCode починил кэш GPT-6.2: 3 токена вместо 14 000 на шаг агента",
-          "url": "https://tproger.ru/news/codex-cli-poluchil-golosovye-zvonki-a-opencode-pochinil-kew-gpt-6"
-        },
-        {
-          "title": "Google выпустила Gemini 4 Neon: кодинг уровня Opus 5.5 почти вдвое дешевле",
-          "url": "https://tproger.ru/news/google-vypustila-gemini-4-neon-koding-urovnya-opus-5-5-pochti-vdv"
-        },
-        {
-          "title": "Кодит ИИ, релизит типичный программист",
-          "url": "https://tproger.ru/interactive/kodit-ii-relizit-tipichnyj-programmist"
-        },
-        {
-          "title": "Ошибка HTTP/2 в nginx жила с 2015 года: обновите сервер до 1.31.9",
-          "url": "https://tproger.ru/news/owibka-http-2-v-nginx-zhila-s-2015-goda-obnovite-server-do-1-31"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261120-0015: Самара 3.1°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261120-1450",
     "generated_at": "2026-11-20T14:50:38Z",
     "weather": {
@@ -7635,5 +7555,85 @@
       ]
     },
     "summary": "Сводка digest-20261231-0454: Самара -12.1°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261231-1351",
+    "generated_at": "2026-12-31T13:51:07Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -11.5,
+      "feels_like_c": -15.6,
+      "description": "Преимущественно ясно",
+      "wind_ms": 4.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+          "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+        },
+        {
+          "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+          "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+        },
+        {
+          "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+          "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+        },
+        {
+          "title": "День 1772: фильм «Чебурашка 3» собрал более 220 млн рублей на предпродажах билетов в России",
+          "url": "https://vc.ru/money/3367040-cheburashka-3-predprodazhi-biletov?from=rss"
+        },
+        {
+          "title": "«Яндекс» прекратил оказывать услуги по размещению рекламы и монетизации каналов и блогов в Telegram и на YouTube в России",
+          "url": "https://vc.ru/marketing/3366221-yandeks-prekratil-reklamu-v-telegram-i-youtube?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Graceful degradation в бэкенде: как сохранить основную функцию при сбое",
+          "url": "https://habr.com/ru/articles/1127306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127306"
+        },
+        {
+          "title": "Глава 4. Мокрая леди и пропавший Чайник",
+          "url": "https://habr.com/ru/articles/1127308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127308"
+        },
+        {
+          "title": "RUVDS: не такой плохой 2026-й",
+          "url": "https://habr.com/ru/companies/ruvds/articles/1127246/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127246"
+        },
+        {
+          "title": "Я выкинул Dart из Flutter, и это уже в App Store",
+          "url": "https://habr.com/ru/articles/1127302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127302"
+        },
+        {
+          "title": "Записка мисс Хари: шифр из «Этюдов для программистов», который сломался раньше, чем его взломали",
+          "url": "https://habr.com/ru/articles/1127300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127300"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Apex Compute добавила в ANR апскейлер и заявила поддержку GTX 16 и Steam Deck",
+          "url": "https://tproger.ru/news/apex-compute-dobavila-v-anr-apskejler-i-zayavila-podderzhku-gtx-16"
+        },
+        {
+          "title": "Инфраструктуру фонда Apache и W3C взломали через демостенд и HTML-валидатор",
+          "url": "https://tproger.ru/news/infrastrukturu-fonda-apache-i-w3c-vzlomali-cherez-demostend-i-htm"
+        },
+        {
+          "title": "Lenovo выпустила мини-ПК с 80 ГБ памяти для локального запуска нейросетей",
+          "url": "https://tproger.ru/news/lenovo-vypustila-mini-pk-s-80-gb-pamyati-dlya-lokalnogo-zapuska-n"
+        },
+        {
+          "title": "Борьба с пиратскими трансляциями в Испании затронула более 554 тыс. доменов",
+          "url": "https://tproger.ru/news/borba-s-piratskimi-translyaciyami-v-ispanii-zatronula-bolee-554-t"
+        },
+        {
+          "title": "Энтузиасты включили Resizable BAR на RTX 20 и GTX 16 без перепрошивки BIOS",
+          "url": "https://tproger.ru/news/entuziasty-vklyuchili-resizable-bar-na-rtx-20-i-gtx-16-bez-perepro"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261231-1351: Самара -11.5°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
