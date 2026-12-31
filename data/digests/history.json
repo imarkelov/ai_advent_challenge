@@ -1,81 +1,5 @@
 [
   {
-    "id": "digest-20261119-1511",
-    "generated_at": "2026-11-19T15:11:17Z",
-    "weather": {
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Точка Банк» запустил функцию «автосоздания» интернет-магазинов под разные сферы бизнеса",
-          "url": "https://vc.ru/services/3265320-tochka-bank-avtosozdanie-internet-magazinov?from=rss"
-        },
-        {
-          "title": "Исследователи обнаружили несколько критических уязвимостей в Nginx, которые позволяют выполнять произвольный код на веб-сервере без авторизации",
-          "url": "https://vc.ru/dev/3265162-uyazvimosti-v-nginx?from=rss"
-        },
-        {
-          "title": "Instagram* разрешил редактировать «истории» без потери просмотров, лайков и ответов",
-          "url": "https://vc.ru/social/3265449-instagram-rezhal-redaktirovat-istorii-bez-poteri-lajkov?from=rss"
-        },
-        {
-          "title": "«Я делаю Макфлурри, давайте, остановите меня!»: в X завирусилась новогодняя реклама McDonald’s с Маколеем Калкиным и «Хэппи Милом» «для взрослых»",
-          "url": "https://vc.ru/marketing/3263617-novogodnyaya-reklama-mcdonalds-s-makoley-kalkinom?from=rss"
-        },
-        {
-          "title": "«Яндекс» восстановил доступ к 99,55% данных на «Диске» — остальное требует «длительной ручной проверки»",
-          "url": "https://vc.ru/services/3265717-yandeks-vosstanovil-dannye-na-diske?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Экспертная оценка трудозатрат: как точно и эффективно оценивать задачи",
-          "url": "https://habr.com/ru/companies/rtlabs/articles/1109320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109320"
-        },
-        {
-          "title": "Что делать с данными, которые не прошли проверку качества: история 500 миллионов возвращенных строк",
-          "url": "https://habr.com/ru/companies/lamoda/articles/1109290/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109290"
-        },
-        {
-          "title": "Как DPI обнаруживает твой VPN?",
-          "url": "https://habr.com/ru/articles/1109052/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109052"
-        },
-        {
-          "title": "[Перевод] Как проверить индексы PostgreSQL после генерации ИИ‑агентом и избежать лишней нагрузки на запись",
-          "url": "https://habr.com/ru/companies/otus/articles/1107938/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107938"
-        },
-        {
-          "title": "От хаоса запросов к управляемой системе: как выстроить механику общего бэклога",
-          "url": "https://habr.com/ru/companies/korus_consulting/articles/1109980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109980"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "OpenCode починил кэш GPT-6.2: 3 токена вместо 14 000 на шаг агента",
-          "url": "https://tproger.ru/news/codex-cli-poluchil-golosovye-zvonki-a-opencode-pochinil-kew-gpt-6"
-        },
-        {
-          "title": "Google выпустила Gemini 4 Neon: кодинг уровня Opus 5.5 почти вдвое дешевле",
-          "url": "https://tproger.ru/news/google-vypustila-gemini-4-neon-koding-urovnya-opus-5-5-pochti-vdv"
-        },
-        {
-          "title": "Кодит ИИ, релизит типичный программист",
-          "url": "https://tproger.ru/interactive/kodit-ii-relizit-tipichnyj-programmist"
-        },
-        {
-          "title": "Ошибка HTTP/2 в nginx жила с 2015 года: обновите сервер до 1.31.9",
-          "url": "https://tproger.ru/news/owibka-http-2-v-nginx-zhila-s-2015-goda-obnovite-server-do-1-31"
-        },
-        {
-          "title": "Tencent открыла веса Hy4 Flash — дешёвой модели для документов и агентов",
-          "url": "https://tproger.ru/news/tencent-otkryla-vesa-hy4-flash-dewyovoj-modeli-dlya-dokumentov-i"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261119-1511: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261120-0015",
     "generated_at": "2026-11-20T00:15:18Z",
     "weather": {
@@ -7631,5 +7555,85 @@
       ]
     },
     "summary": "Сводка digest-20261230-2341: Самара -10.5°C, Пасмурно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20261231-0454",
+    "generated_at": "2026-12-31T04:54:14Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -12.1,
+      "feels_like_c": -16.4,
+      "description": "Ясно",
+      "wind_ms": 4.8
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+          "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+        },
+        {
+          "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+          "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+        },
+        {
+          "title": "«Яндекс» прекратил оказывать услуги по размещению рекламы и монетизации каналов и блогов в Telegram и на YouTube в России",
+          "url": "https://vc.ru/marketing/3366221-yandeks-prekratil-reklamu-v-telegram-i-youtube?from=rss"
+        },
+        {
+          "title": "День 1771: долгосрочная аренда жилья в российских городах-миллионниках за год подешевела на 2,7%",
+          "url": "https://vc.ru/money/3364471-dolgosrochnaya-arenda-zhilya-v-rossiyskih-gorodah?from=rss"
+        },
+        {
+          "title": "SpaceX запланировала построить вокруг Луны спутниковую сеть связи Lunarlink из 605 аппаратов",
+          "url": "https://vc.ru/future/3364618-spacex-planiruet-sputnikovuyu-set-lunarlink-dlya-svyazi-na-lune?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Обновление системы потокового видеовещания OBS Studio 33.1",
+          "url": "https://habr.com/ru/articles/1127002/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127002"
+        },
+        {
+          "title": "Процессор ЭВМ ЕС-1022. Общие сведения, элементная база, структура",
+          "url": "https://habr.com/ru/articles/1127236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127236"
+        },
+        {
+          "title": "Разметка ударений без учителя. Определение стихотворного размера на корпусе поэзии",
+          "url": "https://habr.com/ru/articles/1122552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122552"
+        },
+        {
+          "title": "Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды",
+          "url": "https://habr.com/ru/articles/1127234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127234"
+        },
+        {
+          "title": "Новогодний режим (Y/N) — обзор праздничных пасхалок прошлого",
+          "url": "https://habr.com/ru/companies/ispsystem/articles/1127232/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127232"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Android в Калифорнии и Бразилии ответит на запросы о возрастной группе",
+          "url": "https://tproger.ru/news/android-v-kalifornii-i-brazilii-otvetit-na-zaprosy-o-vozrastnoj"
+        },
+        {
+          "title": "OpenEvals обновила рейтинг квантов локальных LLM на задачах для агентов",
+          "url": "https://tproger.ru/news/openevals-obnovila-rejting-kvantov-lokalnyh-llm-na-zadachah-dlya"
+        },
+        {
+          "title": "OpenBMB открыла MiniCPM-o 5.5 для голосовой работы с Codex и Claude Code",
+          "url": "https://tproger.ru/news/openbmb-otkryla-minicpm-o-5-5-dlya-golosovoj-raboty-s-codex-i-cla"
+        },
+        {
+          "title": "Moore Threads показала видеокарту с 96 ГБ памяти для локальных LLM",
+          "url": "https://tproger.ru/news/moore-threads-pokazala-videokartu-s-96-gb-pamyati-dlya-lokalnyh-l"
+        },
+        {
+          "title": "Sand.ai открыла веса видеогенератора MAGI-2 на 482 млрд параметров",
+          "url": "https://tproger.ru/news/sand-ai-otkryla-vesa-videogeneratora-magi-2-na-482-mlrd-parametr"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20261231-0454: Самара -12.1°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
