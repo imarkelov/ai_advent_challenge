@@ -1,15 +1,23 @@
 {
-  "id": "digest-20270101-0514",
-  "generated_at": "2027-01-01T05:14:26Z",
+  "id": "digest-20270101-1427",
+  "generated_at": "2027-01-01T14:27:27Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -17.1,
-    "feels_like_c": -21.6,
+    "temp_c": -15.0,
+    "feels_like_c": -19.3,
     "description": "Ясно",
-    "wind_ms": 5.1
+    "wind_ms": 3.7
   },
   "news": {
     "vc.ru": [
+      {
+        "title": "Запрет на рекламу в Telegram и контроль за «суверенным» ИИ: что изменится в законах для бизнеса и граждан с 2027 года",
+        "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss"
+      },
+      {
+        "title": "Крах FTX, суд над ИИ, расцвет The Sun: кино на новогодние каникулы",
+        "url": "https://vc.ru/media/3364045-filmy-o-tehnologiyah-i-biznese-na-novogodnie-kanikuly?from=rss"
+      },
       {
         "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
         "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
@@ -19,62 +27,54 @@
         "url": "https://vc.ru/crypto/3367441-pervyy-kriptobank-v-belarusi?from=rss"
       },
       {
-        "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
-        "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
-      },
-      {
-        "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
-        "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
-      },
-      {
-        "title": "День 1772: фильм «Чебурашка 3» собрал более 220 млн рублей на предпродажах билетов в России",
-        "url": "https://vc.ru/money/3367040-cheburashka-3-predprodazhi-biletov?from=rss"
+        "title": "День 1773: в ночь на 1 января 2027-го пользователи сообщили о сбоях в работе «Кинопоиска» и некоторых других сервисов",
+        "url": "https://vc.ru/money/3368386-sboyi-v-rabote-kinopoiska-i-drugikh-servisov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Вышло обновление 7-Zip 26.07",
-        "url": "https://habr.com/ru/articles/1127182/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127182"
+        "title": "AI‑подборщик рыболовных снастей за выходные: React + n8n + Groq + Supabase. Архитектура, проблемы с которыми столкнулся",
+        "url": "https://habr.com/ru/articles/1127440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127440"
       },
       {
-        "title": "Load average 90 при полупустом процессоре: memory.high, два ядра контейнера и ошибка с ps",
-        "url": "https://habr.com/ru/articles/1127362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127362"
+        "title": "В «Кинопоиске» признали технический сбой 1 января 2027 года и начислят пострадавшим пользователям 500 баллов «Плюса»",
+        "url": "https://habr.com/ru/articles/1127430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127430"
       },
       {
-        "title": "Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS",
-        "url": "https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127344"
+        "title": "Исчезнувшие бренды социалистической Венгрии",
+        "url": "https://habr.com/ru/companies/onlinepatent/articles/1127428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127428"
       },
       {
-        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
-        "url": "https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350"
+        "title": "От Roon к SonaRelay: как я вывел Яндекс Музыку из браузера на домашний Hi‑Fi",
+        "url": "https://habr.com/ru/articles/1127426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127426"
       },
       {
-        "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
-        "url": "https://habr.com/ru/companies/speshu_ai/articles/1127200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127200"
+        "title": "Зачем я написал свой CFD-постпроцессор, когда есть VisIt и Tecplot",
+        "url": "https://habr.com/ru/articles/1127338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127338"
       }
     ],
     "tproger": [
       {
-        "title": "В WhatsApp для Mac нашли 198 полей в статистике одного чата",
-        "url": "https://tproger.ru/news/v-whatsapp-dlya-mac-nawli-198-polej-v-statistike-odnogo-chata"
+        "title": "В 67% проверок сайта YouTube из российских сетей выявили аномалии",
+        "url": "https://tproger.ru/news/v-67-proverok-sajta-youtube-iz-rossijskih-setej-vyyavili-anomali"
       },
       {
-        "title": "Anthropic по ошибке передавала подрядчику названия чатов Claude",
-        "url": "https://tproger.ru/news/anthropic-po-owibke-peredavala-podryadchiku-nazvaniya-chatov-claude"
+        "title": "Через взломанный сайт пытались украсть cookie Safari с iPhone",
+        "url": "https://tproger.ru/news/cherez-vzlomannyj-sajt-pytalis-ukrast-cookie-safari-s-iphone"
       },
       {
-        "title": "River AI открыла веса языковой модели на 2,66 трлн параметров",
-        "url": "https://tproger.ru/news/river-ai-otkryla-vesa-yazykovoj-modeli-na-2-66-trln-parametrov"
+        "title": "Для Mac на Apple Silicon вышел открытый драйвер внешних видеокарт",
+        "url": "https://tproger.ru/news/dlya-mac-na-apple-silicon-vywel-otkrytyj-drajver-vnewnih-videokar"
       },
       {
-        "title": "SpaceX запустила закрытую бету Grok 5 с корпоративным API за полцены",
-        "url": "https://tproger.ru/news/spacex-zapustila-zakrytuyu-betu-grok-5-s-korporativnym-api-za-pol"
+        "title": "В тесте Codex Desktop отправлял диффы при отключённой локальной аналитике",
+        "url": "https://tproger.ru/news/v-teste-codex-desktop-otpravlyal-diffy-pri-otklyuchyonnoj-lokalnoj"
       },
       {
-        "title": "Anthropic заявила, что избежала взлома на фоне кражи кода Gemini",
-        "url": "https://tproger.ru/news/anthropic-zayavila-chto-izbezhala-vzloma-na-fone-krazhi-koda-gemini"
+        "title": "Как хранить, проверять и выпускать промпты — семь инструментов и Git",
+        "url": "https://tproger.ru/articles/kak-hranit-proveryat-i-vypuskat-prompty-sem-instrumentov-i"
       }
     ]
   },
-  "summary": "Сводка digest-20270101-0514: Самара -17.1°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20270101-1427: Самара -15.0°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
