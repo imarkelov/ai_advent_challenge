@@ -1,30 +1,30 @@
 {
-  "id": "digest-20270101-1427",
-  "generated_at": "2027-01-01T14:27:27Z",
+  "id": "digest-20270101-2313",
+  "generated_at": "2027-01-01T23:13:50Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -15.0,
-    "feels_like_c": -19.3,
+    "temp_c": -16.9,
+    "feels_like_c": -21.2,
     "description": "Ясно",
-    "wind_ms": 3.7
+    "wind_ms": 3.6
   },
   "news": {
     "vc.ru": [
-      {
-        "title": "Запрет на рекламу в Telegram и контроль за «суверенным» ИИ: что изменится в законах для бизнеса и граждан с 2027 года",
-        "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss"
-      },
       {
         "title": "Крах FTX, суд над ИИ, расцвет The Sun: кино на новогодние каникулы",
         "url": "https://vc.ru/media/3364045-filmy-o-tehnologiyah-i-biznese-na-novogodnie-kanikuly?from=rss"
       },
       {
-        "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
-        "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+        "title": "Запрет на рекламу в Telegram и контроль за «суверенным» ИИ: что изменится в законах для бизнеса и граждан с 2027 года",
+        "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss"
       },
       {
-        "title": "Нацбанк Беларуси зарегистрировал первый в стране криптобанк",
-        "url": "https://vc.ru/crypto/3367441-pervyy-kriptobank-v-belarusi?from=rss"
+        "title": "«Кинопоиск» извинился за прерванную трансляцию боя курантов и обещал начислить пользователям баллы «Плюса»",
+        "url": "https://vc.ru/services/3368759-kinopoisk-izvinilsya-za-sboy-translyatsii-boya-kurantov?from=rss"
+      },
+      {
+        "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+        "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
       },
       {
         "title": "День 1773: в ночь на 1 января 2027-го пользователи сообщили о сбоях в работе «Кинопоиска» и некоторых других сервисов",
@@ -33,48 +33,48 @@
     ],
     "habr": [
       {
-        "title": "AI‑подборщик рыболовных снастей за выходные: React + n8n + Groq + Supabase. Архитектура, проблемы с которыми столкнулся",
-        "url": "https://habr.com/ru/articles/1127440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127440"
+        "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+        "url": "https://habr.com/ru/articles/1127502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127502"
       },
       {
-        "title": "В «Кинопоиске» признали технический сбой 1 января 2027 года и начислят пострадавшим пользователям 500 баллов «Плюса»",
-        "url": "https://habr.com/ru/articles/1127430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127430"
+        "title": "Велосипедостроение: Игрушечная Физика: несколько слов о терминологии",
+        "url": "https://habr.com/ru/articles/1127496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127496"
       },
       {
-        "title": "Исчезнувшие бренды социалистической Венгрии",
-        "url": "https://habr.com/ru/companies/onlinepatent/articles/1127428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127428"
+        "title": "Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата",
+        "url": "https://habr.com/ru/articles/1127498/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127498"
       },
       {
-        "title": "От Roon к SonaRelay: как я вывел Яндекс Музыку из браузера на домашний Hi‑Fi",
-        "url": "https://habr.com/ru/articles/1127426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127426"
+        "title": "MMORPG в Telegram: как я создал игру, в которой есть куда расти",
+        "url": "https://habr.com/ru/articles/1127490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127490"
       },
       {
-        "title": "Зачем я написал свой CFD-постпроцессор, когда есть VisIt и Tecplot",
-        "url": "https://habr.com/ru/articles/1127338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127338"
+        "title": "KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами",
+        "url": "https://habr.com/ru/articles/1127484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127484"
       }
     ],
     "tproger": [
       {
-        "title": "В 67% проверок сайта YouTube из российских сетей выявили аномалии",
-        "url": "https://tproger.ru/news/v-67-proverok-sajta-youtube-iz-rossijskih-setej-vyyavili-anomali"
+        "title": "Google объявила первый в 2027 году сброс квоты Gemini в Antigravity",
+        "url": "https://tproger.ru/news/google-obyavila-pervyj-v-2027-godu-sbros-kvoty-gemini-v-antigrav"
       },
       {
-        "title": "Через взломанный сайт пытались украсть cookie Safari с iPhone",
-        "url": "https://tproger.ru/news/cherez-vzlomannyj-sajt-pytalis-ukrast-cookie-safari-s-iphone"
+        "title": "Облачный Travis CI закроют после 30 июня 2027 года: как перенести сборки",
+        "url": "https://tproger.ru/news/oblachnyj-travis-ci-zakroyut-posle-30-iyunya-2027-goda-kak-perenest"
       },
       {
-        "title": "Для Mac на Apple Silicon вышел открытый драйвер внешних видеокарт",
-        "url": "https://tproger.ru/news/dlya-mac-na-apple-silicon-vywel-otkrytyj-drajver-vnewnih-videokar"
+        "title": "Agnes AI открыла модели Agnes 3.1 Flash и Pro с выносом части весов в ОЗУ",
+        "url": "https://tproger.ru/news/agnes-ai-otkryla-modeli-agnes-3-1-flash-i-pro-s-vynosom-chasti-ve"
       },
       {
-        "title": "В тесте Codex Desktop отправлял диффы при отключённой локальной аналитике",
-        "url": "https://tproger.ru/news/v-teste-codex-desktop-otpravlyal-diffy-pri-otklyuchyonnoj-lokalnoj"
+        "title": "Google удвоила цены на 6 моделей Gemini, а OpenAI в январе отключит GPT-4o",
+        "url": "https://tproger.ru/news/google-udvoila-ceny-na-6-modelej-gemini-a-openai-v-yanvare-otklyu"
       },
       {
-        "title": "Как хранить, проверять и выпускать промпты — семь инструментов и Git",
-        "url": "https://tproger.ru/articles/kak-hranit-proveryat-i-vypuskat-prompty-sem-instrumentov-i"
+        "title": "ИИ OpenAI доказал расширенную гипотезу Римана: код проверил математик MIT",
+        "url": "https://tproger.ru/news/ii-openai-dokazal-raswirennuyu-gipotezu-rimana-kod-proveril-mate"
       }
     ]
   },
-  "summary": "Сводка digest-20270101-1427: Самара -15.0°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20270101-2313: Самара -16.9°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
