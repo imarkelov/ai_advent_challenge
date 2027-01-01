@@ -1,81 +1,5 @@
 [
   {
-    "id": "digest-20261120-2338",
-    "generated_at": "2026-11-20T23:38:35Z",
-    "weather": {
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "Китайская BYD выпустила гибридный внедорожник с рулём, который складывается в переднюю панель",
-          "url": "https://vc.ru/transport/3269200-gibridnyj-vnedorozhnik-byd-ti-9-s-skladnym-rulem?from=rss"
-        },
-        {
-          "title": "У объединённой компании Wildberries и Russ появились два новых совладельца — ЗПИФы «Томь» и «Гало» получили в сумме 30% компании, а доля Татьяны Ким сократилась с 65% до 45%",
-          "url": "https://vc.ru/marketplace/3268179-izmeneniya-v-sostave-sovladeletsej-wildberries-i-russ?from=rss"
-        },
-        {
-          "title": "Сервисы доставки попросили отложить до 2029 года введение новых правил для курьеров — о запрете езды на тротуарах и получении прав на мопеды",
-          "url": "https://vc.ru/services/3267556-servisy-dostavki-trebuyut-otlozhit-novye-pravila-dlya-kuryerov?from=rss"
-        },
-        {
-          "title": "Разработчик из Китая выпустил Andarium — эмулятор Android на iPhone для запуска APK-файлов приложений",
-          "url": "https://vc.ru/services/3266775-andarium-emulyator-android-na-iphone?from=rss"
-        },
-        {
-          "title": "Эстония официально сообщила о закрытии автомобильных пунктов пропуска на границе с Россией с 1 декабря 2026 года",
-          "url": "https://vc.ru/migration/3268303-zakrytie-avtomobilnykh-punktov-propuska-estoniey-na-granitse-s-rossiey?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "[Перевод] Карты Уордли. Глава 3 «Изучаем карту»",
-          "url": "https://habr.com/ru/articles/1110568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110568"
-        },
-        {
-          "title": "Как я свой терминал делал с блэкджеком и двумя Fable",
-          "url": "https://habr.com/ru/articles/1110564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110564"
-        },
-        {
-          "title": "Sound: может ли результат вайб-кодинга стать ЯП?",
-          "url": "https://habr.com/ru/articles/1110562/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110562"
-        },
-        {
-          "title": "Доказательство гипотезы Римана с помощью ИИ",
-          "url": "https://habr.com/ru/articles/1110558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110558"
-        },
-        {
-          "title": "Куда инвестировать в AI: кто заработает на новой промышленной революции?",
-          "url": "https://habr.com/ru/articles/1110552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110552"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Inkling 2 Mini от Thinking Machines запускается на Mac с 32 ГБ памяти",
-          "url": "https://tproger.ru/news/inkling-2-mini-ot-thinking-machines-zapuskaetsya-na-mac-s-32-gb-p"
-        },
-        {
-          "title": "Правка истории диалога сбросит рассуждения GPT-6.2 в API OpenAI",
-          "url": "https://tproger.ru/news/pravka-istorii-dialoga-sbrosit-rassuzhdeniya-gpt-6-2-v-api-openai"
-        },
-        {
-          "title": "Antigravity даст на 20% больше работы с Gemini 4 Neon и снова сбросит квоты",
-          "url": "https://tproger.ru/news/antigravity-dast-na-20-bolwe-raboty-s-gemini-4-neon-i-snova-sb"
-        },
-        {
-          "title": "Google намекнула на подписку Gemini в сторонних агентах со 2 декабря",
-          "url": "https://tproger.ru/news/google-nameknula-na-podpisku-gemini-v-storonnih-agentah-so-2-dek"
-        },
-        {
-          "title": "OpenAI открыла GPT-Live-1.1 в API и удешевила паузы в разговоре в 2,5 раза",
-          "url": "https://tproger.ru/news/openai-otkryla-gpt-live-1-1-v-api-i-udewevila-pauzy-v-razgovore"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261120-2338: погода недоступна (<urlopen error _ssl.c:994: The handshake operation timed out>); новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261121-0529",
     "generated_at": "2026-11-21T05:29:04Z",
     "weather": {
@@ -7635,5 +7559,85 @@
       ]
     },
     "summary": "Сводка digest-20261231-2307: Самара -15.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20270101-0514",
+    "generated_at": "2027-01-01T05:14:26Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -17.1,
+      "feels_like_c": -21.6,
+      "description": "Ясно",
+      "wind_ms": 5.1
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+          "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+        },
+        {
+          "title": "Нацбанк Беларуси зарегистрировал первый в стране криптобанк",
+          "url": "https://vc.ru/crypto/3367441-pervyy-kriptobank-v-belarusi?from=rss"
+        },
+        {
+          "title": "Издание Baza рассказало, как телефонные мошенники за два месяца якобы выманили у члена набсовета банка «Траст» Елены Титовой 452 млн рублей",
+          "url": "https://vc.ru/money/3365051-moshennichestvo-s-dengami-elena-titova-bank-trast?from=rss"
+        },
+        {
+          "title": "«Из приятного под конец года — Spotify отключил мой Premium»: пользователи снова жалуются, что сервис массово отменяет подписки",
+          "url": "https://vc.ru/services/3365539-spotify-massovo-otkluchaet-podspiski-premium?from=rss"
+        },
+        {
+          "title": "День 1772: фильм «Чебурашка 3» собрал более 220 млн рублей на предпродажах билетов в России",
+          "url": "https://vc.ru/money/3367040-cheburashka-3-predprodazhi-biletov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Вышло обновление 7-Zip 26.07",
+          "url": "https://habr.com/ru/articles/1127182/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127182"
+        },
+        {
+          "title": "Load average 90 при полупустом процессоре: memory.high, два ядра контейнера и ошибка с ps",
+          "url": "https://habr.com/ru/articles/1127362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127362"
+        },
+        {
+          "title": "Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS",
+          "url": "https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127344"
+        },
+        {
+          "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+          "url": "https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350"
+        },
+        {
+          "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
+          "url": "https://habr.com/ru/companies/speshu_ai/articles/1127200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127200"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "В WhatsApp для Mac нашли 198 полей в статистике одного чата",
+          "url": "https://tproger.ru/news/v-whatsapp-dlya-mac-nawli-198-polej-v-statistike-odnogo-chata"
+        },
+        {
+          "title": "Anthropic по ошибке передавала подрядчику названия чатов Claude",
+          "url": "https://tproger.ru/news/anthropic-po-owibke-peredavala-podryadchiku-nazvaniya-chatov-claude"
+        },
+        {
+          "title": "River AI открыла веса языковой модели на 2,66 трлн параметров",
+          "url": "https://tproger.ru/news/river-ai-otkryla-vesa-yazykovoj-modeli-na-2-66-trln-parametrov"
+        },
+        {
+          "title": "SpaceX запустила закрытую бету Grok 5 с корпоративным API за полцены",
+          "url": "https://tproger.ru/news/spacex-zapustila-zakrytuyu-betu-grok-5-s-korporativnym-api-za-pol"
+        },
+        {
+          "title": "Anthropic заявила, что избежала взлома на фоне кражи кода Gemini",
+          "url": "https://tproger.ru/news/anthropic-zayavila-chto-izbezhala-vzloma-na-fone-krazhi-koda-gemini"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20270101-0514: Самара -17.1°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]

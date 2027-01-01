@@ -1,12 +1,12 @@
 {
-  "id": "digest-20261231-2307",
-  "generated_at": "2026-12-31T23:07:03Z",
+  "id": "digest-20270101-0514",
+  "generated_at": "2027-01-01T05:14:26Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -15.5,
-    "feels_like_c": -19.8,
+    "temp_c": -17.1,
+    "feels_like_c": -21.6,
     "description": "Ясно",
-    "wind_ms": 4.0
+    "wind_ms": 5.1
   },
   "news": {
     "vc.ru": [
@@ -33,6 +33,14 @@
     ],
     "habr": [
       {
+        "title": "Вышло обновление 7-Zip 26.07",
+        "url": "https://habr.com/ru/articles/1127182/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127182"
+      },
+      {
+        "title": "Load average 90 при полупустом процессоре: memory.high, два ядра контейнера и ошибка с ps",
+        "url": "https://habr.com/ru/articles/1127362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127362"
+      },
+      {
         "title": "Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS",
         "url": "https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127344"
       },
@@ -43,17 +51,21 @@
       {
         "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
         "url": "https://habr.com/ru/companies/speshu_ai/articles/1127200/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127200"
-      },
-      {
-        "title": "Под капотом хэш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map",
-        "url": "https://habr.com/ru/articles/1120596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120596"
-      },
-      {
-        "title": "Перезагрузка мозга: намаз и тфила",
-        "url": "https://habr.com/ru/articles/1127356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127356"
       }
     ],
     "tproger": [
+      {
+        "title": "В WhatsApp для Mac нашли 198 полей в статистике одного чата",
+        "url": "https://tproger.ru/news/v-whatsapp-dlya-mac-nawli-198-polej-v-statistike-odnogo-chata"
+      },
+      {
+        "title": "Anthropic по ошибке передавала подрядчику названия чатов Claude",
+        "url": "https://tproger.ru/news/anthropic-po-owibke-peredavala-podryadchiku-nazvaniya-chatov-claude"
+      },
+      {
+        "title": "River AI открыла веса языковой модели на 2,66 трлн параметров",
+        "url": "https://tproger.ru/news/river-ai-otkryla-vesa-yazykovoj-modeli-na-2-66-trln-parametrov"
+      },
       {
         "title": "SpaceX запустила закрытую бету Grok 5 с корпоративным API за полцены",
         "url": "https://tproger.ru/news/spacex-zapustila-zakrytuyu-betu-grok-5-s-korporativnym-api-za-pol"
@@ -61,20 +73,8 @@
       {
         "title": "Anthropic заявила, что избежала взлома на фоне кражи кода Gemini",
         "url": "https://tproger.ru/news/anthropic-zayavila-chto-izbezhala-vzloma-na-fone-krazhi-koda-gemini"
-      },
-      {
-        "title": "Google с 1 января удвоит цены на API Gemini 3.8 Flash и 3.6 Flash",
-        "url": "https://tproger.ru/news/google-s-1-yanvarya-udvoit-ceny-na-api-gemini-3-8-flash-i-3-6-flas"
-      },
-      {
-        "title": "OpenAI пообещала ещё раз сбросить лимиты Codex под Новый год",
-        "url": "https://tproger.ru/news/openai-poobeshhala-eshhyo-raz-sbrosit-limity-codex-pod-novyj-god"
-      },
-      {
-        "title": "Apex Compute добавила в ANR апскейлер и заявила поддержку GTX 16 и Steam Deck",
-        "url": "https://tproger.ru/news/apex-compute-dobavila-v-anr-apskejler-i-zayavila-podderzhku-gtx-16"
       }
     ]
   },
-  "summary": "Сводка digest-20261231-2307: Самара -15.5°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20270101-0514: Самара -17.1°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
