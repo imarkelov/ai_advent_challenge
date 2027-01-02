@@ -1,12 +1,12 @@
 {
-  "id": "digest-20270102-0444",
-  "generated_at": "2027-01-02T04:44:23Z",
+  "id": "digest-20270102-1257",
+  "generated_at": "2027-01-02T12:57:52Z",
   "weather": {
     "city": "Самара",
-    "temp_c": -19.0,
-    "feels_like_c": -23.3,
-    "description": "Ясно",
-    "wind_ms": 3.0
+    "temp_c": -14.9,
+    "feels_like_c": -19.1,
+    "description": "Преимущественно ясно",
+    "wind_ms": 3.7
   },
   "news": {
     "vc.ru": [
@@ -19,62 +19,62 @@
         "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss"
       },
       {
+        "title": "Технонекролог: проекты и продукты, которые останутся в 2026 году",
+        "url": "https://vc.ru/services/3342849-tekhnonekrolog-proekty-i-produkty-kotorye-prekratjat-sushchestvovanie?from=rss"
+      },
+      {
         "title": "«Кинопоиск» извинился за прерванную трансляцию боя курантов и обещал начислить пользователям баллы «Плюса»",
         "url": "https://vc.ru/services/3368759-kinopoisk-izvinilsya-za-sboy-translyatsii-boya-kurantov?from=rss"
       },
       {
         "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
         "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
-      },
-      {
-        "title": "День 1773: в ночь на 1 января 2027-го пользователи сообщили о сбоях в работе «Кинопоиска» и некоторых других сервисов",
-        "url": "https://vc.ru/money/3368386-sboyi-v-rabote-kinopoiska-i-drugikh-servisov?from=rss"
       }
     ],
     "habr": [
       {
-        "title": "Я передал функции три элемента среза. Почему она испортила четвёртый?",
-        "url": "https://habr.com/ru/articles/1123194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123194"
+        "title": "Что такое патентоспособность? Объясняем",
+        "url": "https://habr.com/ru/companies/onlinepatent/articles/1127608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127608"
       },
       {
-        "title": "О чём мечтает ИИ?",
-        "url": "https://habr.com/ru/articles/1127514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127514"
+        "title": "Разработчик потратил 1,7 млрд токенов на создание градостроительного симулятора весом всего 12 МБ",
+        "url": "https://habr.com/ru/articles/1127606/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127606"
       },
       {
-        "title": "«А девочка созрела» или теперь можно подружить ИИ агента с XWiki",
-        "url": "https://habr.com/ru/articles/1127510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127510"
+        "title": "ИИ, беспилотники и блокировки: или приключения четвёртого года в проде",
+        "url": "https://habr.com/ru/companies/amvera/articles/1127604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127604"
       },
       {
-        "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
-        "url": "https://habr.com/ru/articles/1127502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127502"
+        "title": "«У нас утечка документов». Как ИИ-ассистент решил, что мне пишет директор",
+        "url": "https://habr.com/ru/companies/bothub/articles/1127602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127602"
       },
       {
-        "title": "Велосипедостроение: Игрушечная Физика: несколько слов о терминологии",
-        "url": "https://habr.com/ru/articles/1127496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127496"
+        "title": "Плотные модели против MoE на 48 ГБ без NVLink: проверяем, на что способно доступное железо в синтетике",
+        "url": "https://habr.com/ru/articles/1127600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127600"
       }
     ],
     "tproger": [
       {
-        "title": "Память Kingston DDR4 подешевела в Китае почти на 30%, DDR5 для ПК — нет",
-        "url": "https://tproger.ru/news/pamyat-kingston-ddr4-podewevela-v-kitae-pochti-na-30-ddr5-dlya-p"
+        "title": "Qwen 4 на одной видеокарте выдала текст в 3,8 раза быстрее Glimmer на двух",
+        "url": "https://tproger.ru/news/qwen-4-na-odnoj-videokarte-vydala-tekst-v-3-8-raza-bystree-glimm"
       },
       {
-        "title": "Google объявила первый в 2027 году сброс квоты Gemini в Antigravity",
-        "url": "https://tproger.ru/news/google-obyavila-pervyj-v-2027-godu-sbros-kvoty-gemini-v-antigrav"
+        "title": "Google заняла четверть рынка ИИ-чипов по вычислительной мощности",
+        "url": "https://tproger.ru/news/google-zanyala-chetvert-rynka-ii-chipov-po-vychislitelnoj-moshhnosti"
       },
       {
-        "title": "Облачный Travis CI закроют после 30 июня 2027 года: как перенести сборки",
-        "url": "https://tproger.ru/news/oblachnyj-travis-ci-zakroyut-posle-30-iyunya-2027-goda-kak-perenest"
+        "title": "Google подняла цены на Pixel 11 в США: версии на 1 ТБ дороже на $250–350",
+        "url": "https://tproger.ru/news/google-podnyala-ceny-na-pixel-11-v-swa-versii-na-1-tb-dorozhe-na"
       },
       {
-        "title": "Agnes AI открыла модели Agnes 3.1 Flash и Pro с выносом части весов в ОЗУ",
-        "url": "https://tproger.ru/news/agnes-ai-otkryla-modeli-agnes-3-1-flash-i-pro-s-vynosom-chasti-ve"
+        "title": "Энтузиаст за $310 получил RTX 2080 Ti с 22 ГБ памяти: больше, чем у RTX 5080",
+        "url": "https://tproger.ru/news/entuziast-za-310-poluchil-rtx-2080-ti-s-22-gb-pamyati-bolwe-che"
       },
       {
-        "title": "Google удвоила цены на 6 моделей Gemini, а OpenAI в январе отключит GPT-4o",
-        "url": "https://tproger.ru/news/google-udvoila-ceny-na-6-modelej-gemini-a-openai-v-yanvare-otklyu"
+        "title": "В Китае открыли предзаказ на мини-ПК Aoostar со 192 ГБ ОЗУ за $6000",
+        "url": "https://tproger.ru/news/v-kitae-otkryli-predzakaz-na-mini-pk-aoostar-so-192-gb-ozu-za-6"
       }
     ]
   },
-  "summary": "Сводка digest-20270102-0444: Самара -19.0°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  "summary": "Сводка digest-20270102-1257: Самара -14.9°C, Преимущественно ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
 }
