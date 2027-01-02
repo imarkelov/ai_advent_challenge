@@ -1,85 +1,5 @@
 [
   {
-    "id": "digest-20261121-2243",
-    "generated_at": "2026-11-21T22:43:55Z",
-    "weather": {
-      "city": "Самара",
-      "temp_c": 6.2,
-      "feels_like_c": 3.0,
-      "description": "Небольшой дождь",
-      "wind_ms": 13.0
-    },
-    "news": {
-      "vc.ru": [
-        {
-          "title": "«Посредственность нужно искоренять»: Дженсен Хуанг годами «терроризировал» сотрудников Nvidia, но оставался для некоторых визионером",
-          "url": "https://vc.ru/hr/3269242-dzhensen-khuang-i-stil-upravleniya-v-nvidia?from=rss"
-        },
-        {
-          "title": "«Для них миллион — погрешность округления»: сотрудники ИИ-стартапов берут кредиты под залог акций и разжигают ценовые войны за недвижимость в Сан-Франциско",
-          "url": "https://vc.ru/money/3268529-kredity-pod-zalog-aktsiy-ii-kompanij-san-francisko?from=rss"
-        },
-        {
-          "title": "«Это и есть будущее?»: Neuralink показала, как её пациент играет в GTA VI с помощью нейрочипа",
-          "url": "https://vc.ru/future/3270008-neuralink-patsient-upravlyaet-gta-vi?from=rss"
-        },
-        {
-          "title": "Татьяна Ким перестала быть гендиректором Wildberries",
-          "url": "https://vc.ru/marketplace/3270134-tatiana-kim-pokinula-post-gendirektora-wildberries?from=rss"
-        },
-        {
-          "title": "Китайская BYD выпустила гибридный внедорожник с рулём, который складывается в переднюю панель",
-          "url": "https://vc.ru/transport/3269200-gibridnyj-vnedorozhnik-byd-ti-9-s-skladnym-rulem?from=rss"
-        }
-      ],
-      "habr": [
-        {
-          "title": "Я знаю, но рассказать не могу",
-          "url": "https://habr.com/ru/articles/1110772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110772"
-        },
-        {
-          "title": "СССР и микроэлектроника: анатомия отставания. Часть образовательная",
-          "url": "https://habr.com/ru/articles/1110768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110768"
-        },
-        {
-          "title": "«Наши две флагманские языковые модели входят в число лучших в мире». Проверяем по открытому рейтингу",
-          "url": "https://habr.com/ru/articles/1110766/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110766"
-        },
-        {
-          "title": "Недостающий кусок Databricks Bundles: таблицы Unity Catalog как код",
-          "url": "https://habr.com/ru/articles/1109206/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109206"
-        },
-        {
-          "title": "ИИ‑агенты, работающие в России",
-          "url": "https://habr.com/ru/articles/1110764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110764"
-        }
-      ],
-      "tproger": [
-        {
-          "title": "Codex CLI включил новый интерфейс, а Cline CLI запускает задачи в yolo",
-          "url": "https://tproger.ru/news/codex-cli-vklyuchil-novyj-interfejs-a-cline-cli-zapuskaet-zadachi"
-        },
-        {
-          "title": "Адаптер под агента Pi поднял Qwen3.8-27B с 39 до 65% на SWE-bench Pro",
-          "url": "https://tproger.ru/news/adapter-pod-agenta-pi-podnyal-qwen3-8-27b-s-39-do-65-na-swe-benc"
-        },
-        {
-          "title": "Winedroid без Android запускает APK на Linux, macOS и в браузере",
-          "url": "https://tproger.ru/news/winedroid-bez-android-zapuskaet-apk-na-linux-macos-i-v-brauzere"
-        },
-        {
-          "title": "Гипотезу Римана доказали с Claude: 17 млн строк на Lean прошли проверку",
-          "url": "https://tproger.ru/news/gipotezu-rimana-dokazali-s-claude-17-mln-strok-na-lean-prowli-p"
-        },
-        {
-          "title": "Открытая Qwen3.5 27B нашла у себя ошибку и исправила её в своих весах",
-          "url": "https://tproger.ru/news/otkrytaya-qwen3-5-27b-nawla-u-sebya-owibku-i-ispravila-eyo-v-svoih"
-        }
-      ]
-    },
-    "summary": "Сводка digest-20261121-2243: Самара 6.2°C, Небольшой дождь; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
-  },
-  {
     "id": "digest-20261122-0454",
     "generated_at": "2026-11-22T04:54:49Z",
     "weather": {
@@ -7639,5 +7559,85 @@
       ]
     },
     "summary": "Сводка digest-20270101-2313: Самара -16.9°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
+  },
+  {
+    "id": "digest-20270102-0444",
+    "generated_at": "2027-01-02T04:44:23Z",
+    "weather": {
+      "city": "Самара",
+      "temp_c": -19.0,
+      "feels_like_c": -23.3,
+      "description": "Ясно",
+      "wind_ms": 3.0
+    },
+    "news": {
+      "vc.ru": [
+        {
+          "title": "Крах FTX, суд над ИИ, расцвет The Sun: кино на новогодние каникулы",
+          "url": "https://vc.ru/media/3364045-filmy-o-tehnologiyah-i-biznese-na-novogodnie-kanikuly?from=rss"
+        },
+        {
+          "title": "Запрет на рекламу в Telegram и контроль за «суверенным» ИИ: что изменится в законах для бизнеса и граждан с 2027 года",
+          "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss"
+        },
+        {
+          "title": "«Кинопоиск» извинился за прерванную трансляцию боя курантов и обещал начислить пользователям баллы «Плюса»",
+          "url": "https://vc.ru/services/3368759-kinopoisk-izvinilsya-za-sboy-translyatsii-boya-kurantov?from=rss"
+        },
+        {
+          "title": "Запуск Apple Pay в России, спор Дурова* и Сноудена, продажа MSQRD Цукербергу и безлимитный мобильный интернет: назад в 2016 год",
+          "url": "https://vc.ru/story/2717193-zapusk-apple-pay-v-rossii-bezlimitnyj-internet-i-spory-durova-s-snoudenom?from=rss"
+        },
+        {
+          "title": "День 1773: в ночь на 1 января 2027-го пользователи сообщили о сбоях в работе «Кинопоиска» и некоторых других сервисов",
+          "url": "https://vc.ru/money/3368386-sboyi-v-rabote-kinopoiska-i-drugikh-servisov?from=rss"
+        }
+      ],
+      "habr": [
+        {
+          "title": "Я передал функции три элемента среза. Почему она испортила четвёртый?",
+          "url": "https://habr.com/ru/articles/1123194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123194"
+        },
+        {
+          "title": "О чём мечтает ИИ?",
+          "url": "https://habr.com/ru/articles/1127514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127514"
+        },
+        {
+          "title": "«А девочка созрела» или теперь можно подружить ИИ агента с XWiki",
+          "url": "https://habr.com/ru/articles/1127510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127510"
+        },
+        {
+          "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+          "url": "https://habr.com/ru/articles/1127502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127502"
+        },
+        {
+          "title": "Велосипедостроение: Игрушечная Физика: несколько слов о терминологии",
+          "url": "https://habr.com/ru/articles/1127496/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127496"
+        }
+      ],
+      "tproger": [
+        {
+          "title": "Память Kingston DDR4 подешевела в Китае почти на 30%, DDR5 для ПК — нет",
+          "url": "https://tproger.ru/news/pamyat-kingston-ddr4-podewevela-v-kitae-pochti-na-30-ddr5-dlya-p"
+        },
+        {
+          "title": "Google объявила первый в 2027 году сброс квоты Gemini в Antigravity",
+          "url": "https://tproger.ru/news/google-obyavila-pervyj-v-2027-godu-sbros-kvoty-gemini-v-antigrav"
+        },
+        {
+          "title": "Облачный Travis CI закроют после 30 июня 2027 года: как перенести сборки",
+          "url": "https://tproger.ru/news/oblachnyj-travis-ci-zakroyut-posle-30-iyunya-2027-goda-kak-perenest"
+        },
+        {
+          "title": "Agnes AI открыла модели Agnes 3.1 Flash и Pro с выносом части весов в ОЗУ",
+          "url": "https://tproger.ru/news/agnes-ai-otkryla-modeli-agnes-3-1-flash-i-pro-s-vynosom-chasti-ve"
+        },
+        {
+          "title": "Google удвоила цены на 6 моделей Gemini, а OpenAI в январе отключит GPT-4o",
+          "url": "https://tproger.ru/news/google-udvoila-ceny-na-6-modelej-gemini-a-openai-v-yanvare-otklyu"
+        }
+      ]
+    },
+    "summary": "Сводка digest-20270102-0444: Самара -19.0°C, Ясно; новостей: 15 (vc.ru 5, habr 5, tproger 5)."
   }
 ]
